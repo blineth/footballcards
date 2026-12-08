@@ -1266,7 +1266,7 @@ Maximiliano Amarfil,Platense,Argentine Liga Profesional,2026/27,9,4,433,0,1,3,0,
 Nico López,Platense,Argentine Liga Profesional,2026/27,8,1,171,0,0,1,0,1,2,11,8,0.5263,0.5263,5.7895,4.2105,Substitute,123859
 Nicolas Retamar,Platense,Argentine Liga Profesional,2026/27,15,14,1120,3,1,1,0,7,14,21,9,0.5625,0.0804,1.6875,0.7232,Attacking Midfielder Right,310736
 Nicolás Sumavil,Platense,Argentine Liga Profesional,2026/27,1,1,90,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,285022
-Pablo Ferreira,Platense,Argentine Liga Profesional,2026/27,8,6,530,0,0,0,1,10,10,3,0,1.6981,0.1698,0.5094,0.0,Right Midfielder,274441
+Pablo Thomaz,Platense,Argentine Liga Profesional,2026/27,8,6,530,0,0,0,1,10,10,3,0,1.6981,0.1698,0.5094,0.0,Right Midfielder,274441
 Santiago Dalmasso,Platense,Argentine Liga Profesional,2026/27,2,0,10,0,0,0,0,1,2,0,0,9.0,0.0,0.0,0.0,Substitute,382979
 Santiago Quirós,Platense,Argentine Liga Profesional,2026/27,2,1,116,0,0,0,0,1,1,0,0,0.7759,0.0,0.0,0.0,Left Back,357498
 Tomas Silva,Platense,Argentine Liga Profesional,2026/27,14,14,1170,0,0,4,0,13,12,2,1,1.0,0.3077,0.1538,0.0769,Left Back,335100
@@ -2910,7 +2910,7 @@ Tomás Pochettino,Vitória,Brazil Serie A,2026/27,13,1,401,0,0,0,0,4,4,10,3,0.89
 Walace,Vitória,Brazil Serie A,2026/27,9,2,246,0,0,0,0,5,2,4,1,1.8293,0.0,1.4634,0.3659,Substitute,204113
 Zé Vitor,Vitória,Brazil Serie A,2026/27,17,9,917,0,0,3,0,29,21,17,3,2.8462,0.2944,1.6685,0.2944,Substitute,383950
 Aljoscha Kemlein,1. FC Union Berlin,Bundesliga,2026/27,10,3,293,0,0,2,0,7,0,0,0,2.1502,0.6143,0.0,0.0,Substitute,349922
-Andrej Ilić,1. FC Union Berlin,Bundesliga,2026/27,4,3,252,1,0,0,0,3,1,11,5,1.0714,0.0,3.9286,1.7857,Center Left Forward,341441
+Andrej Ilic,1. FC Union Berlin,Bundesliga,2026/27,4,3,252,1,0,0,0,3,1,11,5,1.0714,0.0,3.9286,1.7857,Center Left Forward,341441
 András Schäfer,1. FC Union Berlin,Bundesliga,2026/27,12,10,873,0,0,1,0,14,21,11,2,1.4433,0.1031,1.134,0.2062,Right Midfielder,284702
 Christopher Trimmel,1. FC Union Berlin,Bundesliga,2026/27,7,1,150,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,146485
 Derrick Köhn,1. FC Union Berlin,Bundesliga,2026/27,7,5,462,0,0,1,0,6,7,6,2,1.1688,0.1948,1.1688,0.3896,Left Back,263202
@@ -3349,8 +3349,7 @@ Demarai Gray,Birmingham City,Championship,2026/27,15,1,340,3,0,0,0,8,6,15,7,2.11
 Ethan Laird,Birmingham City,Championship,2026/27,14,5,498,1,0,2,0,9,9,11,3,1.6265,0.3614,1.988,0.5422,Substitute,291434
 James Beadle,Birmingham City,Championship,2026/27,16,16,1332,0,0,0,1,1,9,0,0,0.0676,0.0676,0.0,0.0,Goalkeeper,329170
 Jay Stansfield,Birmingham City,Championship,2026/27,19,19,1604,4,2,3,0,33,4,47,22,1.8516,0.1683,2.6372,1.2344,Attacking Midfielder,301248
-Jhon Solis,Birmingham City,Championship,2026/27,2,2,149,0,0,1,0,1,0,1,0,0.604,0.604,0.604,0.0,Left Midfielder,285048
-Jhon Solís,Birmingham City,Championship,2026/27,14,14,1104,0,2,3,0,19,15,12,4,1.5489,0.2446,0.9783,0.3261,Left Midfielder,285048
+Jhon Solís,Birmingham City,Championship,2026/27,16,16,1253,0,2,4,0,20,15,13,4,1.4366,0.2873,0.9338,0.2873,Left Midfielder,285048
 Kristoffer Lund,Birmingham City,Championship,2026/27,3,2,128,0,0,0,0,1,0,1,0,0.7031,0.0,0.7031,0.0,Left Back,310466
 Liam Millar,Birmingham City,Championship,2026/27,15,15,1028,4,4,2,0,3,16,23,12,0.2626,0.1751,2.0136,1.0506,Attacking Midfielder Left,271879
 Luis Vázquez,Birmingham City,Championship,2026/27,14,2,240,0,1,2,0,6,3,5,1,2.25,0.75,1.875,0.375,Substitute,285032
@@ -4228,117 +4227,119 @@ William Kirk,Silkeborg IF,Danish Superliga,2026/27,17,14,1060,1,1,1,0,9,6,21,8,0
 William Løkke Møller,Silkeborg IF,Danish Superliga,2026/27,9,9,704,0,0,2,1,6,3,0,0,0.767,0.3835,0.0,0.0,Center Left Defender,3113624
 Younes Bakiz,Silkeborg IF,Danish Superliga,2026/27,5,0,133,0,0,0,0,4,5,5,1,2.7068,0.0,3.3835,0.6767,Substitute,321066
 Alexander Lyng,Sønderjyske Fodbold,Danish Superliga,2026/27,2,1,100,0,0,0,0,1,2,4,1,0.9,0.0,3.6,0.9,Substitute,364126
-Alexander Munksgaard,Sønderjyske Fodbold,Danish Superliga,2026/27,12,12,1065,1,1,2,0,11,13,3,1,0.9296,0.169,0.2535,0.0845,Right Back,226212
+Alexander Munksgaard,Sønderjyske Fodbold,Danish Superliga,2026/27,13,13,1150,1,1,2,0,12,17,5,2,0.9391,0.1565,0.3913,0.1565,Right Back,226212
 Anders Hoeg,Sønderjyske Fodbold,Danish Superliga,2026/27,12,8,614,0,1,1,0,14,8,5,2,2.0521,0.1466,0.7329,0.2932,Substitute,410606
-Anders Pedersen,Sønderjyske Fodbold,Danish Superliga,2026/27,9,5,442,2,0,0,0,1,6,6,3,0.2036,0.0,1.2217,0.6109,Substitute,386349
-Andreas Oggesen,Sønderjyske Fodbold,Danish Superliga,2026/27,12,3,369,0,0,1,0,2,5,0,0,0.4878,0.2439,0.0,0.0,Substitute,186179
-Brynjar Bjarnason,Sønderjyske Fodbold,Danish Superliga,2026/27,8,5,435,1,0,1,1,4,0,1,1,0.8276,0.4138,0.2069,0.2069,Substitute,319426
+Anders Pedersen,Sønderjyske Fodbold,Danish Superliga,2026/27,10,5,469,2,0,0,0,1,7,6,3,0.1919,0.0,1.1514,0.5757,Substitute,386349
+Andreas Oggesen,Sønderjyske Fodbold,Danish Superliga,2026/27,13,3,374,0,0,1,0,2,5,0,0,0.4813,0.2406,0.0,0.0,Substitute,186179
+Brynjar Bjarnason,Sønderjyske Fodbold,Danish Superliga,2026/27,9,5,461,1,0,1,1,4,0,1,1,0.7809,0.3905,0.1952,0.1952,Substitute,319426
 Bubacarr Tambedou,Sønderjyske Fodbold,Danish Superliga,2026/27,8,1,176,1,0,0,0,1,4,6,4,0.5114,0.0,3.0682,2.0455,Substitute,342630
 Chidiebube Duru,Sønderjyske Fodbold,Danish Superliga,2026/27,9,9,745,0,0,0,0,12,7,5,0,1.4497,0.0,0.604,0.0,Left Back,284672
 Dalton Wilkins,Sønderjyske Fodbold,Danish Superliga,2026/27,7,3,219,1,1,2,0,5,8,3,1,2.0548,0.8219,1.2329,0.411,Substitute,288468
 Daniel Grétarsson,Sønderjyske Fodbold,Danish Superliga,2026/27,5,4,351,0,0,0,0,3,5,5,1,0.7692,0.0,1.2821,0.2564,Center Left Defender,238084
 David Frimpong,Sønderjyske Fodbold,Danish Superliga,2026/27,4,2,233,0,0,0,0,4,0,4,0,1.5451,0.0,1.5451,0.0,Substitute,381026
+Elias Hjort-Pedersen,Sønderjyske Fodbold,Danish Superliga,2026/27,1,0,17,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,410319
 Enis Zeqiri,Sønderjyske Fodbold,Danish Superliga,2026/27,1,0,10,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,5326286
 Gustav Wagner,Sønderjyske Fodbold,Danish Superliga,2026/27,3,1,120,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,386346
-Ismaïl Seydi,Sønderjyske Fodbold,Danish Superliga,2026/27,14,10,906,2,1,4,0,13,11,11,4,1.2914,0.3974,1.0927,0.3974,Attacking Midfielder Right,368540
+Ismaïl Seydi,Sønderjyske Fodbold,Danish Superliga,2026/27,15,11,979,2,1,4,0,13,13,11,4,1.1951,0.3677,1.0112,0.3677,Attacking Midfielder Right,368540
 Jacob Christensen,Sønderjyske Fodbold,Danish Superliga,2026/27,10,4,457,0,2,1,0,6,1,5,2,1.1816,0.1969,0.9847,0.3939,Substitute,274975
 Lirim Kjamili,Sønderjyske Fodbold,Danish Superliga,2026/27,5,1,161,0,0,2,0,3,1,1,0,1.677,1.118,0.559,0.0,Substitute,307422
 Magnus Jensen,Sønderjyske Fodbold,Danish Superliga,2026/27,2,2,180,1,0,0,0,1,2,3,2,0.5,0.0,1.5,1.0,Center Defender,301297
-Marcus Bundgaard Sorensen,Sønderjyske Fodbold,Danish Superliga,2026/27,8,8,720,0,1,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,287797
-Mathias Olesen,Sønderjyske Fodbold,Danish Superliga,2026/27,9,8,543,0,3,1,0,12,6,5,3,1.989,0.1657,0.8287,0.4972,Center Left Midfielder,294277
+Marcus Bundgaard Sorensen,Sønderjyske Fodbold,Danish Superliga,2026/27,9,9,810,0,1,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,287797
+Mathias Olesen,Sønderjyske Fodbold,Danish Superliga,2026/27,10,9,606,0,3,2,0,16,7,5,3,2.3762,0.297,0.7426,0.4455,Center Left Midfielder,294277
 Matthew Hoppe,Sønderjyske Fodbold,Danish Superliga,2026/27,11,4,337,0,0,2,0,11,3,7,3,2.9377,0.5341,1.8694,0.8012,Substitute,310964
-Maxime Soulas,Sønderjyske Fodbold,Danish Superliga,2026/27,16,16,1440,0,1,3,0,23,8,14,3,1.4375,0.1875,0.875,0.1875,Center Right Defender,263499
-Mohamed Haidara,Sønderjyske Fodbold,Danish Superliga,2026/27,16,16,1339,6,0,2,0,26,25,34,13,1.7476,0.1344,2.2853,0.8738,Attacking Midfielder,228550
+Maxime Soulas,Sønderjyske Fodbold,Danish Superliga,2026/27,17,17,1530,0,1,3,0,26,9,14,3,1.5294,0.1765,0.8235,0.1765,Center Right Defender,263499
+Mohamed Haidara,Sønderjyske Fodbold,Danish Superliga,2026/27,17,17,1429,6,0,2,0,26,26,40,15,1.6375,0.126,2.5192,0.9447,Attacking Midfielder,228550
 Nick Shinton,Sønderjyske Fodbold,Danish Superliga,2026/27,6,6,540,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,296551
 Nikolaj Flo,Sønderjyske Fodbold,Danish Superliga,2026/27,2,2,180,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,238409
 Olti Hyseni,Sønderjyske Fodbold,Danish Superliga,2026/27,1,1,67,0,2,0,0,0,3,1,1,0.0,0.0,1.3433,1.3433,Center Left Forward,386359
-Osaze De Rosario,Sønderjyske Fodbold,Danish Superliga,2026/27,10,10,866,3,3,0,0,19,19,33,12,1.9746,0.0,3.4296,1.2471,Forward,301856
-Pachanga Kristensen,Sønderjyske Fodbold,Danish Superliga,2026/27,11,8,712,0,1,2,0,9,7,3,0,1.1376,0.2528,0.3792,0.0,Left Back,407343
-Rasmus Hjorth Vinderslev,Sønderjyske Fodbold,Danish Superliga,2026/27,7,6,557,0,0,2,0,8,7,5,0,1.2926,0.3232,0.8079,0.0,Right Midfielder,255314
-Sefer Emini,Sønderjyske Fodbold,Danish Superliga,2026/27,12,9,795,0,2,5,0,12,4,10,2,1.3585,0.566,1.1321,0.2264,Center Right Midfielder,289672
+Osaze De Rosario,Sønderjyske Fodbold,Danish Superliga,2026/27,11,11,956,3,3,0,0,19,21,34,12,1.7887,0.0,3.2008,1.1297,Forward,301856
+Pachanga Kristensen,Sønderjyske Fodbold,Danish Superliga,2026/27,12,9,802,0,1,2,0,13,9,3,0,1.4589,0.2244,0.3367,0.0,Left Back,407343
+Rasmus Hjorth Vinderslev,Sønderjyske Fodbold,Danish Superliga,2026/27,8,7,647,0,0,2,0,9,9,5,0,1.2519,0.2782,0.6955,0.0,Right Midfielder,255314
+Sefer Emini,Sønderjyske Fodbold,Danish Superliga,2026/27,13,10,880,0,2,6,0,14,5,13,3,1.4318,0.6136,1.3295,0.3068,Center Right Midfielder,289672
 Simon Wæver,Sønderjyske Fodbold,Danish Superliga,2026/27,2,2,148,0,0,0,0,2,2,0,0,1.2162,0.0,0.0,0.0,Right Midfielder,386355
-Stefan Velkov,Sønderjyske Fodbold,Danish Superliga,2026/27,8,7,607,1,1,0,1,7,3,7,3,1.0379,0.1483,1.0379,0.4448,Center Left Defender,237660
+Stefan Velkov,Sønderjyske Fodbold,Danish Superliga,2026/27,9,8,671,1,1,0,1,7,3,8,4,0.9389,0.1341,1.073,0.5365,Center Left Defender,237660
 Teodor Haltvik,Sønderjyske Fodbold,Danish Superliga,2026/27,6,1,156,1,0,0,0,5,0,6,2,2.8846,0.0,3.4615,1.1538,Substitute,277210
-Tobias Klysner,Sønderjyske Fodbold,Danish Superliga,2026/27,4,1,162,0,0,0,0,4,3,1,0,2.2222,0.0,0.5556,0.0,Substitute,287599
-Adam Kleis-Kristoffersen,Viborg FF,Danish Superliga,2026/27,15,0,139,1,0,1,0,3,2,9,2,1.9424,0.6475,5.8273,1.295,Substitute,410614
-Asker Bech,Viborg FF,Danish Superliga,2026/27,16,15,1279,3,1,1,0,8,7,27,7,0.5629,0.0704,1.8999,0.4926,Right Midfielder,328578
+Tobias Klysner,Sønderjyske Fodbold,Danish Superliga,2026/27,5,1,167,0,0,0,0,4,3,1,0,2.1557,0.0,0.5389,0.0,Substitute,287599
+Adam Kleis-Kristoffersen,Viborg FF,Danish Superliga,2026/27,16,0,148,1,0,1,0,3,3,10,3,1.8243,0.6081,6.0811,1.8243,Substitute,410614
+Asker Bech,Viborg FF,Danish Superliga,2026/27,17,16,1369,3,1,1,0,11,9,31,7,0.7232,0.0657,2.038,0.4602,Right Midfielder,328578
 Brahimi Bilal,Viborg FF,Danish Superliga,2026/27,5,1,159,0,0,1,0,1,4,4,0,0.566,0.566,2.2642,0.0,Substitute,279137
-Charly Horneman,Viborg FF,Danish Superliga,2026/27,16,16,1183,4,3,0,0,21,21,43,9,1.5976,0.0,3.2713,0.6847,Left Forward,337147
-Daniel Anyembe,Viborg FF,Danish Superliga,2026/27,9,3,344,0,0,1,0,0,5,0,0,0.0,0.2616,0.0,0.0,Substitute,236576
-Dorian Hanza,Viborg FF,Danish Superliga,2026/27,16,16,1318,7,1,0,0,27,9,42,18,1.8437,0.0,2.868,1.2291,Forward,333130
+Charly Horneman,Viborg FF,Danish Superliga,2026/27,17,17,1264,5,3,0,0,23,24,47,10,1.6377,0.0,3.3465,0.712,Left Forward,337147
+Daniel Anyembe,Viborg FF,Danish Superliga,2026/27,10,3,361,0,0,1,0,1,5,0,0,0.2493,0.2493,0.0,0.0,Substitute,236576
+Dorian Hanza,Viborg FF,Danish Superliga,2026/27,17,17,1399,7,1,0,0,27,10,44,19,1.737,0.0,2.8306,1.2223,Forward,333130
 Emil Monrad,Viborg FF,Danish Superliga,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,422136
-Frederik Damkjer,Viborg FF,Danish Superliga,2026/27,5,1,119,0,0,0,0,0,0,1,0,0.0,0.0,0.7563,0.0,Substitute,374072
+Frederik Damkjer,Viborg FF,Danish Superliga,2026/27,6,2,209,0,0,0,0,2,0,1,0,0.8612,0.0,0.4306,0.0,Substitute,374072
 Giulio,Viborg FF,Danish Superliga,2026/27,5,0,64,1,0,1,0,0,0,3,1,0.0,1.4062,4.2188,1.4062,Substitute,418254
-Hjalte Bidstrup,Viborg FF,Danish Superliga,2026/27,13,10,780,1,0,1,0,10,7,4,2,1.1538,0.1154,0.4615,0.2308,Right Back,387497
+Hjalte Bidstrup,Viborg FF,Danish Superliga,2026/27,14,11,853,1,1,1,0,10,8,5,2,1.0551,0.1055,0.5275,0.211,Right Back,387497
 Jeppe Gronning,Viborg FF,Danish Superliga,2026/27,16,16,1395,0,0,5,0,29,29,4,1,1.871,0.3226,0.2581,0.0645,Center Midfielder,223085
-Kasper Kiilerich,Viborg FF,Danish Superliga,2026/27,16,16,1440,0,0,0,0,0,4,0,0,0.0,0.0,0.0,0.0,Goalkeeper,333398
-Lasso Coulibaly,Viborg FF,Danish Superliga,2026/27,6,1,202,0,1,0,0,5,5,3,0,2.2277,0.0,1.3366,0.0,Substitute,323175
-Lukas Kirkegaard,Viborg FF,Danish Superliga,2026/27,16,16,1438,2,0,3,0,14,10,12,4,0.8762,0.1878,0.751,0.2503,Center Right Defender,366212
-Mads Søndergaard,Viborg FF,Danish Superliga,2026/27,15,13,1000,4,4,1,0,21,12,26,7,1.89,0.09,2.34,0.63,Left Midfielder,321067
+Kasper Kiilerich,Viborg FF,Danish Superliga,2026/27,17,17,1530,0,0,0,0,0,4,0,0,0.0,0.0,0.0,0.0,Goalkeeper,333398
+Lasso Coulibaly,Viborg FF,Danish Superliga,2026/27,7,1,229,0,1,0,0,6,6,3,0,2.3581,0.0,1.179,0.0,Substitute,323175
+Lukas Kirkegaard,Viborg FF,Danish Superliga,2026/27,17,17,1528,2,0,3,0,14,10,14,4,0.8246,0.1767,0.8246,0.2356,Center Right Defender,366212
+Mads Søndergaard,Viborg FF,Danish Superliga,2026/27,16,14,1073,5,4,2,0,22,12,29,8,1.8453,0.1678,2.4324,0.671,Left Midfielder,321067
 Mees Hoedemakers,Viborg FF,Danish Superliga,2026/27,1,0,11,0,0,0,0,1,0,0,0,8.1818,0.0,0.0,0.0,Substitute,261605
-Oliver Kristensen,Viborg FF,Danish Superliga,2026/27,16,16,1417,0,3,2,0,19,17,24,5,1.2068,0.127,1.5243,0.3176,Left Back,288880
-Philip Keller,Viborg FF,Danish Superliga,2026/27,13,0,218,0,1,1,0,6,4,3,1,2.4771,0.4128,1.2385,0.4128,Substitute,410612
+Oliver Kristensen,Viborg FF,Danish Superliga,2026/27,17,17,1507,0,3,2,0,23,19,26,5,1.3736,0.1194,1.5528,0.2986,Left Back,288880
+Philip Keller,Viborg FF,Danish Superliga,2026/27,14,0,235,0,1,1,0,6,4,3,1,2.2979,0.383,1.1489,0.383,Substitute,410612
 Roald Mitchell,Viborg FF,Danish Superliga,2026/27,2,0,14,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,304159
-Ruben Alte,Viborg FF,Danish Superliga,2026/27,10,1,234,0,0,2,0,4,4,2,2,1.5385,0.7692,0.7692,0.7692,Substitute,379954
-Sami Jalal,Viborg FF,Danish Superliga,2026/27,15,13,1090,0,3,1,0,16,35,23,8,1.3211,0.0826,1.8991,0.6606,Right Forward,404849
+Ruben Alte,Viborg FF,Danish Superliga,2026/27,11,1,243,0,0,2,0,4,4,2,2,1.4815,0.7407,0.7407,0.7407,Substitute,379954
+Sami Jalal,Viborg FF,Danish Superliga,2026/27,16,14,1153,0,3,1,0,18,38,26,10,1.405,0.0781,2.0295,0.7806,Right Forward,404849
 Srdjan Kuzmic,Viborg FF,Danish Superliga,2026/27,6,6,484,0,0,0,0,3,5,4,3,0.5579,0.0,0.7438,0.5579,Right Back,344634
 Thomas Jørgensen,Viborg FF,Danish Superliga,2026/27,4,4,323,1,0,0,0,3,7,3,1,0.8359,0.0,0.8359,0.2786,Right Midfielder,362777
 Valgeir Lunddal Fridriksson,Viborg FF,Danish Superliga,2026/27,6,0,105,1,0,0,0,0,0,2,1,0.0,0.0,1.7143,0.8571,Substitute,289444
-Zan Zaletel,Viborg FF,Danish Superliga,2026/27,13,12,1085,0,1,1,0,3,12,5,1,0.2488,0.0829,0.4147,0.0829,Center Left Defender,305439
+Zan Zaletel,Viborg FF,Danish Superliga,2026/27,14,13,1175,0,1,1,0,4,13,6,1,0.3064,0.0766,0.4596,0.0766,Center Left Defender,305439
 Bas Huisman,Almere City,Eerste Divisie,2026/27,9,3,322,1,0,0,0,2,11,13,3,0.559,0.0,3.6335,0.8385,Substitute,393342
 Bas Pennock,Almere City,Eerste Divisie,2026/27,1,0,4,0,0,1,0,2,0,0,0,45.0,22.5,0.0,0.0,Substitute,3124564
 Byron Burgering,Almere City,Eerste Divisie,2026/27,13,5,550,1,3,0,0,8,2,20,6,1.3091,0.0,3.2727,0.9818,Substitute,291732
 Damian Van Bruggen,Almere City,Eerste Divisie,2026/27,14,5,629,0,0,0,0,14,2,1,0,2.0032,0.0,0.1431,0.0,Substitute,206865
-Emanuel Poku,Almere City,Eerste Divisie,2026/27,16,13,1074,4,3,2,0,10,5,28,10,0.838,0.1676,2.3464,0.838,Attacking Midfielder Right,388690
-Emmanuel Van De Blaak,Almere City,Eerste Divisie,2026/27,5,3,250,0,0,1,0,0,2,0,0,0.0,0.36,0.0,0.0,Substitute,318533
-Enzo Cornelisse,Almere City,Eerste Divisie,2026/27,15,14,1174,2,2,1,0,10,4,18,5,0.7666,0.0767,1.3799,0.3833,Left Midfielder,305627
-Ferdy Druijf,Almere City,Eerste Divisie,2026/27,15,14,1195,11,3,1,0,15,16,61,26,1.1297,0.0753,4.5941,1.9582,Forward,241393
+Emanuel Poku,Almere City,Eerste Divisie,2026/27,17,14,1164,4,3,2,0,11,6,31,13,0.8505,0.1546,2.3969,1.0052,Attacking Midfielder Right,388690
+Emmanuel Van De Blaak,Almere City,Eerste Divisie,2026/27,6,3,262,0,0,1,0,0,2,0,0,0.0,0.3435,0.0,0.0,Substitute,318533
+Enzo Cornelisse,Almere City,Eerste Divisie,2026/27,16,15,1233,2,2,1,0,10,4,18,5,0.7299,0.073,1.3139,0.365,Left Midfielder,305627
+Ferdy Druijf,Almere City,Eerste Divisie,2026/27,16,15,1285,12,3,1,0,16,16,69,27,1.1206,0.07,4.8327,1.8911,Forward,241393
 Hamza El Dahri,Almere City,Eerste Divisie,2026/27,14,12,875,3,3,1,0,14,7,9,4,1.44,0.1029,0.9257,0.4114,Attacking Midfielder,336563
 Immanuel Ghogli,Almere City,Eerste Divisie,2026/27,2,0,25,0,1,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,395128
-Jamie Jacobs,Almere City,Eerste Divisie,2026/27,14,5,551,1,3,0,0,10,9,13,3,1.6334,0.0,2.1234,0.49,Substitute,261608
-Jamie Lawrence,Almere City,Eerste Divisie,2026/27,13,13,1078,2,0,2,0,16,10,7,2,1.3358,0.167,0.5844,0.167,Center Left Defender,4804
+Jamie Jacobs,Almere City,Eerste Divisie,2026/27,15,6,618,1,3,0,0,12,9,15,3,1.7476,0.0,2.1845,0.4369,Substitute,261608
+Jamie Lawrence,Almere City,Eerste Divisie,2026/27,14,14,1168,2,0,2,1,17,10,7,2,1.3099,0.2312,0.5394,0.1541,Center Left Defender,4804
 Jereno Van Gom,Almere City,Eerste Divisie,2026/27,4,2,225,0,0,0,0,2,6,0,0,0.8,0.0,0.0,0.0,Right Back,360263
 Job Kalisvaart,Almere City,Eerste Divisie,2026/27,5,0,166,0,0,0,0,5,2,3,1,2.7108,0.0,1.6265,0.5422,Substitute,349818
-Jochem Ritmeester Van De Kamp,Almere City,Eerste Divisie,2026/27,9,4,443,0,1,1,0,7,7,12,5,1.4221,0.2032,2.4379,1.0158,Substitute,330546
-Joey Jacobs,Almere City,Eerste Divisie,2026/27,17,17,1457,1,0,4,0,29,10,8,3,1.7914,0.2471,0.4942,0.1853,Center Right Defender,272330
+Jochem Ritmeester Van De Kamp,Almere City,Eerste Divisie,2026/27,10,4,474,0,1,1,0,7,7,12,5,1.3291,0.1899,2.2785,0.9494,Substitute,330546
+Joey Jacobs,Almere City,Eerste Divisie,2026/27,18,18,1535,1,0,4,0,32,12,8,3,1.8762,0.2345,0.4691,0.1759,Center Right Defender,272330
 Lev Lenssen,Almere City,Eerste Divisie,2026/27,1,0,11,0,0,0,0,0,0,1,0,0.0,0.0,8.1818,0.0,Substitute,388687
-Marley Dors,Almere City,Eerste Divisie,2026/27,17,12,1183,5,4,1,0,6,7,28,12,0.4565,0.0761,2.1302,0.9129,Attacking Midfielder Left,389274
-Martin Wasinski,Almere City,Eerste Divisie,2026/27,14,11,941,1,1,0,0,14,6,10,4,1.339,0.0,0.9564,0.3826,Right Back,324012
+Marley Dors,Almere City,Eerste Divisie,2026/27,18,13,1261,5,4,1,0,6,7,32,14,0.4282,0.0714,2.2839,0.9992,Attacking Midfielder Left,389274
+Martin Wasinski,Almere City,Eerste Divisie,2026/27,15,12,1031,1,1,0,0,14,7,10,4,1.2221,0.0,0.8729,0.3492,Right Back,324012
 Mees Hoedemakers,Almere City,Eerste Divisie,2026/27,15,12,917,0,1,4,0,20,12,8,3,1.9629,0.3926,0.7852,0.2944,Right Midfielder,261605
-Milan De Haan,Almere City,Eerste Divisie,2026/27,14,6,637,1,3,2,0,3,7,16,2,0.4239,0.2826,2.2606,0.2826,Substitute,319230
-Olivier De Nijs,Almere City,Eerste Divisie,2026/27,7,2,191,3,1,0,0,5,2,9,6,2.356,0.0,4.2408,2.8272,Substitute,401078
+Milan De Haan,Almere City,Eerste Divisie,2026/27,15,7,727,1,4,2,0,5,7,19,4,0.619,0.2476,2.3521,0.4952,Substitute,319230
+Olivier De Nijs,Almere City,Eerste Divisie,2026/27,8,2,214,3,1,0,0,6,2,10,7,2.5234,0.0,4.2056,2.9439,Substitute,401078
+Sebastiaan Hagedoorn,Almere City,Eerste Divisie,2026/27,1,0,23,0,0,0,0,1,1,2,2,3.913,0.0,7.8261,7.8261,Substitute,375488
 Teun Bijleveld,Almere City,Eerste Divisie,2026/27,17,16,1226,0,0,1,0,11,11,6,4,0.8075,0.0734,0.4405,0.2936,Left Back,261597
-Tiziano Vianello,Almere City,Eerste Divisie,2026/27,4,1,173,0,0,0,0,4,2,4,3,2.0809,0.0,2.0809,1.5607,Substitute,409471
-Twan Van Der Zeeuw,Almere City,Eerste Divisie,2026/27,1,0,3,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,324338
-Wessel Speel,Almere City,Eerste Divisie,2026/27,17,17,1530,0,0,0,0,0,4,0,0,0.0,0.0,0.0,0.0,Goalkeeper,301358
+Tiziano Vianello,Almere City,Eerste Divisie,2026/27,5,2,240,0,0,0,0,5,2,4,3,1.875,0.0,1.5,1.125,Substitute,409471
+Twan Van Der Zeeuw,Almere City,Eerste Divisie,2026/27,2,0,15,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,324338
+Wessel Speel,Almere City,Eerste Divisie,2026/27,18,18,1620,0,0,0,0,0,4,0,0,0.0,0.0,0.0,0.0,Goalkeeper,301358
 Benjamin Mambo,De Graafschap,Eerste Divisie,2026/27,1,0,12,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3129560
-Bjorn Van Zijl,De Graafschap,Eerste Divisie,2026/27,17,12,888,4,0,2,0,21,5,32,12,2.1284,0.2027,3.2432,1.2162,Substitute,399652
+Bjorn Van Zijl,De Graafschap,Eerste Divisie,2026/27,18,13,954,4,0,2,0,22,5,36,15,2.0755,0.1887,3.3962,1.4151,Substitute,399652
 Cem Eroglu,De Graafschap,Eerste Divisie,2026/27,1,0,30,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3124968
-Clint Leemans,De Graafschap,Eerste Divisie,2026/27,7,5,370,0,1,0,0,2,1,6,1,0.4865,0.0,1.4595,0.2432,Substitute,190996
+Clint Leemans,De Graafschap,Eerste Divisie,2026/27,8,6,436,0,1,0,0,3,2,7,2,0.6193,0.0,1.445,0.4128,Center Midfielder,190996
 Denzel Eijken,De Graafschap,Eerste Divisie,2026/27,4,3,171,0,0,0,0,1,1,4,0,0.5263,0.0,2.1053,0.0,Attacking Midfielder Right,378246
-Donny Warmerdam,De Graafschap,Eerste Divisie,2026/27,17,17,1491,5,0,3,0,23,11,26,11,1.3883,0.1811,1.5694,0.664,Right Midfielder,305591
-Fedde de Jong,De Graafschap,Eerste Divisie,2026/27,14,11,1019,2,3,2,0,16,4,26,7,1.4132,0.1766,2.2964,0.6183,Substitute,284717
-Gabriele Finocchiaro,De Graafschap,Eerste Divisie,2026/27,7,3,346,1,1,0,0,3,7,11,3,0.7803,0.0,2.8613,0.7803,Substitute,3130357
-Gijs Bolk,De Graafschap,Eerste Divisie,2026/27,8,6,618,0,0,3,0,8,7,4,0,1.165,0.4369,0.5825,0.0,Center Left Defender,378554
-Jannes Wieckhoff,De Graafschap,Eerste Divisie,2026/27,15,8,763,0,1,3,0,11,6,2,1,1.2975,0.3539,0.2359,0.118,Substitute,306063
+Donny Warmerdam,De Graafschap,Eerste Divisie,2026/27,18,18,1581,5,0,3,0,25,11,27,12,1.4231,0.1708,1.537,0.6831,Right Midfielder,305591
+Fedde de Jong,De Graafschap,Eerste Divisie,2026/27,15,11,1043,2,4,2,0,16,4,26,7,1.3806,0.1726,2.2435,0.604,Substitute,284717
+Gabriele Finocchiaro,De Graafschap,Eerste Divisie,2026/27,8,3,358,1,1,0,0,3,7,11,3,0.7542,0.0,2.7654,0.7542,Substitute,3130357
+Gijs Bolk,De Graafschap,Eerste Divisie,2026/27,9,6,624,0,0,3,0,8,8,4,0,1.1538,0.4327,0.5769,0.0,Center Left Defender,378554
+Jannes Wieckhoff,De Graafschap,Eerste Divisie,2026/27,16,9,853,0,1,3,0,12,7,3,1,1.2661,0.3165,0.3165,0.1055,Right Back,306063
 Jason Meerstadt,De Graafschap,Eerste Divisie,2026/27,6,6,429,0,0,0,0,5,3,1,0,1.049,0.0,0.2098,0.0,Right Midfielder,298573
 Joran Hardeman,De Graafschap,Eerste Divisie,2026/27,12,5,438,1,0,1,0,9,9,13,4,1.8493,0.2055,2.6712,0.8219,Substitute,344750
 Jorn Triep,De Graafschap,Eerste Divisie,2026/27,4,0,76,0,0,0,0,0,0,1,1,0.0,0.0,1.1842,1.1842,Substitute,377715
-Julian Kania,De Graafschap,Eerste Divisie,2026/27,15,11,960,7,0,4,0,9,19,32,16,0.8438,0.375,3.0,1.5,Forward,371399
+Julian Kania,De Graafschap,Eerste Divisie,2026/27,16,12,1044,8,0,4,0,9,21,35,18,0.7759,0.3448,3.0172,1.5517,Forward,371399
 Kaya Symons,De Graafschap,Eerste Divisie,2026/27,13,10,838,0,0,2,0,15,8,14,6,1.611,0.2148,1.5036,0.6444,Left Back,377713
-Kyano Kwint,De Graafschap,Eerste Divisie,2026/27,14,2,348,1,0,0,0,6,12,8,1,1.5517,0.0,2.069,0.2586,Substitute,397074
-Levi Schoppema,De Graafschap,Eerste Divisie,2026/27,8,7,604,0,1,1,0,7,9,6,1,1.043,0.149,0.894,0.149,Left Back,344752
-Mark Diemers,De Graafschap,Eerste Divisie,2026/27,10,9,805,0,5,0,0,4,49,17,3,0.4472,0.0,1.9006,0.3354,Center Midfielder,177029
+Kyano Kwint,De Graafschap,Eerste Divisie,2026/27,15,2,354,1,0,1,0,7,12,8,1,1.7797,0.2542,2.0339,0.2542,Substitute,397074
+Levi Schoppema,De Graafschap,Eerste Divisie,2026/27,9,8,688,0,1,1,0,7,9,8,2,0.9157,0.1308,1.0465,0.2616,Left Back,344752
+Mark Diemers,De Graafschap,Eerste Divisie,2026/27,11,10,895,0,5,0,0,4,55,22,4,0.4022,0.0,2.2123,0.4022,Center Midfielder,177029
 Milan Smits,De Graafschap,Eerste Divisie,2026/27,2,0,26,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,359881
 Nart Ahmeti,De Graafschap,Eerste Divisie,2026/27,11,6,411,0,1,1,0,9,10,9,2,1.9708,0.219,1.9708,0.438,Substitute,409291
 Nathan Kaninda,De Graafschap,Eerste Divisie,2026/27,6,1,131,0,0,0,0,4,2,3,0,2.7481,0.0,2.0611,0.0,Substitute,398858
 Nic Hartgers,De Graafschap,Eerste Divisie,2026/27,2,0,38,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,397860
-Nolan Martens,De Graafschap,Eerste Divisie,2026/27,13,13,1100,0,4,2,0,8,10,19,3,0.6545,0.1636,1.5545,0.2455,Right Back,399246
-Rowan Besselink,De Graafschap,Eerste Divisie,2026/27,16,16,1433,1,1,4,0,16,20,20,4,1.0049,0.2512,1.2561,0.2512,Center Right Defender,346364
-Thomas Kok,De Graafschap,Eerste Divisie,2026/27,13,12,1030,0,0,3,1,24,13,4,0,2.0971,0.3495,0.3495,0.0,Center Left Defender,234334
-Ties Wieggers,De Graafschap,Eerste Divisie,2026/27,17,17,1530,0,0,1,0,1,1,0,0,0.0588,0.0588,0.0,0.0,Goalkeeper,328696
+Nolan Martens,De Graafschap,Eerste Divisie,2026/27,14,14,1178,0,4,3,0,9,12,23,4,0.6876,0.2292,1.7572,0.3056,Right Back,399246
+Rowan Besselink,De Graafschap,Eerste Divisie,2026/27,17,17,1523,1,1,4,0,16,24,20,4,0.9455,0.2364,1.1819,0.2364,Center Right Defender,346364
+Thomas Kok,De Graafschap,Eerste Divisie,2026/27,14,13,1120,0,0,3,1,24,13,4,0,1.9286,0.3214,0.3214,0.0,Center Left Defender,234334
+Ties Wieggers,De Graafschap,Eerste Divisie,2026/27,18,18,1620,0,0,1,0,1,1,0,0,0.0556,0.0556,0.0,0.0,Goalkeeper,328696
 Tim Braem,De Graafschap,Eerste Divisie,2026/27,1,0,33,0,0,0,0,0,0,1,0,0.0,0.0,2.7273,0.0,Substitute,388556
-Toivo Mero,De Graafschap,Eerste Divisie,2026/27,13,7,750,1,2,0,0,11,11,9,5,1.32,0.0,1.08,0.6,Substitute,402721
+Toivo Mero,De Graafschap,Eerste Divisie,2026/27,14,7,774,1,2,0,0,11,12,10,5,1.2791,0.0,1.1628,0.5814,Substitute,402721
 Tygo Grotenhuis,De Graafschap,Eerste Divisie,2026/27,2,0,117,0,0,0,0,3,0,1,0,2.3077,0.0,0.7692,0.0,Substitute,391335
 Boris Van Schuppen,FC Den Bosch,Eerste Divisie,2026/27,8,8,579,1,0,0,0,4,7,13,4,0.6218,0.0,2.0207,0.6218,Center Right Midfielder,309372
 Devon Decorte,FC Den Bosch,Eerste Divisie,2026/27,18,18,1564,3,4,2,0,16,72,20,6,0.9207,0.1151,1.1509,0.3453,Center Left Midfielder,386879
@@ -4367,32 +4368,32 @@ Sheddy Barglan,FC Den Bosch,Eerste Divisie,2026/27,16,10,1049,2,2,1,0,1,22,17,4,
 Silvan Broker,FC Den Bosch,Eerste Divisie,2026/27,10,7,619,1,0,1,0,9,1,6,2,1.3086,0.1454,0.8724,0.2908,Center Defender,413579
 Stan Maas,FC Den Bosch,Eerste Divisie,2026/27,17,16,1389,0,0,0,0,9,8,15,3,0.5832,0.0,0.9719,0.1944,Center Left Defender,308027
 Wang Bohao,FC Den Bosch,Eerste Divisie,2026/27,13,5,521,0,0,1,0,10,9,10,1,1.7274,0.1727,1.7274,0.1727,Substitute,409257
-Adil Lechkar,FC Dordrecht,Eerste Divisie,2026/27,15,10,838,0,0,4,0,13,18,7,0,1.3962,0.4296,0.7518,0.0,Right Back,375939
-Ayoub Ouarghi,FC Dordrecht,Eerste Divisie,2026/27,14,13,1145,3,5,4,1,17,22,36,14,1.3362,0.393,2.8297,1.1004,Left Midfielder,372096
+Adil Lechkar,FC Dordrecht,Eerste Divisie,2026/27,16,11,928,0,0,4,0,14,21,8,0,1.3578,0.3879,0.7759,0.0,Right Back,375939
+Ayoub Ouarghi,FC Dordrecht,Eerste Divisie,2026/27,15,14,1217,4,5,4,1,18,23,41,16,1.3311,0.3698,3.032,1.1832,Left Midfielder,372096
 Bae Seung-Gyun,FC Dordrecht,Eerste Divisie,2026/27,2,0,2,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,406924
-Beni Mpanzu,FC Dordrecht,Eerste Divisie,2026/27,16,14,1245,1,2,6,0,14,13,23,10,1.012,0.4337,1.6627,0.7229,Left Back,399711
-Bjorn Hardley,FC Dordrecht,Eerste Divisie,2026/27,7,5,341,0,0,0,1,7,1,1,1,1.8475,0.2639,0.2639,0.2639,Center Left Defender,310636
-Calvin Raatsie,FC Dordrecht,Eerste Divisie,2026/27,7,7,630,0,0,0,0,2,3,0,0,0.2857,0.0,0.0,0.0,Goalkeeper,295996
-Dario Sits,FC Dordrecht,Eerste Divisie,2026/27,8,7,543,2,2,3,0,14,20,18,5,2.3204,0.4972,2.9834,0.8287,Forward,336653
+Beni Mpanzu,FC Dordrecht,Eerste Divisie,2026/27,17,15,1335,1,3,6,0,14,15,25,11,0.9438,0.4045,1.6854,0.7416,Left Back,399711
+Bjorn Hardley,FC Dordrecht,Eerste Divisie,2026/27,8,6,431,0,0,1,1,7,2,2,1,1.4617,0.4176,0.4176,0.2088,Center Defender,310636
+Calvin Raatsie,FC Dordrecht,Eerste Divisie,2026/27,8,8,720,0,0,0,0,2,3,0,0,0.25,0.0,0.0,0.0,Goalkeeper,295996
+Dario Sits,FC Dordrecht,Eerste Divisie,2026/27,9,8,633,2,2,3,0,15,22,21,5,2.1327,0.4265,2.9858,0.7109,Forward,336653
 Guus Huitzing,FC Dordrecht,Eerste Divisie,2026/27,1,0,1,0,1,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,389345
 Ilias Azaouagh,FC Dordrecht,Eerste Divisie,2026/27,2,0,27,0,0,0,0,1,0,3,1,3.3333,0.0,10.0,3.3333,Substitute,5326839
-Jaden Pinas,FC Dordrecht,Eerste Divisie,2026/27,16,16,1440,0,0,1,0,7,7,5,0,0.4375,0.0625,0.3125,0.0,Center Right Defender,346270
+Jaden Pinas,FC Dordrecht,Eerste Divisie,2026/27,17,17,1530,0,0,2,0,10,7,5,0,0.5882,0.1176,0.2941,0.0,Center Right Defender,346270
 Joey De Bie,FC Dordrecht,Eerste Divisie,2026/27,10,7,628,2,0,1,0,15,16,9,5,2.1497,0.1433,1.2898,0.7166,Forward,351022
 Jurre Van Aken,FC Dordrecht,Eerste Divisie,2026/27,16,10,938,0,0,1,0,9,14,3,1,0.8635,0.0959,0.2878,0.0959,Right Back,321095
-Lorenzo Riccio,FC Dordrecht,Eerste Divisie,2026/27,14,11,988,2,0,2,0,18,21,14,5,1.6397,0.1822,1.2753,0.4555,Left Midfielder,390134
+Lorenzo Riccio,FC Dordrecht,Eerste Divisie,2026/27,15,12,1075,3,0,2,1,20,23,18,8,1.6744,0.2512,1.507,0.6698,Left Midfielder,390134
 Lucas Gardenier,FC Dordrecht,Eerste Divisie,2026/27,6,1,159,0,0,0,0,1,4,2,1,0.566,0.0,1.1321,0.566,Substitute,412897
 Lucas Román,FC Dordrecht,Eerste Divisie,2026/27,8,3,345,1,1,0,0,3,12,5,3,0.7826,0.0,1.3043,0.7826,Substitute,336525
-Lucas Woudenberg,FC Dordrecht,Eerste Divisie,2026/27,7,5,424,0,0,0,1,7,2,2,0,1.4858,0.2123,0.4245,0.0,Center Defender,178975
-Martin Vetkal,FC Dordrecht,Eerste Divisie,2026/27,17,15,1124,3,0,3,0,20,15,19,6,1.6014,0.2402,1.5214,0.4804,Attacking Midfielder,354886
+Lucas Woudenberg,FC Dordrecht,Eerste Divisie,2026/27,8,5,425,0,0,0,1,7,2,2,0,1.4824,0.2118,0.4235,0.0,Substitute,178975
+Martin Vetkal,FC Dordrecht,Eerste Divisie,2026/27,18,16,1196,3,0,4,0,23,15,22,6,1.7308,0.301,1.6555,0.4515,Attacking Midfielder,354886
 Mohammed Jumaa,FC Dordrecht,Eerste Divisie,2026/27,1,0,13,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,5333341
-Nick Venema,FC Dordrecht,Eerste Divisie,2026/27,7,5,435,0,1,0,0,4,2,10,3,0.8276,0.0,2.069,0.6207,Attacking Midfielder Right,241061
-Nicolás Rossi,FC Dordrecht,Eerste Divisie,2026/27,14,9,713,2,2,2,0,14,9,15,5,1.7672,0.2525,1.8934,0.6311,Attacking Midfielder Left,317957
-Robin Van Asten,FC Dordrecht,Eerste Divisie,2026/27,13,6,695,1,1,0,0,12,3,12,3,1.554,0.0,1.554,0.3885,Substitute,408549
+Nick Venema,FC Dordrecht,Eerste Divisie,2026/27,8,5,436,0,1,1,0,5,2,10,3,1.0321,0.2064,2.0642,0.6193,Attacking Midfielder Right,241061
+Nicolás Rossi,FC Dordrecht,Eerste Divisie,2026/27,15,9,731,2,3,2,0,14,9,15,5,1.7237,0.2462,1.8468,0.6156,Substitute,317957
+Robin Van Asten,FC Dordrecht,Eerste Divisie,2026/27,14,6,713,1,1,0,0,12,3,12,3,1.5147,0.0,1.5147,0.3787,Substitute,408549
 Rocharnio Lenz,FC Dordrecht,Eerste Divisie,2026/27,1,0,7,1,0,0,0,0,0,1,1,0.0,0.0,12.8571,12.8571,Substitute,5326036
 Sem Valk,FC Dordrecht,Eerste Divisie,2026/27,2,2,180,0,0,0,0,1,0,2,2,0.5,0.0,1.0,1.0,Center Right Defender,319369
-Senne Vugts,FC Dordrecht,Eerste Divisie,2026/27,17,13,1208,2,0,3,0,11,25,13,4,0.8195,0.2235,0.9685,0.298,Right Midfielder,398632
+Senne Vugts,FC Dordrecht,Eerste Divisie,2026/27,18,14,1298,2,0,4,0,12,27,13,4,0.832,0.2773,0.9014,0.2773,Right Midfielder,398632
 Siginho Gerardo,FC Dordrecht,Eerste Divisie,2026/27,14,1,345,0,0,1,0,8,11,11,2,2.087,0.2609,2.8696,0.5217,Substitute,393639
-Stan Hendrikx,FC Dordrecht,Eerste Divisie,2026/27,13,13,1170,1,2,3,0,13,6,8,3,1.0,0.2308,0.6154,0.2308,Center Left Defender,324740
+Stan Hendrikx,FC Dordrecht,Eerste Divisie,2026/27,14,14,1260,1,2,3,0,14,6,10,3,1.0,0.2143,0.7143,0.2143,Center Left Defender,324740
 Tim Coremans,FC Dordrecht,Eerste Divisie,2026/27,8,8,720,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,137782
 Yanick van Osch,FC Dordrecht,Eerste Divisie,2026/27,2,2,180,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,212346
 Yannis M'Bemba,FC Dordrecht,Eerste Divisie,2026/27,7,4,317,0,1,0,0,6,3,0,0,1.7035,0.0,0.0,0.0,Substitute,324394
@@ -4524,42 +4525,43 @@ Vincent Poppler,Heracles Almelo,Eerste Divisie,2026/27,1,0,6,0,0,0,0,0,0,1,0,0.0
 Adam Ouaziz,Jong AZ,Eerste Divisie,2026/27,1,0,17,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,411863
 Andrea Natali,Jong AZ,Eerste Divisie,2026/27,11,11,814,1,1,0,0,6,11,3,1,0.6634,0.0,0.3317,0.1106,Center Right Defender,386238
 Ayoub Oufkir,Jong AZ,Eerste Divisie,2026/27,3,3,265,3,0,1,0,6,2,15,5,2.0377,0.3396,5.0943,1.6981,Attacking Midfielder Right,389354
-Bendegúz Kovács,Jong AZ,Eerste Divisie,2026/27,7,7,459,5,1,1,0,17,11,21,9,3.3333,0.1961,4.1176,1.7647,Forward,408528
+Bendegúz Kovács,Jong AZ,Eerste Divisie,2026/27,8,8,504,5,1,1,0,17,13,22,9,3.0357,0.1786,3.9286,1.6071,Forward,408528
 Billy Van Duijl,Jong AZ,Eerste Divisie,2026/27,2,2,180,0,0,0,0,0,2,1,0,0.0,0.0,0.5,0.0,Center Left Defender,340532
-Bohdan Budko,Jong AZ,Eerste Divisie,2026/27,10,2,300,1,1,0,0,6,2,7,3,1.8,0.0,2.1,0.9,Substitute,380175
+Bohdan Budko,Jong AZ,Eerste Divisie,2026/27,11,3,377,1,1,0,0,7,4,8,3,1.6711,0.0,1.9098,0.7162,Substitute,380175
 Chavarello Hellings,Jong AZ,Eerste Divisie,2026/27,1,0,24,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3131369
 Enoch Mastoras,Jong AZ,Eerste Divisie,2026/27,2,2,90,0,0,0,0,1,0,0,0,1.0,0.0,0.0,0.0,Right Midfielder,358555
 Frej Elkjaer,Jong AZ,Eerste Divisie,2026/27,14,9,849,2,0,0,0,5,6,11,6,0.53,0.0,1.1661,0.636,Center Left Defender,384064
 Gijs Groot,Jong AZ,Eerste Divisie,2026/27,2,0,74,0,0,0,0,0,0,1,0,0.0,0.0,1.2162,0.0,Substitute,3145036
 Hessel De Wit,Jong AZ,Eerste Divisie,2026/27,13,13,1008,2,3,0,0,9,15,17,6,0.8036,0.0,1.5179,0.5357,Attacking Midfielder,402624
 Hobie Verhulst,Jong AZ,Eerste Divisie,2026/27,1,1,90,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,150166
-Ismail Ka,Jong AZ,Eerste Divisie,2026/27,5,5,450,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,395894
-Jasper Hartog,Jong AZ,Eerste Divisie,2026/27,7,4,405,6,2,1,0,3,7,28,17,0.6667,0.2222,6.2222,3.7778,Substitute,347443
+Ismail Ka,Jong AZ,Eerste Divisie,2026/27,6,6,540,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,395894
+Jahmael Ampofo,Jong AZ,Eerste Divisie,2026/27,1,0,20,0,0,0,0,1,1,0,0,4.5,0.0,0.0,0.0,Substitute,5335770
+Jasper Hartog,Jong AZ,Eerste Divisie,2026/27,8,5,450,6,2,1,0,3,8,28,17,0.6,0.2,5.6,3.4,Attacking Midfielder Right,347443
 Jeremiah Esajas,Jong AZ,Eerste Divisie,2026/27,6,3,247,1,0,1,0,2,0,1,1,0.7287,0.3644,0.3644,0.3644,Left Back,358556
 Jerolldino Bergraaf,Jong AZ,Eerste Divisie,2026/27,13,7,655,4,1,1,0,10,13,24,11,1.374,0.1374,3.2977,1.5115,Substitute,388592
-Jesper Zwart,Jong AZ,Eerste Divisie,2026/27,17,17,1530,0,4,1,0,18,18,13,5,1.0588,0.0588,0.7647,0.2941,Right Back,409683
-Julian Oerip,Jong AZ,Eerste Divisie,2026/27,14,13,1128,3,4,4,0,16,7,36,17,1.2766,0.3191,2.8723,1.3564,Left Midfielder,347263
+Jesper Zwart,Jong AZ,Eerste Divisie,2026/27,18,18,1620,0,4,1,0,19,19,13,5,1.0556,0.0556,0.7222,0.2778,Right Back,409683
+Julian Oerip,Jong AZ,Eerste Divisie,2026/27,15,14,1218,3,5,4,0,16,8,39,19,1.1823,0.2956,2.8818,1.4039,Left Midfielder,347263
 Julian Sijbrands,Jong AZ,Eerste Divisie,2026/27,12,8,722,1,0,1,0,11,14,7,1,1.3712,0.1247,0.8726,0.1247,Right Midfielder,416393
 Kevin Toppenberg,Jong AZ,Eerste Divisie,2026/27,11,4,415,0,0,1,0,8,6,10,2,1.7349,0.2169,2.1687,0.4337,Substitute,351052
-Kevin Van Ouytsel,Jong AZ,Eerste Divisie,2026/27,2,0,51,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,411862
-Kiani Inge,Jong AZ,Eerste Divisie,2026/27,13,6,683,0,0,0,0,9,14,4,1,1.1859,0.0,0.5271,0.1318,Substitute,402625
+Kevin Van Ouytsel,Jong AZ,Eerste Divisie,2026/27,3,0,96,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,411862
+Kiani Inge,Jong AZ,Eerste Divisie,2026/27,14,7,765,0,0,0,0,9,14,5,1,1.0588,0.0,0.5882,0.1176,Substitute,402625
 Kiyani Zeggen,Jong AZ,Eerste Divisie,2026/27,7,7,630,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,371407
 Matej Sin,Jong AZ,Eerste Divisie,2026/27,2,2,90,0,0,0,0,1,0,1,0,1.0,0.0,1.0,0.0,Right Forward,382643
-Mathijs Menu,Jong AZ,Eerste Divisie,2026/27,14,8,840,0,0,1,1,12,7,7,2,1.2857,0.2143,0.75,0.2143,Substitute,394410
+Mathijs Menu,Jong AZ,Eerste Divisie,2026/27,15,9,930,0,0,1,1,12,9,7,2,1.1613,0.1935,0.6774,0.1935,Substitute,394410
 Maxim Dekker,Jong AZ,Eerste Divisie,2026/27,1,0,29,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,318531
-Melle Roede,Jong AZ,Eerste Divisie,2026/27,7,2,179,0,1,0,0,1,5,0,0,0.5028,0.0,0.0,0.0,Substitute,413665
-Rayan Atikallah,Jong AZ,Eerste Divisie,2026/27,6,2,208,0,0,0,0,5,4,0,0,2.1635,0.0,0.0,0.0,Substitute,387481
+Melle Roede,Jong AZ,Eerste Divisie,2026/27,8,3,249,0,1,0,0,2,5,0,0,0.7229,0.0,0.0,0.0,Substitute,413665
+Rayan Atikallah,Jong AZ,Eerste Divisie,2026/27,7,2,216,0,0,0,0,5,4,0,0,2.0833,0.0,0.0,0.0,Substitute,387481
 Rick Luijer,Jong AZ,Eerste Divisie,2026/27,1,0,3,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3100712
-Rio Robbemond,Jong AZ,Eerste Divisie,2026/27,16,15,1212,3,1,3,0,18,15,19,7,1.3366,0.2228,1.4109,0.5198,Right Midfielder,380172
-Rion Ichihara,Jong AZ,Eerste Divisie,2026/27,6,6,540,0,0,0,0,3,11,1,0,0.5,0.0,0.1667,0.0,Center Right Defender,362961
+Rio Robbemond,Jong AZ,Eerste Divisie,2026/27,17,16,1302,3,1,4,0,21,15,21,8,1.4516,0.2765,1.4516,0.553,Right Midfielder,380172
+Rion Ichihara,Jong AZ,Eerste Divisie,2026/27,7,7,585,0,0,0,0,4,12,1,0,0.6154,0.0,0.1538,0.0,Center Right Defender,362961
 Rome-Jayden Owusu-Oduro,Jong AZ,Eerste Divisie,2026/27,4,4,360,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,332466
 Sam De Grand,Jong AZ,Eerste Divisie,2026/27,3,3,220,0,0,0,0,1,0,0,0,0.4091,0.0,0.0,0.0,Left Back,384654
-Saviola Saffoe,Jong AZ,Eerste Divisie,2026/27,9,4,426,0,1,0,0,8,3,0,0,1.6901,0.0,0.0,0.0,Substitute,403269
+Saviola Saffoe,Jong AZ,Eerste Divisie,2026/27,10,4,471,0,1,1,0,9,3,0,0,1.7197,0.1911,0.0,0.0,Substitute,403269
 Sem van Duijn,Jong AZ,Eerste Divisie,2026/27,1,1,61,0,0,0,0,0,0,2,1,0.0,0.0,2.9508,1.4754,Attacking Midfielder Left,325219
 Tycho De Wit,Jong AZ,Eerste Divisie,2026/27,11,8,764,2,4,0,0,10,8,16,6,1.178,0.0,1.8848,0.7068,Attacking Midfielder Left,415003
-Tómas Jóhannessen,Jong AZ,Eerste Divisie,2026/27,1,0,45,0,0,0,0,1,1,0,0,2.0,0.0,0.0,0.0,Substitute,395147
+Tómas Jóhannessen,Jong AZ,Eerste Divisie,2026/27,2,0,58,0,0,0,0,1,1,0,0,1.5517,0.0,0.0,0.0,Substitute,395147
 Wassim Bouziane,Jong AZ,Eerste Divisie,2026/27,5,5,305,0,0,0,0,2,4,7,2,0.5902,0.0,2.0656,0.5902,Attacking Midfielder Left,398766
-Yoël Van Den Ban,Jong AZ,Eerste Divisie,2026/27,10,3,456,2,1,1,0,7,5,7,2,1.3816,0.1974,1.3816,0.3947,Substitute,367999
+Yoël Van Den Ban,Jong AZ,Eerste Divisie,2026/27,11,3,501,3,1,2,0,9,6,8,3,1.6168,0.3593,1.4371,0.5389,Substitute,367999
 Abdoulaye Camara,Jong Ajax,Eerste Divisie,2026/27,4,0,44,1,0,0,0,0,0,2,1,0.0,0.0,4.0909,2.0455,Substitute,400788
 Anass Moumane,Jong Ajax,Eerste Divisie,2026/27,3,0,37,0,0,0,0,1,0,4,1,2.4324,0.0,9.7297,2.4324,Substitute,3124023
 Avery Appiah,Jong Ajax,Eerste Divisie,2026/27,9,5,464,0,2,1,0,6,9,0,0,1.1638,0.194,0.0,0.0,Right Back,375486
@@ -4593,47 +4595,47 @@ Younes Elias Mechrouch,Jong Ajax,Eerste Divisie,2026/27,1,0,4,0,0,0,0,0,0,0,0,0.
 Abdullah Aslani,Jong FC Utrecht,Eerste Divisie,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3099711
 Bjorn Menzo,Jong FC Utrecht,Eerste Divisie,2026/27,14,11,1012,3,4,0,1,15,14,30,13,1.334,0.0889,2.668,1.1561,Substitute,399047
 Donovan Afrifa,Jong FC Utrecht,Eerste Divisie,2026/27,2,0,38,0,0,0,0,1,0,0,0,2.3684,0.0,0.0,0.0,Substitute,3145033
-Driss Laaouina,Jong FC Utrecht,Eerste Divisie,2026/27,17,14,1201,0,2,1,0,17,6,11,2,1.2739,0.0749,0.8243,0.1499,Left Midfielder,419219
+Driss Laaouina,Jong FC Utrecht,Eerste Divisie,2026/27,18,15,1291,0,2,1,0,18,7,12,2,1.2548,0.0697,0.8366,0.1394,Left Midfielder,419219
 Emeka Adeile,Jong FC Utrecht,Eerste Divisie,2026/27,1,1,57,0,0,1,0,2,1,0,0,3.1579,1.5789,0.0,0.0,Left Back,358580
-Emmanuel Owen,Jong FC Utrecht,Eerste Divisie,2026/27,15,15,1172,6,1,1,0,27,23,34,10,2.0734,0.0768,2.6109,0.7679,Attacking Midfielder Right,419917
-Ferdinand Pohl,Jong FC Utrecht,Eerste Divisie,2026/27,11,11,845,0,0,0,0,12,10,16,1,1.2781,0.0,1.7041,0.1065,Center Right Defender,408701
+Emmanuel Owen,Jong FC Utrecht,Eerste Divisie,2026/27,16,15,1203,6,1,1,0,27,23,36,11,2.02,0.0748,2.6933,0.8229,Attacking Midfielder Right,419917
+Ferdinand Pohl,Jong FC Utrecht,Eerste Divisie,2026/27,12,12,935,0,0,0,0,12,10,16,1,1.1551,0.0,1.5401,0.0963,Center Right Defender,408701
 Jamie Schuldes,Jong FC Utrecht,Eerste Divisie,2026/27,14,12,1089,2,0,2,0,14,10,12,4,1.157,0.1653,0.9917,0.3306,Center Right Defender,388684
-Jaygo Van Ommeren,Jong FC Utrecht,Eerste Divisie,2026/27,10,7,591,3,0,0,0,10,5,11,3,1.5228,0.0,1.6751,0.4569,Substitute,399048
+Jaygo Van Ommeren,Jong FC Utrecht,Eerste Divisie,2026/27,11,8,658,3,0,0,0,10,5,11,3,1.3678,0.0,1.5046,0.4103,Substitute,399048
 Jerayno Hunte,Jong FC Utrecht,Eerste Divisie,2026/27,4,0,51,1,0,0,0,1,0,5,1,1.7647,0.0,8.8235,1.7647,Substitute,3125073
 Jespen Eujen,Jong FC Utrecht,Eerste Divisie,2026/27,2,0,29,0,0,0,0,3,1,2,0,9.3103,0.0,6.2069,0.0,Substitute,3125074
 Jessey Sneijder,Jong FC Utrecht,Eerste Divisie,2026/27,4,1,191,0,0,0,0,1,5,6,0,0.4712,0.0,2.8272,0.0,Substitute,406253
-Kenji Goes,Jong FC Utrecht,Eerste Divisie,2026/27,9,2,210,0,0,1,0,1,1,1,1,0.4286,0.4286,0.4286,0.4286,Substitute,419221
-Kevin Gadellaa,Jong FC Utrecht,Eerste Divisie,2026/27,7,7,630,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,313006
+Kenji Goes,Jong FC Utrecht,Eerste Divisie,2026/27,10,2,233,0,0,1,0,1,1,1,1,0.3863,0.3863,0.3863,0.3863,Substitute,419221
+Kevin Gadellaa,Jong FC Utrecht,Eerste Divisie,2026/27,8,8,720,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,313006
 Levi Rietveld,Jong FC Utrecht,Eerste Divisie,2026/27,10,4,345,0,0,0,0,10,4,5,2,2.6087,0.0,1.3043,0.5217,Substitute,3125075
-Massien Ghaddari,Jong FC Utrecht,Eerste Divisie,2026/27,17,17,1494,4,6,3,0,28,26,33,10,1.6867,0.1807,1.988,0.6024,Center Midfielder,382789
+Massien Ghaddari,Jong FC Utrecht,Eerste Divisie,2026/27,18,18,1584,4,6,3,0,28,27,33,10,1.5909,0.1705,1.875,0.5682,Center Midfielder,382789
 Matyáš Havelka,Jong FC Utrecht,Eerste Divisie,2026/27,3,0,61,0,0,0,0,1,1,1,0,1.4754,0.0,1.4754,0.0,Substitute,3123683
 Mees Eppink,Jong FC Utrecht,Eerste Divisie,2026/27,10,10,900,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,359675
 Mohammed Nour Bouhilal,Jong FC Utrecht,Eerste Divisie,2026/27,1,0,14,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,5334300
 Nana Gyamfi-Amoah,Jong FC Utrecht,Eerste Divisie,2026/27,6,1,151,0,0,1,0,7,8,2,0,4.1722,0.596,1.1921,0.0,Substitute,3123684
 Nick De Vos,Jong FC Utrecht,Eerste Divisie,2026/27,1,0,15,0,0,0,0,1,0,1,0,6.0,0.0,6.0,0.0,Substitute,420754
-Noa Dundas,Jong FC Utrecht,Eerste Divisie,2026/27,13,8,726,3,0,2,1,21,2,32,10,2.6033,0.3719,3.9669,1.2397,Forward,324633
-Noël Beulens,Jong FC Utrecht,Eerste Divisie,2026/27,5,3,227,0,0,0,0,1,2,0,0,0.3965,0.0,0.0,0.0,Substitute,419220
-Oualid Agougil,Jong FC Utrecht,Eerste Divisie,2026/27,2,1,68,0,1,0,0,0,2,2,0,0.0,0.0,2.6471,0.0,Substitute,355506
+Noa Dundas,Jong FC Utrecht,Eerste Divisie,2026/27,14,9,785,4,0,2,1,22,3,34,12,2.5223,0.3439,3.8981,1.3758,Forward,324633
+Noël Beulens,Jong FC Utrecht,Eerste Divisie,2026/27,6,3,250,0,0,0,0,1,2,0,0,0.36,0.0,0.0,0.0,Substitute,419220
+Oualid Agougil,Jong FC Utrecht,Eerste Divisie,2026/27,3,2,158,1,1,0,0,1,5,4,2,0.5696,0.0,2.2785,1.1392,Substitute,355506
 Per Kloosterboer,Jong FC Utrecht,Eerste Divisie,2026/27,7,7,515,0,0,0,0,8,11,0,0,1.3981,0.0,0.0,0.0,Center Left Defender,365391
-Richie Omorowa,Jong FC Utrecht,Eerste Divisie,2026/27,12,4,503,0,0,0,0,19,9,12,3,3.3996,0.0,2.1471,0.5368,Substitute,316173
+Richie Omorowa,Jong FC Utrecht,Eerste Divisie,2026/27,13,5,562,0,0,0,0,21,12,14,3,3.363,0.0,2.242,0.4804,Substitute,316173
 Thomas Reinders,Jong FC Utrecht,Eerste Divisie,2026/27,4,2,152,0,0,0,0,2,0,3,0,1.1842,0.0,1.7763,0.0,Substitute,409884
-Tijn Den Boggende,Jong FC Utrecht,Eerste Divisie,2026/27,15,7,756,0,2,0,0,10,6,12,5,1.1905,0.0,1.4286,0.5952,Substitute,379229
+Tijn Den Boggende,Jong FC Utrecht,Eerste Divisie,2026/27,16,7,787,1,2,0,0,10,7,14,6,1.1436,0.0,1.601,0.6861,Substitute,379229
 Tom Wellerdieck,Jong FC Utrecht,Eerste Divisie,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3101888
-Viggo Plantinga,Jong FC Utrecht,Eerste Divisie,2026/27,16,16,1418,0,1,5,0,10,13,10,0,0.6347,0.3173,0.6347,0.0,Left Back,406251
-Wessel Kooy,Jong FC Utrecht,Eerste Divisie,2026/27,14,14,1229,4,1,0,0,11,16,22,11,0.8055,0.0,1.6111,0.8055,Center Right Defender,340533
-Yousri Sbai,Jong FC Utrecht,Eerste Divisie,2026/27,13,12,1103,1,1,0,0,6,21,10,4,0.4896,0.0,0.816,0.3264,Right Back,399545
+Viggo Plantinga,Jong FC Utrecht,Eerste Divisie,2026/27,17,17,1508,0,2,5,0,10,14,11,0,0.5968,0.2984,0.6565,0.0,Left Back,406251
+Wessel Kooy,Jong FC Utrecht,Eerste Divisie,2026/27,15,15,1319,4,1,0,0,12,17,23,11,0.8188,0.0,1.5694,0.7506,Center Right Defender,340533
+Yousri Sbai,Jong FC Utrecht,Eerste Divisie,2026/27,14,13,1170,1,1,0,0,6,21,10,4,0.4615,0.0,0.7692,0.3077,Right Back,399545
 Amir Bouhamdi,Jong PSV,Eerste Divisie,2026/27,7,7,558,3,0,2,0,18,6,15,9,2.9032,0.3226,2.4194,1.4516,Attacking Midfielder Left,414396
-Austyn Jones,Jong PSV,Eerste Divisie,2026/27,15,10,987,6,0,3,0,9,12,31,13,0.8207,0.2736,2.8267,1.1854,Forward,410911
+Austyn Jones,Jong PSV,Eerste Divisie,2026/27,16,11,1077,7,0,3,0,11,12,34,16,0.9192,0.2507,2.8412,1.337,Forward,410911
 Ayoni Santos,Jong PSV,Eerste Divisie,2026/27,4,4,226,0,0,0,0,2,5,12,4,0.7965,0.0,4.7788,1.5929,Attacking Midfielder Left,405673
-Boet Mulders,Jong PSV,Eerste Divisie,2026/27,15,10,937,1,2,2,1,13,5,6,2,1.2487,0.2882,0.5763,0.1921,Right Midfielder,397193
+Boet Mulders,Jong PSV,Eerste Divisie,2026/27,16,11,1027,1,2,2,1,16,6,6,2,1.4021,0.2629,0.5258,0.1753,Right Midfielder,397193
 Dyran Stam,Jong PSV,Eerste Divisie,2026/27,3,0,17,0,0,0,0,1,0,0,0,5.2941,0.0,0.0,0.0,Substitute,3126264
 Esmir Bajraktarevic,Jong PSV,Eerste Divisie,2026/27,1,1,90,0,0,0,0,0,0,1,0,0.0,0.0,1.0,0.0,Attacking Midfielder Right,325410
 Essien Bassey,Jong PSV,Eerste Divisie,2026/27,5,4,340,0,0,0,0,2,2,3,0,0.5294,0.0,0.7941,0.0,Right Back,365392
-Fabian Merién,Jong PSV,Eerste Divisie,2026/27,16,16,1395,0,0,0,0,10,5,4,2,0.6452,0.0,0.2581,0.129,Center Left Defender,386881
-Fabio Kluit,Jong PSV,Eerste Divisie,2026/27,15,12,996,2,3,0,0,8,7,23,10,0.7229,0.0,2.0783,0.9036,Attacking Midfielder Left,406997
+Fabian Merién,Jong PSV,Eerste Divisie,2026/27,17,17,1485,0,0,0,0,10,5,4,2,0.6061,0.0,0.2424,0.1212,Center Left Defender,386881
+Fabio Kluit,Jong PSV,Eerste Divisie,2026/27,16,13,1065,3,3,0,0,9,7,24,11,0.7606,0.0,2.0282,0.9296,Attacking Midfielder Left,406997
 Gino Verhulst,Jong PSV,Eerste Divisie,2026/27,9,8,699,0,0,0,0,5,7,6,1,0.6438,0.0,0.7725,0.1288,Left Back,406903
 Givenciyo Sabajo,Jong PSV,Eerste Divisie,2026/27,1,0,10,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3141978
-Jairo Beerens,Jong PSV,Eerste Divisie,2026/27,9,2,291,1,0,1,0,8,7,8,5,2.4742,0.3093,2.4742,1.5464,Substitute,408950
+Jairo Beerens,Jong PSV,Eerste Divisie,2026/27,10,3,381,1,1,1,0,11,8,10,7,2.5984,0.2362,2.3622,1.6535,Substitute,408950
 Jim Koller,Jong PSV,Eerste Divisie,2026/27,6,4,295,0,2,0,0,5,5,6,2,1.5254,0.0,1.8305,0.6102,Forward,388509
 Joel Van Den Berg,Jong PSV,Eerste Divisie,2026/27,3,3,262,2,0,1,0,4,5,8,3,1.374,0.3435,2.7481,1.0305,Left Midfielder,384374
 Jordy Bawuah,Jong PSV,Eerste Divisie,2026/27,3,3,270,0,0,0,0,6,6,5,3,2.0,0.0,1.6667,1.0,Right Midfielder,371409
@@ -4641,23 +4643,23 @@ Jorvimar Martina,Jong PSV,Eerste Divisie,2026/27,1,1,60,0,0,0,0,0,1,1,0,0.0,0.0,
 Keziah Oteng-Mensah,Jong PSV,Eerste Divisie,2026/27,5,1,85,0,0,0,0,2,0,2,0,2.1176,0.0,2.1176,0.0,Substitute,403782
 Khadim Ngom,Jong PSV,Eerste Divisie,2026/27,6,6,540,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,388575
 King Duah,Jong PSV,Eerste Divisie,2026/27,1,0,14,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3136864
-Kyano Penso,Jong PSV,Eerste Divisie,2026/27,14,10,946,1,2,0,0,5,7,5,4,0.4757,0.0,0.4757,0.3805,Right Back,3127962
+Kyano Penso,Jong PSV,Eerste Divisie,2026/27,15,11,1015,1,2,0,0,7,7,5,4,0.6207,0.0,0.4433,0.3547,Right Back,3127962
 Lyfe Oldenstam,Jong PSV,Eerste Divisie,2026/27,4,1,126,0,0,0,0,3,2,1,0,2.1429,0.0,0.7143,0.0,Substitute,396637
-Madi Monamay,Jong PSV,Eerste Divisie,2026/27,13,11,978,0,1,1,1,15,6,5,0,1.3804,0.184,0.4601,0.0,Center Left Defender,354895
+Madi Monamay,Jong PSV,Eerste Divisie,2026/27,14,11,999,0,1,1,1,15,6,5,0,1.3514,0.1802,0.4505,0.0,Center Left Defender,354895
 Manuel Bahaty,Jong PSV,Eerste Divisie,2026/27,5,2,177,0,0,1,0,3,0,2,0,1.5254,0.5085,1.0169,0.0,Substitute,386883
 Mathieu Buyens,Jong PSV,Eerste Divisie,2026/27,1,0,9,0,0,0,0,0,0,1,0,0.0,0.0,10.0,0.0,Substitute,410550
-Michael Bresser,Jong PSV,Eerste Divisie,2026/27,14,12,1085,0,1,2,0,14,5,1,0,1.1613,0.1659,0.0829,0.0,Center Right Defender,386882
-Mikkel Hansen,Jong PSV,Eerste Divisie,2026/27,6,5,330,0,0,1,0,4,6,14,3,1.0909,0.2727,3.8182,0.8182,Forward,399511
+Michael Bresser,Jong PSV,Eerste Divisie,2026/27,15,13,1175,0,1,3,0,17,5,1,0,1.3021,0.2298,0.0766,0.0,Center Right Defender,386882
+Mikkel Hansen,Jong PSV,Eerste Divisie,2026/27,7,6,420,1,0,1,0,4,8,18,4,0.8571,0.2143,3.8571,0.8571,Forward,399511
 Nick Olij,Jong PSV,Eerste Divisie,2026/27,2,2,180,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,190976
 Noah Fernandez,Jong PSV,Eerste Divisie,2026/27,3,3,212,0,0,0,0,4,3,0,0,1.6981,0.0,0.0,0.0,Left Midfielder,386885
 Philip Holseter-Karlsen,Jong PSV,Eerste Divisie,2026/27,8,2,235,0,1,0,0,0,1,2,0,0.0,0.0,0.766,0.0,Substitute,415261
-Rivas Manuhutu,Jong PSV,Eerste Divisie,2026/27,11,5,556,0,1,0,0,7,7,3,0,1.1331,0.0,0.4856,0.0,Substitute,395980
+Rivas Manuhutu,Jong PSV,Eerste Divisie,2026/27,12,6,646,0,1,0,0,8,9,3,0,1.1146,0.0,0.418,0.0,Substitute,395980
 Sami Ouaissa,Jong PSV,Eerste Divisie,2026/27,1,1,45,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Attacking Midfielder Right,346896
-Samuel Chukwuebuka Dumbili,Jong PSV,Eerste Divisie,2026/27,15,6,664,2,0,0,0,6,8,13,7,0.8133,0.0,1.762,0.9488,Substitute,3127961
-Shuryjano Cornecion,Jong PSV,Eerste Divisie,2026/27,13,12,1025,3,3,2,0,15,13,27,16,1.3171,0.1756,2.3707,1.4049,Attacking Midfielder,416395
+Samuel Chukwuebuka Dumbili,Jong PSV,Eerste Divisie,2026/27,16,6,685,2,0,0,0,7,8,13,7,0.9197,0.0,1.708,0.9197,Substitute,3127961
+Shuryjano Cornecion,Jong PSV,Eerste Divisie,2026/27,14,13,1115,3,5,2,0,17,14,29,16,1.3722,0.1614,2.3408,1.2915,Attacking Midfielder,416395
 Sol Sidibe,Jong PSV,Eerste Divisie,2026/27,17,13,1172,2,2,1,0,13,21,16,9,0.9983,0.0768,1.2287,0.6911,Left Midfielder,366851
 Sébas Ditmer,Jong PSV,Eerste Divisie,2026/27,1,0,2,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,415125
-Tijn Smolenaars,Jong PSV,Eerste Divisie,2026/27,9,9,810,0,0,1,0,1,4,0,0,0.1111,0.1111,0.0,0.0,Goalkeeper,343607
+Tijn Smolenaars,Jong PSV,Eerste Divisie,2026/27,10,10,900,0,0,1,0,1,4,0,0,0.1,0.1,0.0,0.0,Goalkeeper,343607
 Yarek Gasiorowski,Jong PSV,Eerste Divisie,2026/27,1,1,90,0,0,0,0,1,0,1,0,1.0,0.0,1.0,0.0,Center Left Defender,364814
 Delano Asante,MVV Maastricht,Eerste Divisie,2026/27,18,15,1311,0,2,2,0,7,26,16,5,0.4805,0.1373,1.0984,0.3432,Right Forward,298506
 Elias Sierra,MVV Maastricht,Eerste Divisie,2026/27,18,17,1541,5,2,2,0,19,6,19,11,1.1097,0.1168,1.1097,0.6424,Right Midfielder,301706
@@ -4758,30 +4760,30 @@ Nadir Maoujoudi,Roda JC Kerkrade,Eerste Divisie,2026/27,3,0,21,0,0,0,0,0,0,2,1,0
 Noah Crabu,Roda JC Kerkrade,Eerste Divisie,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,422006
 Rayan Khoums,Roda JC Kerkrade,Eerste Divisie,2026/27,3,0,67,0,0,0,0,1,0,2,1,1.3433,0.0,2.6866,1.3433,Substitute,3144254
 Xander Van Den Berg,Roda JC Kerkrade,Eerste Divisie,2026/27,17,5,616,0,2,0,0,14,13,6,0,2.0455,0.0,0.8766,0.0,Substitute,373015
-Alvaro Henry,TOP Oss,Eerste Divisie,2026/27,7,5,401,0,0,0,1,6,9,0,0,1.3466,0.2244,0.0,0.0,Right Back,357230
+Alvaro Henry,TOP Oss,Eerste Divisie,2026/27,8,6,455,0,0,0,1,7,9,0,0,1.3846,0.1978,0.0,0.0,Right Back,357230
 Andy Visser,TOP Oss,Eerste Divisie,2026/27,11,4,396,3,0,1,0,8,12,11,7,1.8182,0.2273,2.5,1.5909,Substitute,377564
-Ckene Doucouré,TOP Oss,Eerste Divisie,2026/27,14,0,320,0,2,1,0,6,9,10,3,1.6875,0.2812,2.8125,0.8438,Substitute,305602
-Delano Vianello,TOP Oss,Eerste Divisie,2026/27,17,17,1530,0,1,1,0,12,8,4,1,0.7059,0.0588,0.2353,0.0588,Center Left Defender,287108
-Franslyn Nsingi,TOP Oss,Eerste Divisie,2026/27,16,13,918,5,2,2,0,20,19,33,10,1.9608,0.1961,3.2353,0.9804,Forward,333673
+Ckene Doucouré,TOP Oss,Eerste Divisie,2026/27,15,1,379,0,2,1,0,7,9,10,3,1.6623,0.2375,2.3747,0.7124,Substitute,305602
+Delano Vianello,TOP Oss,Eerste Divisie,2026/27,18,18,1620,0,1,1,0,12,8,4,1,0.6667,0.0556,0.2222,0.0556,Center Left Defender,287108
+Franslyn Nsingi,TOP Oss,Eerste Divisie,2026/27,17,13,949,5,2,2,0,22,19,35,12,2.0864,0.1897,3.3193,1.138,Forward,333673
 Ilounga Pata,TOP Oss,Eerste Divisie,2026/27,15,15,1246,0,2,0,0,13,21,2,0,0.939,0.0,0.1445,0.0,Right Back,324605
 Jacey Pansa,TOP Oss,Eerste Divisie,2026/27,1,0,21,0,1,0,0,0,1,1,1,0.0,0.0,4.2857,4.2857,Substitute,3103646
-Jafar Bynoe,TOP Oss,Eerste Divisie,2026/27,10,4,324,0,0,2,0,11,3,3,0,3.0556,0.5556,0.8333,0.0,Substitute,324469
+Jafar Bynoe,TOP Oss,Eerste Divisie,2026/27,11,5,394,0,0,2,0,13,3,3,0,2.9695,0.4569,0.6853,0.0,Substitute,324469
 Jay Kuiper,TOP Oss,Eerste Divisie,2026/27,1,0,7,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,383943
-Julian Kuijpers,TOP Oss,Eerste Divisie,2026/27,16,16,1350,0,2,2,0,18,10,2,1,1.2,0.1333,0.1333,0.0667,Left Back,333621
-Justin Mathieu,TOP Oss,Eerste Divisie,2026/27,14,12,1007,0,7,4,0,6,14,8,2,0.5362,0.3575,0.715,0.1787,Left Midfielder,191331
-Kyanno Lorenzo Miranda De Brito E Silva,TOP Oss,Eerste Divisie,2026/27,11,5,434,1,0,1,0,10,2,10,2,2.0737,0.2074,2.0737,0.4147,Substitute,3113465
+Julian Kuijpers,TOP Oss,Eerste Divisie,2026/27,17,16,1386,0,2,3,0,19,11,2,1,1.2338,0.1948,0.1299,0.0649,Left Back,333621
+Justin Mathieu,TOP Oss,Eerste Divisie,2026/27,15,12,1038,0,7,4,0,6,14,10,3,0.5202,0.3468,0.8671,0.2601,Left Midfielder,191331
+Kyanno Lorenzo Miranda De Brito E Silva,TOP Oss,Eerste Divisie,2026/27,12,6,493,1,0,1,0,12,2,10,2,2.1907,0.1826,1.8256,0.3651,Substitute,3113465
 Lars Mol,TOP Oss,Eerste Divisie,2026/27,13,1,282,0,0,1,0,2,1,4,0,0.6383,0.3191,1.2766,0.0,Substitute,368303
 Leonel Miguel,TOP Oss,Eerste Divisie,2026/27,14,13,1161,0,0,0,0,13,29,4,1,1.0078,0.0,0.3101,0.0775,Center Right Defender,295989
-Marcelencio Esajas,TOP Oss,Eerste Divisie,2026/27,17,16,1372,1,1,3,0,25,18,5,1,1.6399,0.1968,0.328,0.0656,Center Midfielder,304481
-Mauresmo Hinoke,TOP Oss,Eerste Divisie,2026/27,17,15,1265,6,0,1,0,26,25,29,12,1.8498,0.0711,2.0632,0.8538,Left Forward,385016
-Maurilio De Lannoy,TOP Oss,Eerste Divisie,2026/27,17,14,1164,5,1,0,0,5,3,18,8,0.3866,0.0,1.3918,0.6186,Right Forward,350565
-Maxim Mariani,TOP Oss,Eerste Divisie,2026/27,6,3,331,2,0,2,0,6,2,3,2,1.6314,0.5438,0.8157,0.5438,Substitute,357009
+Marcelencio Esajas,TOP Oss,Eerste Divisie,2026/27,18,17,1462,1,1,3,0,26,18,5,1,1.6005,0.1847,0.3078,0.0616,Center Midfielder,304481
+Mauresmo Hinoke,TOP Oss,Eerste Divisie,2026/27,18,16,1355,6,0,2,0,26,30,30,12,1.7269,0.1328,1.9926,0.797,Left Forward,385016
+Maurilio De Lannoy,TOP Oss,Eerste Divisie,2026/27,18,14,1195,5,1,0,0,5,4,20,9,0.3766,0.0,1.5063,0.6778,Right Forward,350565
+Maxim Mariani,TOP Oss,Eerste Divisie,2026/27,7,4,421,2,0,2,0,9,4,5,3,1.924,0.4276,1.0689,0.6413,Center Right Defender,357009
 Mert Erkan,TOP Oss,Eerste Divisie,2026/27,7,2,215,0,1,0,0,4,2,3,1,1.6744,0.0,1.2558,0.4186,Substitute,397549
-Mike Havekotte,TOP Oss,Eerste Divisie,2026/27,17,17,1530,0,0,1,0,0,2,0,0,0.0,0.0588,0.0,0.0,Goalkeeper,192714
-Milo Horemans,TOP Oss,Eerste Divisie,2026/27,8,0,173,1,0,0,0,3,1,4,1,1.5607,0.0,2.0809,0.5202,Substitute,365948
-Quint Jansen,TOP Oss,Eerste Divisie,2026/27,7,0,108,0,0,0,0,1,0,1,0,0.8333,0.0,0.8333,0.0,Substitute,284206
-Richard van der Venne,TOP Oss,Eerste Divisie,2026/27,16,15,1221,1,1,5,0,24,15,27,9,1.769,0.3686,1.9902,0.6634,Right Midfielder,223765
-Thomas Cox,TOP Oss,Eerste Divisie,2026/27,1,0,16,0,0,0,0,1,0,1,0,5.625,0.0,5.625,0.0,Substitute,367522
+Mike Havekotte,TOP Oss,Eerste Divisie,2026/27,18,18,1620,0,0,1,0,0,2,0,0,0.0,0.0556,0.0,0.0,Goalkeeper,192714
+Milo Horemans,TOP Oss,Eerste Divisie,2026/27,9,1,232,1,0,0,0,3,3,5,1,1.1638,0.0,1.9397,0.3879,Substitute,365948
+Quint Jansen,TOP Oss,Eerste Divisie,2026/27,8,0,117,0,0,0,0,1,0,1,0,0.7692,0.0,0.7692,0.0,Substitute,284206
+Richard van der Venne,TOP Oss,Eerste Divisie,2026/27,17,15,1241,1,1,5,0,24,15,28,9,1.7405,0.3626,2.0306,0.6527,Right Midfielder,223765
+Thomas Cox,TOP Oss,Eerste Divisie,2026/27,2,1,97,0,0,0,0,1,0,1,0,0.9278,0.0,0.9278,0.0,Substitute,367522
 Alex Schalk,VVV-Venlo,Eerste Divisie,2026/27,5,4,261,2,2,1,0,4,1,7,4,1.3793,0.3448,2.4138,1.3793,Center Left Forward,157894
 Amir Rais,VVV-Venlo,Eerste Divisie,2026/27,9,0,181,1,0,0,0,4,11,9,3,1.989,0.0,4.4751,1.4917,Substitute,365023
 Andreas Verstraeten,VVV-Venlo,Eerste Divisie,2026/27,12,7,735,1,0,1,0,10,7,7,1,1.2245,0.1224,0.8571,0.1224,Substitute,365949
@@ -4808,30 +4810,30 @@ Tristan Schenkhuizen,VVV-Venlo,Eerste Divisie,2026/27,15,15,1259,1,0,0,0,9,16,15
 Youri Schoonderwaldt,VVV-Venlo,Eerste Divisie,2026/27,17,17,1530,0,0,1,0,0,2,0,0,0.0,0.0588,0.0,0.0,Goalkeeper,291354
 Yousri El Anbri,VVV-Venlo,Eerste Divisie,2026/27,5,1,151,0,0,1,0,1,0,0,0,0.596,0.596,0.0,0.0,Substitute,394409
 Alexander Büttner,Vitesse,Eerste Divisie,2026/27,13,3,362,0,1,1,0,3,11,6,1,0.7459,0.2486,1.4917,0.2486,Substitute,124933
-Ayman Sellouf,Vitesse,Eerste Divisie,2026/27,17,17,1386,2,0,4,0,16,16,33,9,1.039,0.2597,2.1429,0.5844,Attacking Midfielder Left,291728
-Chiel Keizer,Vitesse,Eerste Divisie,2026/27,9,9,750,0,0,3,0,12,5,18,4,1.44,0.36,2.16,0.48,Left Back,340891
-Connor van den Berg,Vitesse,Eerste Divisie,2026/27,15,15,1314,0,1,0,1,2,2,0,0,0.137,0.0685,0.0,0.0,Goalkeeper,291228
-Eduard Probst,Vitesse,Eerste Divisie,2026/27,13,3,321,0,0,0,0,6,6,3,0,1.6822,0.0,0.8411,0.0,Substitute,345121
-Filipe De Carvalho Ferreira,Vitesse,Eerste Divisie,2026/27,17,15,1036,2,4,0,0,9,13,8,2,0.7819,0.0,0.695,0.1737,Attacking Midfielder Right,320851
-Hylke Van Der Mast,Vitesse,Eerste Divisie,2026/27,2,0,53,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,406252
-Jeredy Hilterman,Vitesse,Eerste Divisie,2026/27,10,3,350,2,0,1,0,6,2,11,5,1.5429,0.2571,2.8286,1.2857,Substitute,262471
+Ayman Sellouf,Vitesse,Eerste Divisie,2026/27,18,18,1476,2,0,5,0,17,18,34,10,1.0366,0.3049,2.0732,0.6098,Attacking Midfielder Left,291728
+Chiel Keizer,Vitesse,Eerste Divisie,2026/27,10,9,766,0,0,3,0,12,5,18,4,1.4099,0.3525,2.1149,0.47,Left Back,340891
+Connor van den Berg,Vitesse,Eerste Divisie,2026/27,16,16,1404,0,1,0,1,2,2,0,0,0.1282,0.0641,0.0,0.0,Goalkeeper,291228
+Eduard Probst,Vitesse,Eerste Divisie,2026/27,14,3,366,1,0,0,0,6,6,4,1,1.4754,0.0,0.9836,0.2459,Substitute,345121
+Filipe De Carvalho Ferreira,Vitesse,Eerste Divisie,2026/27,18,16,1118,2,4,0,0,9,13,8,2,0.7245,0.0,0.644,0.161,Attacking Midfielder Right,320851
+Hylke Van Der Mast,Vitesse,Eerste Divisie,2026/27,3,1,143,0,0,0,0,3,2,0,0,1.8881,0.0,0.0,0.0,Substitute,406252
+Jeredy Hilterman,Vitesse,Eerste Divisie,2026/27,11,4,395,2,0,1,0,6,3,11,5,1.3671,0.2278,2.5063,1.1392,Substitute,262471
 Joâo Pinto,Vitesse,Eerste Divisie,2026/27,13,1,267,0,0,0,0,3,5,7,1,1.0112,0.0,2.3596,0.3371,Substitute,411857
-Koen Te Veluwe,Vitesse,Eerste Divisie,2026/27,3,0,55,0,0,0,0,2,5,1,0,3.2727,0.0,1.6364,0.0,Substitute,417827
-Luuk Wouters,Vitesse,Eerste Divisie,2026/27,4,3,278,0,0,0,0,2,1,2,1,0.6475,0.0,0.6475,0.3237,Substitute,304838
-Marco Schikora,Vitesse,Eerste Divisie,2026/27,16,16,1389,0,1,2,0,16,19,24,4,1.0367,0.1296,1.5551,0.2592,Right Midfielder,239612
+Koen Te Veluwe,Vitesse,Eerste Divisie,2026/27,4,0,63,0,0,0,0,2,5,1,0,2.8571,0.0,1.4286,0.0,Substitute,417827
+Luuk Wouters,Vitesse,Eerste Divisie,2026/27,5,4,368,0,0,0,0,3,3,3,1,0.7337,0.0,0.7337,0.2446,Center Left Defender,304838
+Marco Schikora,Vitesse,Eerste Divisie,2026/27,17,17,1479,0,1,2,0,18,20,25,4,1.0953,0.1217,1.5213,0.2434,Right Midfielder,239612
 Marcus Steffen,Vitesse,Eerste Divisie,2026/27,9,5,468,0,0,2,0,4,6,4,0,0.7692,0.3846,0.7692,0.0,Substitute,337119
-Mathijs Marschalk,Vitesse,Eerste Divisie,2026/27,10,7,559,0,0,1,0,12,6,7,2,1.932,0.161,1.127,0.322,Left Midfielder,401029
+Mathijs Marschalk,Vitesse,Eerste Divisie,2026/27,11,7,604,0,0,2,0,14,6,9,2,2.0861,0.298,1.3411,0.298,Substitute,401029
 Maximilian Brüll,Vitesse,Eerste Divisie,2026/27,4,2,213,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,354568
-Naoufal Bannis,Vitesse,Eerste Divisie,2026/27,17,16,1372,10,3,3,0,34,34,40,23,2.2303,0.1968,2.6239,1.5087,Forward,287705
-Nathangelo Markelo,Vitesse,Eerste Divisie,2026/27,10,10,778,0,1,1,0,9,19,2,0,1.0411,0.1157,0.2314,0.0,Right Back,264243
-Nino Zonneveld,Vitesse,Eerste Divisie,2026/27,14,4,581,1,3,1,0,7,4,17,6,1.0843,0.1549,2.6334,0.9294,Substitute,396633
+Naoufal Bannis,Vitesse,Eerste Divisie,2026/27,18,16,1417,10,3,3,0,36,36,41,23,2.2865,0.1905,2.6041,1.4608,Forward,287705
+Nathangelo Markelo,Vitesse,Eerste Divisie,2026/27,11,11,852,0,1,1,0,11,23,3,0,1.162,0.1056,0.3169,0.0,Right Back,264243
+Nino Zonneveld,Vitesse,Eerste Divisie,2026/27,15,5,626,1,3,1,0,7,5,17,6,1.0064,0.1438,2.4441,0.8626,Substitute,396633
 Omar Achouitar,Vitesse,Eerste Divisie,2026/27,13,12,1037,0,1,0,0,5,6,7,0,0.4339,0.0,0.6075,0.0,Center Left Defender,410971
 Pontus Dahbo,Vitesse,Eerste Divisie,2026/27,11,5,449,0,0,2,0,10,8,6,1,2.0045,0.4009,1.2027,0.2004,Substitute,357139
 Ricardo-Felipe Schwarz,Vitesse,Eerste Divisie,2026/27,9,8,638,0,0,2,0,15,9,14,3,2.116,0.2821,1.9749,0.4232,Left Midfielder,406330
-Solomon Bonnah Owusu,Vitesse,Eerste Divisie,2026/27,12,8,847,0,0,4,0,7,20,2,1,0.7438,0.425,0.2125,0.1063,Right Back,324314
+Solomon Bonnah Owusu,Vitesse,Eerste Divisie,2026/27,13,9,937,0,0,4,0,7,20,2,1,0.6724,0.3842,0.1921,0.0961,Right Back,324314
 Valon Zumberi,Vitesse,Eerste Divisie,2026/27,15,15,1297,0,0,2,0,13,18,18,4,0.9021,0.1388,1.249,0.2776,Center Right Defender,326658
 Xiamaro Thenu,Vitesse,Eerste Divisie,2026/27,10,7,627,0,0,1,0,11,5,4,0,1.5789,0.1435,0.5742,0.0,Left Back,388594
-Youssef Ouallil,Vitesse,Eerste Divisie,2026/27,10,3,394,1,0,2,0,13,4,8,2,2.9695,0.4569,1.8274,0.4569,Substitute,401030
+Youssef Ouallil,Vitesse,Eerste Divisie,2026/27,11,4,439,1,0,2,0,15,4,9,2,3.0752,0.41,1.8451,0.41,Substitute,401030
 Yuval Ranon,Vitesse,Eerste Divisie,2026/27,1,0,4,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,410700
 Alejandro Pozo,ADO Den Haag,Eredivisie,2026/27,3,1,76,0,0,1,0,2,0,0,0,2.3684,1.1842,0.0,0.0,Substitute,22315
 Bárány Donát,ADO Den Haag,Eredivisie,2026/27,5,0,86,1,0,0,0,1,4,3,2,1.0465,0.0,3.1395,2.093,Substitute,312908
@@ -5369,28 +5371,28 @@ Nikos Papadopoulos,Asteras Tripoli,Greek Super League,2026/27,11,11,990,0,0,1,0,
 Ricardinho,Asteras Tripoli,Greek Super League,2026/27,12,5,404,0,0,0,0,6,3,3,1,1.3366,0.0,0.6683,0.2228,Substitute,315300
 Vasilis Chatziemmanouil,Asteras Tripoli,Greek Super League,2026/27,2,2,180,0,0,0,0,1,1,0,0,0.5,0.0,0.0,0.0,Goalkeeper,306934
 Anastasios Kotsis,Atromitos,Greek Super League,2026/27,3,0,36,0,0,0,0,1,2,0,0,2.5,0.0,0.0,0.0,Substitute,3130257
-Christopher Nuñez,Atromitos,Greek Super League,2026/27,5,4,285,1,1,0,0,11,9,5,1,3.4737,0.0,1.5789,0.3158,Attacking Midfielder,121756
-Dani García,Atromitos,Greek Super League,2026/27,4,4,279,1,0,1,0,9,3,1,1,2.9032,0.3226,0.3226,0.3226,Center Midfielder,192734
+Christopher Nuñez,Atromitos,Greek Super League,2026/27,6,4,317,1,1,0,0,13,9,6,1,3.6909,0.0,1.7035,0.2839,Attacking Midfielder,121756
+Dani García,Atromitos,Greek Super League,2026/27,5,4,324,1,0,1,0,11,3,2,1,3.0556,0.2778,0.5556,0.2778,Center Midfielder,192734
 Dimitrios Stavropoulos,Atromitos,Greek Super League,2026/27,9,9,810,0,0,2,0,2,8,3,0,0.2222,0.2222,0.3333,0.0,Center Right Defender,251573
-Dimitris Tsakmakis,Atromitos,Greek Super League,2026/27,5,5,405,0,0,2,0,4,5,3,1,0.8889,0.4444,0.6667,0.2222,Center Right Defender,365715
-Eleutherios Lyratzis,Atromitos,Greek Super League,2026/27,6,2,287,0,0,1,0,3,2,2,1,0.9408,0.3136,0.6272,0.3136,Substitute,270292
+Dimitris Tsakmakis,Atromitos,Greek Super League,2026/27,6,6,450,0,0,3,0,5,6,3,1,1.0,0.6,0.6,0.2,Center Right Defender,365715
+Eleutherios Lyratzis,Atromitos,Greek Super League,2026/27,7,2,319,0,0,2,0,4,3,2,1,1.1285,0.5643,0.5643,0.2821,Substitute,270292
 Elton Hoxha,Atromitos,Greek Super League,2026/27,1,0,19,0,0,0,0,0,0,1,0,0.0,0.0,4.7368,0.0,Substitute,413662
-Georgios Papadopoulos,Atromitos,Greek Super League,2026/27,6,5,462,0,0,1,0,9,9,0,0,1.7532,0.1948,0.0,0.0,Left Back,134049
-Gerasimos Mitoglou,Atromitos,Greek Super League,2026/27,5,4,363,0,0,0,0,7,0,3,0,1.7355,0.0,0.7438,0.0,Center Left Defender,292734
-Giorgos Tzovaras,Atromitos,Greek Super League,2026/27,5,1,114,0,0,1,0,3,1,2,0,2.3684,0.7895,1.5789,0.0,Substitute,289440
-Hördur Magnússon,Atromitos,Greek Super League,2026/27,7,6,501,0,0,1,0,4,8,2,0,0.7186,0.1796,0.3593,0.0,Center Left Defender,154751
+Georgios Papadopoulos,Atromitos,Greek Super League,2026/27,7,6,520,0,0,2,0,12,11,0,0,2.0769,0.3462,0.0,0.0,Left Back,134049
+Gerasimos Mitoglou,Atromitos,Greek Super League,2026/27,6,4,408,0,0,0,0,8,2,3,0,1.7647,0.0,0.6618,0.0,Center Left Defender,292734
+Giorgos Tzovaras,Atromitos,Greek Super League,2026/27,6,1,121,0,0,1,0,4,1,2,0,2.9752,0.7438,1.4876,0.0,Substitute,289440
+Hördur Magnússon,Atromitos,Greek Super League,2026/27,8,7,591,0,0,1,0,6,8,2,0,0.9137,0.1523,0.3046,0.0,Center Left Defender,154751
 Jere Uronen,Atromitos,Greek Super League,2026/27,7,6,528,0,0,1,0,3,4,1,0,0.5114,0.1705,0.1705,0.0,Left Back,172923
-Juan Perea,Atromitos,Greek Super League,2026/27,8,8,623,2,1,2,0,24,18,11,3,3.4671,0.2889,1.5891,0.4334,Forward,293915
-Kelvin Ofori,Atromitos,Greek Super League,2026/27,5,2,269,0,0,1,0,8,7,2,0,2.6766,0.3346,0.6691,0.0,Substitute,291442
-Lefteris Choutesiotis,Atromitos,Greek Super League,2026/27,11,11,990,0,0,1,0,0,3,0,0,0.0,0.0909,0.0,0.0,Goalkeeper,206411
-Mattheos Mountes,Atromitos,Greek Super League,2026/27,9,8,627,0,0,3,0,8,12,1,0,1.1483,0.4306,0.1435,0.0,Right Back,356225
+Juan Perea,Atromitos,Greek Super League,2026/27,9,9,713,2,2,3,0,27,23,11,3,3.4081,0.3787,1.3885,0.3787,Forward,293915
+Kelvin Ofori,Atromitos,Greek Super League,2026/27,6,3,327,0,0,1,0,10,9,2,0,2.7523,0.2752,0.5505,0.0,Substitute,291442
+Lefteris Choutesiotis,Atromitos,Greek Super League,2026/27,12,12,1080,0,0,1,0,0,3,0,0,0.0,0.0833,0.0,0.0,Goalkeeper,206411
+Mattheos Mountes,Atromitos,Greek Super League,2026/27,10,9,717,0,0,3,0,10,14,2,1,1.2552,0.3766,0.251,0.1255,Right Back,356225
 Panagiotis Tsantilas,Atromitos,Greek Super League,2026/27,9,1,235,1,0,1,0,5,3,8,1,1.9149,0.383,3.0638,0.383,Substitute,392995
-Samuel Moutoussamy,Atromitos,Greek Super League,2026/27,10,10,867,2,1,1,0,9,5,10,5,0.9343,0.1038,1.0381,0.519,Left Midfielder,260932
-Serginho,Atromitos,Greek Super League,2026/27,8,5,390,2,0,2,0,5,8,6,2,1.1538,0.4615,1.3846,0.4615,Substitute,264237
+Samuel Moutoussamy,Atromitos,Greek Super League,2026/27,11,11,950,2,1,1,0,9,5,10,5,0.8526,0.0947,0.9474,0.4737,Left Midfielder,260932
+Serginho,Atromitos,Greek Super League,2026/27,9,6,480,3,0,2,0,5,9,9,3,0.9375,0.375,1.6875,0.5625,Attacking Midfielder Left,264237
 Sotiris Tsiloulis,Atromitos,Greek Super League,2026/27,9,4,385,1,0,2,0,6,12,9,3,1.4026,0.4675,2.1039,0.7013,Substitute,278908
 Stavros Pnevmonidis,Atromitos,Greek Super League,2026/27,9,4,417,0,2,4,0,11,7,6,1,2.3741,0.8633,1.295,0.2158,Substitute,387677
-Steven Zuber,Atromitos,Greek Super League,2026/27,11,11,964,0,1,0,0,15,31,18,4,1.4004,0.0,1.6805,0.3734,Attacking Midfielder,121505
-Thanasis Karamanis,Atromitos,Greek Super League,2026/27,9,6,503,0,1,2,0,11,15,7,2,1.9682,0.3579,1.2525,0.3579,Right Midfielder,360400
+Steven Zuber,Atromitos,Greek Super League,2026/27,12,12,1054,0,1,0,0,16,32,19,4,1.3662,0.0,1.6224,0.3416,Attacking Midfielder,121505
+Thanasis Karamanis,Atromitos,Greek Super League,2026/27,10,7,548,0,1,2,0,11,16,8,3,1.8066,0.3285,1.3139,0.4927,Right Midfielder,360400
 Theocharis Tsiggaras,Atromitos,Greek Super League,2026/27,9,5,532,0,1,1,0,2,6,0,0,0.3383,0.1692,0.0,0.0,Substitute,291545
 Adam Žulevič,Iraklis,Greek Super League,2026/27,5,3,224,3,0,1,0,8,4,8,6,3.2143,0.4018,3.2143,2.4107,Forward,3118700
 Carles Soria,Iraklis,Greek Super League,2026/27,13,13,1062,0,4,2,0,8,8,4,0,0.678,0.1695,0.339,0.0,Right Midfielder,258455
@@ -5603,32 +5605,32 @@ Stefan de Vrij,Panathinaikos,Greek Super League,2026/27,13,13,1170,2,0,2,0,7,8,8
 Triantafyllos Tsapras,Panathinaikos,Greek Super League,2026/27,3,0,42,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,346306
 Vicente Taborda,Panathinaikos,Greek Super League,2026/27,12,8,693,3,2,1,0,7,13,15,4,0.9091,0.1299,1.9481,0.5195,Substitute,324043
 Victor Kristiansen,Panathinaikos,Greek Super League,2026/27,2,1,109,0,0,1,0,4,0,0,0,3.3028,0.8257,0.0,0.0,Substitute,310991
-Adriano Bregou,Panetolikos,Greek Super League,2026/27,5,0,102,1,0,0,0,3,5,2,1,2.6471,0.0,1.7647,0.8824,Substitute,387912
-Amine Bassi,Panetolikos,Greek Super League,2026/27,8,8,569,0,0,1,0,9,12,4,0,1.4236,0.1582,0.6327,0.0,Center Left Midfielder,255910
-Apostolos Apostolopoulos,Panetolikos,Greek Super League,2026/27,6,5,451,0,1,0,0,2,8,2,1,0.3991,0.0,0.3991,0.1996,Left Back,307900
+Adriano Bregou,Panetolikos,Greek Super League,2026/27,6,0,122,1,0,0,0,4,6,2,1,2.9508,0.0,1.4754,0.7377,Substitute,387912
+Amine Bassi,Panetolikos,Greek Super League,2026/27,9,9,639,0,2,1,0,11,14,4,0,1.5493,0.1408,0.5634,0.0,Attacking Midfielder,255910
+Apostolos Apostolopoulos,Panetolikos,Greek Super League,2026/27,7,6,536,0,1,0,0,3,10,4,2,0.5037,0.0,0.6716,0.3358,Left Back,307900
 Athanasios Prodromitis,Panetolikos,Greek Super League,2026/27,8,3,334,0,0,1,1,7,13,3,0,1.8862,0.5389,0.8084,0.0,Substitute,364728
-Charalampos Mavrias,Panetolikos,Greek Super League,2026/27,8,8,591,0,0,0,0,10,11,2,1,1.5228,0.0,0.3046,0.1523,Right Back,152193
-Christian Manrique,Panetolikos,Greek Super League,2026/27,10,9,855,0,1,2,0,12,10,6,1,1.2632,0.2105,0.6316,0.1053,Left Back,305494
+Charalampos Mavrias,Panetolikos,Greek Super League,2026/27,9,9,652,0,0,1,0,11,12,2,1,1.5184,0.138,0.2761,0.138,Right Back,152193
+Christian Manrique,Panetolikos,Greek Super League,2026/27,11,10,945,0,1,2,0,14,11,6,1,1.3333,0.1905,0.5714,0.0952,Left Back,305494
 David Galiatsos,Panetolikos,Greek Super League,2026/27,2,1,77,0,0,1,0,2,0,0,0,2.3377,1.1688,0.0,0.0,Substitute,389639
-Diego Esteban,Panetolikos,Greek Super League,2026/27,12,10,946,1,2,2,0,9,8,14,1,0.8562,0.1903,1.3319,0.0951,Right Midfielder,77131
+Diego Esteban,Panetolikos,Greek Super League,2026/27,13,11,1036,1,2,2,0,9,8,14,1,0.7819,0.1737,1.2162,0.0869,Right Midfielder,77131
 Elias Olsson,Panetolikos,Greek Super League,2026/27,4,3,275,0,0,1,0,6,4,2,0,1.9636,0.3273,0.6545,0.0,Center Left Defender,304220
-Giannis Satsias,Panetolikos,Greek Super League,2026/27,4,4,280,0,0,1,0,5,3,0,0,1.6071,0.3214,0.0,0.0,Left Midfielder,305924
-Gustav Granath,Panetolikos,Greek Super League,2026/27,7,7,544,1,0,2,0,2,1,1,1,0.3309,0.3309,0.1654,0.1654,Center Right Defender,313966
+Giannis Satsias,Panetolikos,Greek Super League,2026/27,5,4,309,0,0,1,0,5,3,0,0,1.4563,0.2913,0.0,0.0,Substitute,305924
+Gustav Granath,Panetolikos,Greek Super League,2026/27,8,7,549,1,0,2,0,4,1,1,1,0.6557,0.3279,0.1639,0.1639,Center Right Defender,313966
 Konstantinos Thymianis,Panetolikos,Greek Super League,2026/27,6,5,467,0,0,2,0,6,8,1,0,1.1563,0.3854,0.1927,0.0,Center Left Defender,270072
-Kosta Aleksic,Panetolikos,Greek Super League,2026/27,12,5,560,0,0,0,0,5,7,17,7,0.8036,0.0,2.7321,1.125,Substitute,289827
+Kosta Aleksic,Panetolikos,Greek Super League,2026/27,13,6,630,0,0,1,0,8,10,19,8,1.1429,0.1429,2.7143,1.1429,Substitute,289827
 Kwadwo Opoku,Panetolikos,Greek Super League,2026/27,7,5,436,2,0,3,0,14,15,10,2,2.8899,0.6193,2.0642,0.4128,Substitute,308587
-Lampros Smyrlis,Panetolikos,Greek Super League,2026/27,5,1,107,0,0,0,0,2,6,0,0,1.6822,0.0,0.0,0.0,Substitute,364738
-Lazar Kojic,Panetolikos,Greek Super League,2026/27,6,6,436,0,0,2,0,7,2,2,0,1.445,0.4128,0.4128,0.0,Left Midfielder,269994
+Lampros Smyrlis,Panetolikos,Greek Super League,2026/27,6,2,177,0,0,0,0,3,8,1,1,1.5254,0.0,0.5085,0.5085,Substitute,364738
+Lazar Kojic,Panetolikos,Greek Super League,2026/27,7,7,526,0,0,2,0,11,5,4,0,1.8821,0.3422,0.6844,0.0,Left Midfielder,269994
 Marvelous Nakamba,Panetolikos,Greek Super League,2026/27,11,3,394,0,0,1,0,6,2,0,0,1.3706,0.2284,0.0,0.0,Substitute,204661
 Mateo Mejia,Panetolikos,Greek Super League,2026/27,8,6,428,0,0,0,0,6,3,8,2,1.2617,0.0,1.6822,0.4206,Substitute,325552
 Moussa Djenepo,Panetolikos,Greek Super League,2026/27,9,7,544,0,0,0,0,9,11,3,0,1.489,0.0,0.4963,0.0,Attacking Midfielder Left,260417
-Nikola Stajic,Panetolikos,Greek Super League,2026/27,10,10,900,0,0,3,0,12,4,3,0,1.2,0.3,0.3,0.0,Center Left Defender,311624
-Novica Erakovic,Panetolikos,Greek Super League,2026/27,11,8,671,0,0,1,0,5,5,6,3,0.6706,0.1341,0.8048,0.4024,Substitute,258573
+Nikola Stajic,Panetolikos,Greek Super League,2026/27,11,11,990,2,0,3,0,12,5,5,2,1.0909,0.2727,0.4545,0.1818,Center Left Defender,311624
+Novica Erakovic,Panetolikos,Greek Super League,2026/27,12,9,761,0,0,1,0,5,5,6,3,0.5913,0.1183,0.7096,0.3548,Substitute,258573
 Salifou Soumah,Panetolikos,Greek Super League,2026/27,7,1,167,1,0,1,0,3,5,2,1,1.6168,0.5389,1.0778,0.5389,Substitute,346284
-Vangelis Nikolaou,Panetolikos,Greek Super League,2026/27,5,1,164,0,0,0,0,2,4,1,0,1.0976,0.0,0.5488,0.0,Substitute,356114
+Vangelis Nikolaou,Panetolikos,Greek Super League,2026/27,6,1,184,0,0,1,0,3,6,1,0,1.4674,0.4891,0.4891,0.0,Substitute,356114
 Vasilios Xenopoulos,Panetolikos,Greek Super League,2026/27,2,2,180,0,0,0,0,1,1,0,0,0.5,0.0,0.0,0.0,Goalkeeper,241896
-Yevhenii Kucherenko,Panetolikos,Greek Super League,2026/27,10,10,900,0,1,2,0,0,2,0,0,0.0,0.2,0.0,0.0,Goalkeeper,306638
-Youssouph Badji,Panetolikos,Greek Super League,2026/27,9,4,482,0,0,2,0,5,10,12,2,0.9336,0.3734,2.2407,0.3734,Substitute,287476
+Yevhenii Kucherenko,Panetolikos,Greek Super League,2026/27,11,11,990,0,1,2,0,0,2,0,0,0.0,0.1818,0.0,0.0,Goalkeeper,306638
+Youssouph Badji,Panetolikos,Greek Super League,2026/27,10,4,502,0,0,2,0,5,11,12,2,0.8964,0.3586,2.1514,0.3586,Substitute,287476
 Alexandros Garavelas,Volos NFC,Greek Super League,2026/27,1,0,5,0,0,0,0,0,0,1,0,0.0,0.0,18.0,0.0,Substitute,3129673
 Alexei Koselev,Volos NFC,Greek Super League,2026/27,1,1,90,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,218209
 Anastasios Tsokanis,Volos NFC,Greek Super League,2026/27,1,1,62,0,0,0,0,2,1,0,0,2.9032,0.0,0.0,0.0,Center Left Defender,178694
@@ -6468,32 +6470,32 @@ Thiago Fernández,Levante,La Liga,2026/27,13,12,951,0,1,1,0,4,9,23,3,0.3785,0.09
 Víctor García,Levante,La Liga,2026/27,13,5,537,0,0,1,0,11,10,3,0,1.8436,0.1676,0.5028,0.0,Substitute,203680
 Yanis Kasonga Musuayi,Levante,La Liga,2026/27,5,1,128,0,0,1,0,3,1,1,0,2.1094,0.7031,0.7031,0.0,Substitute,3102194
 Adam Aznou,Málaga,La Liga,2026/27,5,3,294,0,0,1,1,10,7,3,0,3.0612,0.6122,0.9184,0.0,Substitute,379032
-Adrián Niño,Málaga,La Liga,2026/27,10,6,640,7,1,1,0,7,4,27,15,0.9844,0.1406,3.7969,2.1094,Substitute,373542
-Alfonso Herrero,Málaga,La Liga,2026/27,14,14,1260,0,0,1,0,1,2,0,0,0.0714,0.0714,0.0,0.0,Goalkeeper,240624
+Adrián Niño,Málaga,La Liga,2026/27,11,7,730,7,1,1,0,7,5,28,15,0.863,0.1233,3.4521,1.8493,Substitute,373542
+Alfonso Herrero,Málaga,La Liga,2026/27,15,15,1350,0,0,1,0,1,3,0,0,0.0667,0.0667,0.0,0.0,Goalkeeper,240624
 Carlos Dotor,Málaga,La Liga,2026/27,12,11,891,2,0,3,0,14,9,11,6,1.4141,0.303,1.1111,0.6061,Center Right Midfielder,324098
-Carlos Puga,Málaga,La Liga,2026/27,12,8,714,0,0,3,0,14,9,2,0,1.7647,0.3782,0.2521,0.0,Right Back,331785
-Chupete,Málaga,La Liga,2026/27,14,9,939,1,0,3,0,13,9,27,8,1.246,0.2875,2.5879,0.7668,Forward,388602
-Daniel Lorenzo,Málaga,La Liga,2026/27,13,10,860,0,0,1,0,12,14,7,2,1.2558,0.1047,0.7326,0.2093,Center Left Midfielder,331533
-David Larrubia,Málaga,La Liga,2026/27,14,12,1120,0,1,4,0,16,12,15,4,1.2857,0.3214,1.2054,0.3214,Right Midfielder,297828
-Diego Murillo,Málaga,La Liga,2026/27,2,2,180,0,0,1,0,2,3,0,0,1.0,0.5,0.0,0.0,Right Back,350947
+Carlos Puga,Málaga,La Liga,2026/27,13,9,793,0,0,4,0,14,10,2,0,1.5889,0.454,0.227,0.0,Right Back,331785
+Chupete,Málaga,La Liga,2026/27,15,10,1029,1,0,3,0,15,9,31,9,1.312,0.2624,2.7114,0.7872,Forward,388602
+Daniel Lorenzo,Málaga,La Liga,2026/27,14,10,881,0,0,1,0,12,16,7,2,1.2259,0.1022,0.7151,0.2043,Center Left Midfielder,331533
+David Larrubia,Málaga,La Liga,2026/27,15,13,1210,0,1,4,0,17,13,17,4,1.2645,0.2975,1.2645,0.2975,Right Midfielder,297828
+Diego Murillo,Málaga,La Liga,2026/27,3,3,270,0,0,2,0,3,4,0,0,1.0,0.6667,0.0,0.0,Right Back,350947
 Einar Galilea,Málaga,La Liga,2026/27,9,9,718,0,0,3,0,9,4,0,0,1.1281,0.376,0.0,0.0,Center Left Defender,192430
 Eneko Jauregui,Málaga,La Liga,2026/27,3,1,61,0,0,1,0,2,1,2,1,2.9508,1.4754,2.9508,1.4754,Substitute,270610
 Fernando Calero,Málaga,La Liga,2026/27,4,4,332,0,0,0,0,3,3,1,0,0.8133,0.0,0.2711,0.0,Center Right Defender,261199
 Haitam Abaida,Málaga,La Liga,2026/27,3,0,43,0,0,0,0,1,2,3,0,2.093,0.0,6.2791,0.0,Substitute,312338
-Izan Merino,Málaga,La Liga,2026/27,9,7,545,0,0,0,0,7,1,2,0,1.156,0.0,0.3303,0.0,Defensive Midfielder,371564
-Jens Cajuste,Málaga,La Liga,2026/27,4,1,91,1,0,0,0,1,1,2,1,0.989,0.0,1.978,0.989,Substitute,274971
-Joaquín Muñoz,Málaga,La Liga,2026/27,12,8,613,0,0,0,0,6,16,11,1,0.8809,0.0,1.615,0.1468,Left Midfielder,180444
-José Salinas,Málaga,La Liga,2026/27,11,7,582,0,0,1,0,7,7,2,1,1.0825,0.1546,0.3093,0.1546,Left Back,184488
-Juan Berrocal,Málaga,La Liga,2026/27,3,1,106,0,0,0,0,0,0,1,0,0.0,0.0,0.8491,0.0,Substitute,262061
-Juan Cruz,Málaga,La Liga,2026/27,9,3,267,0,1,1,0,2,3,4,1,0.6742,0.3371,1.3483,0.3371,Substitute,145565
+Izan Merino,Málaga,La Liga,2026/27,10,8,614,0,0,0,0,7,1,3,0,1.0261,0.0,0.4397,0.0,Defensive Midfielder,371564
+Jens Cajuste,Málaga,La Liga,2026/27,5,2,160,1,0,0,0,2,2,2,1,1.125,0.0,1.125,0.5625,Substitute,274971
+Joaquín Muñoz,Málaga,La Liga,2026/27,13,9,668,0,0,0,0,7,19,12,1,0.9431,0.0,1.6168,0.1347,Left Midfielder,180444
+José Salinas,Málaga,La Liga,2026/27,12,7,617,0,0,1,0,7,7,2,1,1.0211,0.1459,0.2917,0.1459,Left Back,184488
+Juan Berrocal,Málaga,La Liga,2026/27,4,1,117,0,0,0,0,0,0,1,0,0.0,0.0,0.7692,0.0,Substitute,262061
+Juan Cruz,Málaga,La Liga,2026/27,10,3,288,0,1,1,0,3,4,4,1,0.9375,0.3125,1.25,0.3125,Substitute,145565
 Juani,Málaga,La Liga,2026/27,1,0,11,0,0,0,0,1,0,0,0,8.1818,0.0,0.0,0.0,Substitute,3110513
 Julen Lobete,Málaga,La Liga,2026/27,1,0,6,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,301869
-Pablo Martínez,Málaga,La Liga,2026/27,10,6,608,1,2,1,0,8,1,14,4,1.1842,0.148,2.0724,0.5921,Substitute,271151
+Pablo Martínez,Málaga,La Liga,2026/27,11,7,698,1,2,1,0,9,3,14,4,1.1605,0.1289,1.8052,0.5158,Substitute,271151
 Rafa Garrido,Málaga,La Liga,2026/27,12,11,944,0,1,2,0,7,19,3,0,0.6674,0.1907,0.286,0.0,Left Back,376166
 Rafa Rodríguez,Málaga,La Liga,2026/27,10,4,357,0,0,0,0,11,7,12,2,2.7731,0.0,3.0252,0.5042,Substitute,357858
-Ramón Enríquez,Málaga,La Liga,2026/27,13,3,436,0,1,3,0,2,11,0,0,0.4128,0.6193,0.0,0.0,Substitute,292225
+Ramón Enríquez,Málaga,La Liga,2026/27,14,3,471,0,1,3,0,4,14,0,0,0.7643,0.5732,0.0,0.0,Substitute,292225
 Álex Pastor,Málaga,La Liga,2026/27,2,2,135,0,0,0,0,0,1,1,0,0.0,0.0,0.6667,0.0,Center Defender,310869
-Ángel Recio,Málaga,La Liga,2026/27,12,12,1080,0,0,0,0,10,3,8,1,0.8333,0.0,0.6667,0.0833,Center Right Defender,319783
+Ángel Recio,Málaga,La Liga,2026/27,13,13,1135,0,0,1,0,11,3,8,1,0.8722,0.0793,0.6344,0.0793,Center Right Defender,319783
 Abel Bretones,Osasuna,La Liga,2026/27,12,10,980,0,0,3,0,16,7,3,1,1.4694,0.2755,0.2755,0.0918,Left Back,300284
 Aimar Oroz,Osasuna,La Liga,2026/27,6,5,369,1,0,1,0,8,13,9,2,1.9512,0.2439,2.1951,0.4878,Attacking Midfielder,288760
 Aitor Fernández,Osasuna,La Liga,2026/27,6,6,540,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,144759
@@ -6647,29 +6649,29 @@ Unai Marrero,Real Sociedad,La Liga,2026/27,1,1,90,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.
 Yangel Herrera,Real Sociedad,La Liga,2026/27,9,6,510,1,0,4,0,12,12,6,2,2.1176,0.7059,1.0588,0.3529,Right Midfielder,236185
 Álex Remiro,Real Sociedad,La Liga,2026/27,15,15,1350,0,0,1,0,1,1,0,0,0.0667,0.0667,0.0,0.0,Goalkeeper,217319
 Alfonso González,Sevilla,La Liga,2026/27,5,0,70,0,0,1,0,4,2,1,1,5.1429,1.2857,1.2857,1.2857,Substitute,271635
-Andrés Castrín,Sevilla,La Liga,2026/27,13,11,1038,0,0,4,0,8,3,6,2,0.6936,0.3468,0.5202,0.1734,Center Right Defender,332246
-Arouna Sangante,Sevilla,La Liga,2026/27,6,5,353,0,0,1,1,9,1,1,0,2.2946,0.5099,0.255,0.0,Center Right Defender,304213
-Chidera Ejuke,Sevilla,La Liga,2026/27,12,3,493,1,0,1,0,4,7,8,3,0.7302,0.1826,1.4604,0.5477,Substitute,254270
-Enrique Salas,Sevilla,La Liga,2026/27,12,12,1077,2,0,3,1,18,11,14,6,1.5042,0.3343,1.1699,0.5014,Center Left Defender,334163
-Felix Correia,Sevilla,La Liga,2026/27,10,10,740,3,2,2,0,7,12,16,5,0.8514,0.2432,1.9459,0.6081,Attacking Midfielder Left,288900
-Gabriel Suazo,Sevilla,La Liga,2026/27,14,14,1256,0,0,3,0,23,19,7,3,1.6481,0.215,0.5016,0.215,Left Back,222037
-Giorgi Kochorashvili,Sevilla,La Liga,2026/27,9,3,339,0,1,1,0,4,4,5,0,1.0619,0.2655,1.3274,0.0,Substitute,258923
-Isaac Romero,Sevilla,La Liga,2026/27,12,5,457,4,2,5,1,14,9,12,5,2.7571,1.1816,2.3632,0.9847,Substitute,365821
+Andrés Castrín,Sevilla,La Liga,2026/27,14,12,1128,0,0,4,0,8,3,7,2,0.6383,0.3191,0.5585,0.1596,Center Right Defender,332246
+Arouna Sangante,Sevilla,La Liga,2026/27,7,5,360,0,0,1,1,10,1,1,0,2.5,0.5,0.25,0.0,Center Right Defender,304213
+Chidera Ejuke,Sevilla,La Liga,2026/27,13,3,519,1,2,1,0,4,8,10,4,0.6936,0.1734,1.7341,0.6936,Substitute,254270
+Enrique Salas,Sevilla,La Liga,2026/27,13,13,1167,2,1,3,1,18,12,15,6,1.3882,0.3085,1.1568,0.4627,Center Left Defender,334163
+Felix Correia,Sevilla,La Liga,2026/27,11,11,804,3,3,2,0,9,12,18,7,1.0075,0.2239,2.0149,0.7836,Attacking Midfielder Left,288900
+Gabriel Suazo,Sevilla,La Liga,2026/27,15,15,1346,1,0,3,0,24,20,8,4,1.6048,0.2006,0.5349,0.2675,Left Back,222037
+Giorgi Kochorashvili,Sevilla,La Liga,2026/27,10,4,429,0,1,2,0,5,7,5,0,1.049,0.4196,1.049,0.0,Substitute,258923
+Isaac Romero,Sevilla,La Liga,2026/27,13,5,483,5,2,5,1,16,9,13,6,2.9814,1.118,2.4224,1.118,Substitute,365821
 Jon Guridi,Sevilla,La Liga,2026/27,10,7,472,1,0,3,0,9,3,5,4,1.7161,0.572,0.9534,0.7627,Left Midfielder,254320
 José Ángel Carmona,Sevilla,La Liga,2026/27,5,0,90,0,0,0,0,2,4,1,0,2.0,0.0,1.0,0.0,Substitute,250508
-Juan Iglesias,Sevilla,La Liga,2026/27,14,14,1241,1,1,4,0,19,21,12,6,1.3779,0.2901,0.8703,0.4351,Right Back,279738
+Juan Iglesias,Sevilla,La Liga,2026/27,15,15,1324,1,2,4,0,20,21,13,6,1.3595,0.2719,0.8837,0.4079,Right Back,279738
 Julio Díaz,Sevilla,La Liga,2026/27,6,1,108,0,0,0,0,1,3,0,0,0.8333,0.0,0.0,0.0,Substitute,387493
-Lucas Stassin,Sevilla,La Liga,2026/27,9,7,599,1,1,0,0,9,8,17,5,1.3523,0.0,2.5543,0.7513,Forward,323033
-Lucien Agoumé,Sevilla,La Liga,2026/27,14,14,1234,0,1,4,0,26,7,7,1,1.8963,0.2917,0.5105,0.0729,Right Midfielder,282289
+Lucas Stassin,Sevilla,La Liga,2026/27,10,8,663,1,2,0,0,10,9,19,5,1.3575,0.0,2.5792,0.6787,Forward,323033
+Lucien Agoumé,Sevilla,La Liga,2026/27,15,15,1307,0,1,4,0,28,8,7,1,1.9281,0.2754,0.482,0.0689,Right Midfielder,282289
 Manu Bueno,Sevilla,La Liga,2026/27,5,0,148,1,0,0,1,7,4,4,2,4.2568,0.6081,2.4324,1.2162,Substitute,356228
 Miguel Sierra,Sevilla,La Liga,2026/27,8,8,559,2,0,2,0,8,14,13,5,1.288,0.322,2.093,0.805,Attacking Midfielder Right,375514
 Nico Guillén,Sevilla,La Liga,2026/27,2,1,90,0,0,1,0,5,3,1,0,5.0,1.0,1.0,0.0,Left Midfielder,422137
-Odisseas Vlachodimos,Sevilla,La Liga,2026/27,14,14,1260,0,0,1,0,0,0,0,0,0.0,0.0714,0.0,0.0,Goalkeeper,159135
+Odisseas Vlachodimos,Sevilla,La Liga,2026/27,15,15,1350,0,0,1,0,0,0,0,0,0.0,0.0667,0.0,0.0,Goalkeeper,159135
 Oso,Sevilla,La Liga,2026/27,2,2,154,1,1,0,0,1,2,4,1,0.5844,0.0,2.3377,0.5844,Attacking Midfielder Left,377782
-Peque,Sevilla,La Liga,2026/27,6,3,234,1,1,1,0,10,9,6,3,3.8462,0.3846,2.3077,1.1538,Substitute,347359
-Robbie Ure,Sevilla,La Liga,2026/27,13,6,605,1,2,2,0,15,18,14,3,2.2314,0.2975,2.0826,0.4463,Substitute,322993
-Rubén Vargas,Sevilla,La Liga,2026/27,7,4,321,1,0,0,0,2,5,8,4,0.5607,0.0,2.243,1.1215,Attacking Midfielder Right,259513
-Youssouf Fofana,Sevilla,La Liga,2026/27,11,10,886,2,3,1,0,5,8,20,7,0.5079,0.1016,2.0316,0.7111,Left Midfielder,277307
+Peque,Sevilla,La Liga,2026/27,7,3,251,2,1,1,0,10,9,7,4,3.5857,0.3586,2.51,1.4343,Substitute,347359
+Robbie Ure,Sevilla,La Liga,2026/27,14,6,622,1,2,2,0,17,18,14,3,2.4598,0.2894,2.0257,0.4341,Substitute,322993
+Rubén Vargas,Sevilla,La Liga,2026/27,8,5,394,3,0,1,0,5,5,11,6,1.1421,0.2284,2.5127,1.3706,Attacking Midfielder Right,259513
+Youssouf Fofana,Sevilla,La Liga,2026/27,12,11,976,3,3,1,0,7,9,22,8,0.6455,0.0922,2.0287,0.7377,Attacking Midfielder,277307
 Aaron Mayol,Valencia,La Liga,2026/27,6,4,370,1,0,1,0,9,3,3,2,2.1892,0.2432,0.7297,0.4865,Center Left Midfielder,419048
 Aimar Blázquez,Valencia,La Liga,2026/27,3,0,46,0,0,0,0,2,1,2,1,3.913,0.0,3.913,1.9565,Substitute,409380
 Aliou Dieng,Valencia,La Liga,2026/27,7,2,244,0,0,0,0,6,2,0,0,2.2131,0.0,0.0,0.0,Substitute,232803
@@ -6907,29 +6909,29 @@ Sergio Arribas,Cádiz,La Liga 2,2026/27,12,10,917,0,0,4,0,17,5,9,3,1.6685,0.3926
 Suso,Cádiz,La Liga 2,2026/27,1,0,21,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,164800
 Urko Izeta,Cádiz,La Liga 2,2026/27,16,10,928,4,1,1,0,8,11,21,9,0.7759,0.097,2.0366,0.8728,Substitute,354205
 Vladyslav Kopotun,Cádiz,La Liga 2,2026/27,13,6,578,2,1,1,0,15,12,15,8,2.3356,0.1557,2.3356,1.2457,Substitute,394420
-Adnane Ghailan,Córdoba,La Liga 2,2026/27,15,10,950,3,3,2,0,23,7,26,7,2.1789,0.1895,2.4632,0.6632,Left Midfielder,395130
-Carlos Albarrán,Córdoba,La Liga 2,2026/27,8,1,196,0,0,0,0,5,1,0,0,2.2959,0.0,0.0,0.0,Substitute,264083
-Cristian Carracedo,Córdoba,La Liga 2,2026/27,13,13,1042,1,4,4,0,8,17,16,10,0.691,0.3455,1.382,0.8637,Right Forward,300285
-Damián,Córdoba,La Liga 2,2026/27,10,1,237,0,0,3,0,9,4,4,3,3.4177,1.1392,1.519,1.1392,Substitute,312005
+Adnane Ghailan,Córdoba,La Liga 2,2026/27,16,11,1033,3,3,2,0,27,7,28,7,2.3524,0.1742,2.4395,0.6099,Left Midfielder,395130
+Carlos Albarrán,Córdoba,La Liga 2,2026/27,9,2,286,0,0,0,0,8,1,0,0,2.5175,0.0,0.0,0.0,Substitute,264083
+Cristian Carracedo,Córdoba,La Liga 2,2026/27,14,14,1132,2,6,4,0,13,19,18,11,1.0336,0.318,1.4311,0.8746,Right Forward,300285
+Damián,Córdoba,La Liga 2,2026/27,11,1,244,0,0,3,0,9,5,4,3,3.3197,1.1066,1.4754,1.1066,Substitute,312005
 Dani Tasende,Córdoba,La Liga 2,2026/27,15,15,1210,0,1,5,0,21,23,11,4,1.562,0.3719,0.8182,0.2975,Left Back,332007
-Daniel Budesca,Córdoba,La Liga 2,2026/27,14,12,1098,1,2,4,0,16,3,13,4,1.3115,0.3279,1.0656,0.3279,Right Back,381110
-Diego Bri,Córdoba,La Liga 2,2026/27,15,14,1003,4,3,4,0,26,23,31,12,2.333,0.3589,2.7817,1.0768,Left Forward,303809
-Eder García,Córdoba,La Liga 2,2026/27,15,15,1099,4,3,3,0,12,17,25,10,0.9827,0.2457,2.0473,0.8189,Right Midfielder,415364
+Daniel Budesca,Córdoba,La Liga 2,2026/27,15,13,1188,1,2,4,0,16,3,13,4,1.2121,0.303,0.9848,0.303,Right Back,381110
+Diego Bri,Córdoba,La Liga 2,2026/27,16,15,1069,4,4,4,0,28,24,34,13,2.3573,0.3368,2.8625,1.0945,Left Forward,303809
+Eder García,Córdoba,La Liga 2,2026/27,16,16,1172,4,3,3,0,16,18,26,10,1.2287,0.2304,1.9966,0.7679,Right Midfielder,415364
 Egoitz Muñoz,Córdoba,La Liga 2,2026/27,7,4,301,0,1,2,0,14,3,3,0,4.186,0.598,0.897,0.0,Right Back,378408
-Enol Rodríguez,Córdoba,La Liga 2,2026/27,12,1,342,1,1,1,0,7,10,15,2,1.8421,0.2632,3.9474,0.5263,Substitute,359361
+Enol Rodríguez,Córdoba,La Liga 2,2026/27,13,1,360,1,2,1,0,8,11,15,2,2.0,0.25,3.75,0.5,Substitute,359361
 Guilherme Fernandes,Córdoba,La Liga 2,2026/27,6,6,540,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,362882
 Ibai Sanz,Córdoba,La Liga 2,2026/27,3,0,32,0,0,0,0,1,0,0,0,2.8125,0.0,0.0,0.0,Substitute,353812
-Iker Álvarez,Córdoba,La Liga 2,2026/27,10,10,900,0,0,1,0,0,2,1,0,0.0,0.1,0.1,0.0,Goalkeeper,24278
-Isma Ruiz,Córdoba,La Liga 2,2026/27,15,15,1344,2,1,2,1,17,21,15,5,1.1384,0.2009,1.0045,0.3348,Center Midfielder,108464
-Juan Gutiérrez,Córdoba,La Liga 2,2026/27,12,9,865,0,0,4,0,16,7,3,0,1.6647,0.4162,0.3121,0.0,Center Right Defender,347358
-Kevin Villodres,Córdoba,La Liga 2,2026/27,10,1,281,1,0,2,0,8,6,14,5,2.5623,0.6406,4.484,1.6014,Substitute,311040
-Nélson Monte,Córdoba,La Liga 2,2026/27,3,2,225,0,0,1,0,3,4,0,0,1.2,0.4,0.0,0.0,Center Right Defender,141666
-Percan,Córdoba,La Liga 2,2026/27,16,14,1088,6,4,3,0,24,15,40,15,1.9853,0.2482,3.3088,1.2408,Forward,331812
-Rubén González,Córdoba,La Liga 2,2026/27,15,13,1186,2,0,3,0,15,9,6,2,1.1383,0.2277,0.4553,0.1518,Center Left Defender,240592
+Iker Álvarez,Córdoba,La Liga 2,2026/27,11,11,990,0,0,1,0,0,2,1,0,0.0,0.0909,0.0909,0.0,Goalkeeper,24278
+Isma Ruiz,Córdoba,La Liga 2,2026/27,16,16,1434,2,1,2,1,18,22,17,5,1.1297,0.1883,1.0669,0.3138,Center Midfielder,108464
+Juan Gutiérrez,Córdoba,La Liga 2,2026/27,13,10,955,0,0,4,0,17,7,4,1,1.6021,0.377,0.377,0.0942,Center Right Defender,347358
+Kevin Villodres,Córdoba,La Liga 2,2026/27,11,1,305,2,0,2,0,9,7,17,7,2.6557,0.5902,5.0164,2.0656,Substitute,311040
+Nélson Monte,Córdoba,La Liga 2,2026/27,4,2,232,0,0,1,0,3,4,0,0,1.1638,0.3879,0.0,0.0,Center Right Defender,141666
+Percan,Córdoba,La Liga 2,2026/27,17,15,1160,8,4,3,0,24,16,45,17,1.8621,0.2328,3.4914,1.319,Forward,331812
+Rubén González,Córdoba,La Liga 2,2026/27,16,14,1269,2,0,3,0,17,9,6,2,1.2057,0.2128,0.4255,0.1418,Center Left Defender,240592
 Salim El Jebari,Córdoba,La Liga 2,2026/27,7,3,273,1,0,1,0,3,10,7,2,0.989,0.3297,2.3077,0.6593,Substitute,363063
 Theo Zidane,Córdoba,La Liga 2,2026/27,7,0,69,0,0,1,0,2,3,2,1,2.6087,1.3043,2.6087,1.3043,Substitute,297164
 Víctor Sánchez,Córdoba,La Liga 2,2026/27,10,2,313,2,0,2,0,13,8,12,5,3.738,0.5751,3.4505,1.4377,Substitute,113187
-Youssouf Diarra,Córdoba,La Liga 2,2026/27,7,7,566,1,0,2,0,11,5,7,2,1.7491,0.318,1.1131,0.318,Right Midfielder,354360
+Youssouf Diarra,Córdoba,La Liga 2,2026/27,8,7,583,1,0,2,0,12,5,7,2,1.8525,0.3087,1.0806,0.3087,Right Midfielder,354360
 Álex Martín,Córdoba,La Liga 2,2026/27,10,8,629,0,0,4,1,11,7,2,1,1.5739,0.7154,0.2862,0.1431,Center Right Defender,289625
 Aleix Garrido,Eibar,La Liga 2,2026/27,16,14,1199,1,1,2,0,14,9,9,4,1.0509,0.1501,0.6756,0.3003,Right Midfielder,361257
 Anaitz Arbilla,Eibar,La Liga 2,2026/27,15,15,1305,0,0,4,0,11,4,16,3,0.7586,0.2759,1.1034,0.2069,Center Left Defender,150806
@@ -7066,33 +7068,33 @@ Sergio López,Granada,La Liga 2,2026/27,15,14,1186,0,1,3,0,9,5,7,1,0.683,0.2277,
 Sergio Rodelas,Granada,La Liga 2,2026/27,16,12,989,1,3,3,0,13,15,23,7,1.183,0.273,2.093,0.637,Right Forward,384447
 Ángelo García Hidalgo,Granada,La Liga 2,2026/27,4,1,119,0,0,0,0,2,5,0,0,1.5126,0.0,0.0,0.0,Substitute,3128636
 Aboubacar Bassinga,Las Palmas,La Liga 2,2026/27,2,1,69,0,0,1,0,4,1,0,0,5.2174,1.3043,0.0,0.0,Left Back,379136
-Adrián Rodríguez Del Rosario,Las Palmas,La Liga 2,2026/27,7,4,370,0,0,0,0,3,1,0,0,0.7297,0.0,0.0,0.0,Left Back,3144268
-Ale García,Las Palmas,La Liga 2,2026/27,2,0,47,0,0,0,0,1,2,1,0,1.9149,0.0,1.9149,0.0,Substitute,325873
+Adrián Rodríguez Del Rosario,Las Palmas,La Liga 2,2026/27,8,5,429,0,0,0,0,5,1,0,0,1.049,0.0,0.0,0.0,Left Back,3144268
+Ale García,Las Palmas,La Liga 2,2026/27,3,0,78,1,0,0,0,2,3,3,1,2.3077,0.0,3.4615,1.1538,Substitute,325873
 Andrés Rodríguez,Las Palmas,La Liga 2,2026/27,9,5,466,0,0,3,0,7,3,2,1,1.3519,0.5794,0.3863,0.1931,Substitute,375799
-Caro,Las Palmas,La Liga 2,2026/27,16,16,1440,0,0,0,0,0,5,0,0,0.0,0.0,0.0,0.0,Goalkeeper,239387
-Elias Romero,Las Palmas,La Liga 2,2026/27,13,1,287,1,2,3,0,6,3,6,2,1.8815,0.9408,1.8815,0.6272,Substitute,241461
+Caro,Las Palmas,La Liga 2,2026/27,17,17,1530,0,0,0,0,0,5,0,0,0.0,0.0,0.0,0.0,Goalkeeper,239387
+Elias Romero,Las Palmas,La Liga 2,2026/27,14,2,346,1,2,3,0,6,4,7,3,1.5607,0.7803,1.8208,0.7803,Substitute,241461
 Enrique Clemente,Las Palmas,La Liga 2,2026/27,3,2,211,1,0,0,0,1,2,1,1,0.4265,0.0,0.4265,0.4265,Left Back,292217
-Enzo Loiodice,Las Palmas,La Liga 2,2026/27,16,13,1186,1,1,2,0,14,31,11,3,1.0624,0.1518,0.8347,0.2277,Center Right Midfielder,272870
+Enzo Loiodice,Las Palmas,La Liga 2,2026/27,17,14,1259,1,1,2,0,14,32,11,3,1.0008,0.143,0.7863,0.2145,Center Right Midfielder,272870
 Giovanni Bonfanti,Las Palmas,La Liga 2,2026/27,13,9,870,0,0,4,0,17,9,4,2,1.7586,0.4138,0.4138,0.2069,Center Left Defender,335952
-Iván Jaime,Las Palmas,La Liga 2,2026/27,14,12,1081,2,5,3,0,12,32,24,8,0.9991,0.2498,1.9981,0.666,Left Midfielder,280489
+Iván Jaime,Las Palmas,La Liga 2,2026/27,15,13,1171,2,5,3,0,12,38,26,8,0.9223,0.2306,1.9983,0.6149,Left Midfielder,280489
 Iván Medina,Las Palmas,La Liga 2,2026/27,3,0,20,0,0,1,0,2,0,0,0,9.0,4.5,0.0,0.0,Substitute,414085
-Iñaki González,Las Palmas,La Liga 2,2026/27,10,6,528,0,2,2,1,11,14,1,0,1.875,0.5114,0.1705,0.0,Substitute,367731
-Jefté,Las Palmas,La Liga 2,2026/27,15,6,622,3,1,1,0,6,6,10,7,0.8682,0.1447,1.4469,1.0129,Substitute,165671
+Iñaki González,Las Palmas,La Liga 2,2026/27,11,6,545,0,2,2,1,11,15,1,0,1.8165,0.4954,0.1651,0.0,Substitute,367731
+Jefté,Las Palmas,La Liga 2,2026/27,16,6,640,3,1,1,0,6,7,10,7,0.8438,0.1406,1.4062,0.9844,Substitute,165671
 Jeremía Recoba,Las Palmas,La Liga 2,2026/27,2,0,14,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,380670
-Jesé,Las Palmas,La Liga 2,2026/27,14,13,972,4,2,4,1,11,9,25,11,1.0185,0.463,2.3148,1.0185,Forward,162453
-Juanma Herzog,Las Palmas,La Liga 2,2026/27,13,13,1125,0,0,3,0,14,3,6,0,1.12,0.24,0.48,0.0,Center Left Defender,367729
-Kirian Rodríguez,Las Palmas,La Liga 2,2026/27,16,14,1164,0,1,2,0,6,19,9,3,0.4639,0.1546,0.6959,0.232,Center Left Midfielder,288936
-Manu Fuster,Las Palmas,La Liga 2,2026/27,16,13,1000,3,1,2,0,11,27,23,11,0.99,0.18,2.07,0.99,Center Left Forward,292774
-Marvin,Las Palmas,La Liga 2,2026/27,3,1,63,0,0,0,0,1,2,1,0,1.4286,0.0,1.4286,0.0,Substitute,307916
+Jesé,Las Palmas,La Liga 2,2026/27,15,14,1044,4,2,4,1,11,10,28,13,0.9483,0.431,2.4138,1.1207,Forward,162453
+Juanma Herzog,Las Palmas,La Liga 2,2026/27,14,14,1215,0,0,3,0,15,3,9,1,1.1111,0.2222,0.6667,0.0741,Center Left Defender,367729
+Kirian Rodríguez,Las Palmas,La Liga 2,2026/27,17,15,1246,0,1,2,0,6,22,10,3,0.4334,0.1445,0.7223,0.2167,Center Right Midfielder,288936
+Manu Fuster,Las Palmas,La Liga 2,2026/27,17,14,1090,3,1,3,0,12,29,23,11,0.9908,0.2477,1.8991,0.9083,Center Left Forward,292774
+Marvin,Las Palmas,La Liga 2,2026/27,4,1,94,0,0,0,0,2,3,1,0,1.9149,0.0,0.9574,0.0,Substitute,307916
 Mateo Acimovic,Las Palmas,La Liga 2,2026/27,4,0,75,0,0,0,0,2,4,0,0,2.4,0.0,0.0,0.0,Substitute,387901
 Nicholas Opoku,Las Palmas,La Liga 2,2026/27,1,0,1,0,0,0,1,1,0,0,0,90.0,90.0,0.0,0.0,Substitute,256836
 Rafa Cruz,Las Palmas,La Liga 2,2026/27,6,0,158,0,0,1,0,2,3,3,1,1.1392,0.5696,1.7089,0.5696,Substitute,422046
 Sandro,Las Palmas,La Liga 2,2026/27,7,1,146,1,1,0,0,1,6,4,2,0.6164,0.0,2.4658,1.2329,Substitute,188165
-Sergio Ruiz,Las Palmas,La Liga 2,2026/27,3,1,75,0,0,0,0,2,2,1,0,2.4,0.0,1.2,0.0,Substitute,184759
+Sergio Ruiz,Las Palmas,La Liga 2,2026/27,4,1,83,0,0,0,0,2,4,1,0,2.1687,0.0,1.0843,0.0,Substitute,184759
 Sergio Viera García,Las Palmas,La Liga 2,2026/27,1,1,75,0,0,1,0,2,1,0,0,2.4,1.2,0.0,0.0,Center Left Midfielder,5326095
 Taisei Miyashiro,Las Palmas,La Liga 2,2026/27,16,16,1290,5,2,1,0,10,30,19,8,0.6977,0.0698,1.3256,0.5581,Right Midfielder,265959
-Valentín Pezzolesi,Las Palmas,La Liga 2,2026/27,15,15,1344,3,2,4,0,24,31,11,5,1.6071,0.2679,0.7366,0.3348,Right Back,388727
-Álex Suárez,Las Palmas,La Liga 2,2026/27,13,13,1119,1,0,5,0,12,9,5,2,0.9651,0.4021,0.4021,0.1609,Center Right Defender,121611
+Valentín Pezzolesi,Las Palmas,La Liga 2,2026/27,16,16,1434,3,2,5,0,26,35,11,5,1.6318,0.3138,0.6904,0.3138,Right Back,388727
+Álex Suárez,Las Palmas,La Liga 2,2026/27,14,14,1209,1,0,6,0,13,10,5,2,0.9677,0.4467,0.3722,0.1489,Center Right Defender,121611
 Amadou Diawara,Leganés,La Liga 2,2026/27,3,2,157,0,0,0,0,1,2,0,0,0.5732,0.0,0.0,0.0,Left Midfielder,224418
 Andrés Campos,Leganés,La Liga 2,2026/27,2,0,33,0,0,1,0,2,3,1,0,5.4545,2.7273,2.7273,0.0,Substitute,406399
 Dani Rodríguez,Leganés,La Liga 2,2026/27,16,7,798,1,0,3,0,24,25,6,4,2.7068,0.3383,0.6767,0.4511,Substitute,144587
@@ -9767,31 +9769,31 @@ Ryad Hachem,Red Star FC 93,Ligue 2,2026/27,3,3,225,0,0,1,0,4,5,3,0,1.6,0.4,1.2,0
 Saif-Eddine Khaoui,Red Star FC 93,Ligue 2,2026/27,14,11,820,2,1,2,0,16,15,21,5,1.7561,0.2195,2.3049,0.5488,Attacking Midfielder,192989
 Samuel Renel,Red Star FC 93,Ligue 2,2026/27,9,7,530,1,1,2,0,7,2,5,3,1.1887,0.3396,0.8491,0.5094,Left Midfielder,298815
 Théo Magnin,Red Star FC 93,Ligue 2,2026/27,13,12,1026,1,2,1,0,16,12,7,2,1.4035,0.0877,0.614,0.1754,Right Back,334979
-Antonin Cartillier,Rodez Aveyron,Ligue 2,2026/27,13,11,996,1,2,1,0,11,4,14,3,0.994,0.0904,1.2651,0.2711,Center Left Midfielder,366714
+Antonin Cartillier,Rodez Aveyron,Ligue 2,2026/27,14,12,1086,1,2,1,0,12,4,14,3,0.9945,0.0829,1.1602,0.2486,Center Left Midfielder,366714
 Clément Jolibois,Rodez Aveyron,Ligue 2,2026/27,1,0,13,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,406422
 Corentin Issanchou,Rodez Aveyron,Ligue 2,2026/27,9,6,482,2,0,1,0,13,5,9,6,2.4274,0.1867,1.6805,1.1203,Right Back,394414
-Damjan Pavlovic,Rodez Aveyron,Ligue 2,2026/27,11,7,548,0,0,0,0,18,6,10,6,2.9562,0.0,1.6423,0.9854,Center Midfielder,304202
+Damjan Pavlovic,Rodez Aveyron,Ligue 2,2026/27,12,8,630,0,0,1,0,22,6,11,7,3.1429,0.1429,1.5714,1.0,Center Midfielder,304202
 Enzo Crombez,Rodez Aveyron,Ligue 2,2026/27,1,1,90,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,364748
 Ibrahima Baldé,Rodez Aveyron,Ligue 2,2026/27,4,4,343,5,0,1,0,5,4,14,8,1.312,0.2624,3.6735,2.0991,Center Right Forward,324565
-Jean Lambert Evans,Rodez Aveyron,Ligue 2,2026/27,11,5,531,1,0,1,0,5,4,4,1,0.8475,0.1695,0.678,0.1695,Substitute,291714
+Jean Lambert Evans,Rodez Aveyron,Ligue 2,2026/27,12,5,554,1,0,1,0,5,4,4,1,0.8123,0.1625,0.6498,0.1625,Substitute,291714
 Jordan Mendes,Rodez Aveyron,Ligue 2,2026/27,13,11,1026,0,1,4,0,29,21,8,3,2.5439,0.3509,0.7018,0.2632,Center Midfielder,406778
-Kelian Nsona,Rodez Aveyron,Ligue 2,2026/27,8,5,398,2,0,0,0,5,2,14,5,1.1307,0.0,3.1658,1.1307,Center Left Forward,297156
-Kenny Nagera,Rodez Aveyron,Ligue 2,2026/27,13,4,507,1,3,1,0,10,12,10,4,1.7751,0.1775,1.7751,0.7101,Substitute,304737
-Loni Quenabio,Rodez Aveyron,Ligue 2,2026/27,13,13,1153,0,0,3,0,18,21,7,1,1.405,0.2342,0.5464,0.0781,Center Right Defender,386378
+Kelian Nsona,Rodez Aveyron,Ligue 2,2026/27,9,6,486,2,0,0,0,6,2,16,5,1.1111,0.0,2.963,0.9259,Center Left Forward,297156
+Kenny Nagera,Rodez Aveyron,Ligue 2,2026/27,14,4,509,1,3,1,0,10,12,10,4,1.7682,0.1768,1.7682,0.7073,Substitute,304737
+Loni Quenabio,Rodez Aveyron,Ligue 2,2026/27,14,14,1243,0,0,3,0,18,22,9,1,1.3033,0.2172,0.6516,0.0724,Center Right Defender,386378
 Lucas Margueron,Rodez Aveyron,Ligue 2,2026/27,5,5,450,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,304184
 Luzolo Vangi Vungele,Rodez Aveyron,Ligue 2,2026/27,2,1,28,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,406419
-Marco Essimi,Rodez Aveyron,Ligue 2,2026/27,4,1,99,1,1,0,0,4,1,3,2,3.6364,0.0,2.7273,1.8182,Substitute,290756
-Mathis Magnin,Rodez Aveyron,Ligue 2,2026/27,13,13,1170,0,1,3,0,17,7,6,3,1.3077,0.2308,0.4615,0.2308,Center Defender,323044
+Marco Essimi,Rodez Aveyron,Ligue 2,2026/27,5,1,107,1,1,0,0,4,2,3,2,3.3645,0.0,2.5234,1.6822,Substitute,290756
+Mathis Magnin,Rodez Aveyron,Ligue 2,2026/27,14,14,1260,0,1,4,0,20,7,6,3,1.4286,0.2857,0.4286,0.2143,Center Defender,323044
 Mathis Saka,Rodez Aveyron,Ligue 2,2026/27,9,5,471,0,0,4,0,16,6,13,3,3.0573,0.7643,2.4841,0.5732,Substitute,386251
-Mathis Touho,Rodez Aveyron,Ligue 2,2026/27,11,7,584,0,1,0,0,7,5,24,7,1.0788,0.0,3.6986,1.0788,Center Left Forward,362756
-Mohamed Sylla,Rodez Aveyron,Ligue 2,2026/27,2,0,11,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,161735
-Nachon Nsingi,Rodez Aveyron,Ligue 2,2026/27,11,6,519,0,0,0,0,13,5,19,6,2.2543,0.0,3.2948,1.0405,Substitute,345151
-Octave Joly,Rodez Aveyron,Ligue 2,2026/27,11,4,398,2,0,0,0,7,6,9,5,1.5829,0.0,2.0352,1.1307,Substitute,333032
-Quentin Braat,Rodez Aveyron,Ligue 2,2026/27,7,7,630,0,0,1,0,1,2,0,0,0.1429,0.1429,0.0,0.0,Goalkeeper,231381
-Raphael Lipinski,Rodez Aveyron,Ligue 2,2026/27,13,13,1170,2,3,2,0,15,15,16,3,1.1538,0.1538,1.2308,0.2308,Center Left Defender,358733
-Ryan Ponti,Rodez Aveyron,Ligue 2,2026/27,11,7,649,1,1,1,0,12,7,8,2,1.6641,0.1387,1.1094,0.2773,Left Back,301249
+Mathis Touho,Rodez Aveyron,Ligue 2,2026/27,12,7,607,0,1,0,0,8,5,27,9,1.1862,0.0,4.0033,1.3344,Center Left Forward,362756
+Mohamed Sylla,Rodez Aveyron,Ligue 2,2026/27,3,0,19,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,161735
+Nachon Nsingi,Rodez Aveyron,Ligue 2,2026/27,12,7,586,0,0,0,0,16,5,20,6,2.4573,0.0,3.0717,0.9215,Center Right Forward,345151
+Octave Joly,Rodez Aveyron,Ligue 2,2026/27,12,5,465,2,0,0,0,8,8,10,6,1.5484,0.0,1.9355,1.1613,Substitute,333032
+Quentin Braat,Rodez Aveyron,Ligue 2,2026/27,8,8,720,0,0,1,0,1,2,0,0,0.125,0.125,0.0,0.0,Goalkeeper,231381
+Raphael Lipinski,Rodez Aveyron,Ligue 2,2026/27,14,14,1260,2,3,2,0,16,16,16,3,1.1429,0.1429,1.1429,0.2143,Center Left Defender,358733
+Ryan Ponti,Rodez Aveyron,Ligue 2,2026/27,12,8,739,1,1,1,0,13,8,9,2,1.5832,0.1218,1.0961,0.2436,Left Back,301249
 Samy Benchama,Rodez Aveyron,Ligue 2,2026/27,2,1,95,0,0,0,0,0,0,1,0,0.0,0.0,0.9474,0.0,Center Right Midfielder,304900
-Steven Luyambulabiwa,Rodez Aveyron,Ligue 2,2026/27,10,6,510,0,0,1,0,4,15,1,0,0.7059,0.1765,0.1765,0.0,Right Back,291263
+Steven Luyambulabiwa,Rodez Aveyron,Ligue 2,2026/27,11,7,592,0,0,1,0,6,16,1,0,0.9122,0.152,0.152,0.0,Right Back,291263
 Adam Baallal,Saint-Étienne,Ligue 2,2026/27,5,0,53,0,0,0,0,4,0,2,2,6.7925,0.0,3.3962,3.3962,Substitute,422110
 Augustine Boakye,Saint-Étienne,Ligue 2,2026/27,13,13,1057,6,4,3,0,30,17,29,11,2.5544,0.2554,2.4693,0.9366,Attacking Midfielder Right,326183
 Ben Old,Saint-Étienne,Ligue 2,2026/27,11,7,714,0,0,1,0,8,11,1,0,1.0084,0.1261,0.1261,0.0,Left Back,297802
@@ -9870,28 +9872,29 @@ Trévis Dago,Stade Laval,Ligue 2,2026/27,10,8,606,2,2,3,0,20,13,18,7,2.9703,0.44
 William Bianda,Stade Laval,Ligue 2,2026/27,13,12,1112,0,0,2,0,10,11,3,0,0.8094,0.1619,0.2428,0.0,Center Left Defender,259017
 Yanis Court,Stade Laval,Ligue 2,2026/27,6,1,147,0,0,2,0,2,2,6,2,1.2245,1.2245,3.6735,1.2245,Left Midfielder,3124729
 Amine Kashi,Stade de Reims,Ligue 2,2026/27,3,2,134,0,1,0,0,2,1,5,1,1.3433,0.0,3.3582,0.6716,Substitute,3121042
-Ange Tia,Stade de Reims,Ligue 2,2026/27,8,8,622,1,0,0,0,7,17,15,7,1.0129,0.0,2.1704,1.0129,Attacking Midfielder Right,372081
+Ange Tia,Stade de Reims,Ligue 2,2026/27,9,9,712,1,1,1,0,8,19,16,7,1.0112,0.1264,2.0225,0.8848,Attacking Midfielder Right,372081
 Armel Junior Zohouri,Stade de Reims,Ligue 2,2026/27,6,3,259,0,1,0,2,5,3,1,0,1.7375,0.695,0.3475,0.0,Substitute,308598
 Arone Gadou,Stade de Reims,Ligue 2,2026/27,10,1,277,1,2,1,0,5,8,5,1,1.6245,0.3249,1.6245,0.3249,Substitute,415930
 Chamsedin Kouranfal,Stade de Reims,Ligue 2,2026/27,8,7,463,2,0,3,0,12,2,4,2,2.3326,0.5832,0.7775,0.3888,Center Left Midfielder,3127976
-Daouda Guindo,Stade de Reims,Ligue 2,2026/27,13,13,1162,1,4,4,0,18,14,8,2,1.3941,0.3098,0.6196,0.1549,Left Back,321099
-Jean Mambuku,Stade de Reims,Ligue 2,2026/27,13,10,952,0,1,0,0,11,16,4,1,1.0399,0.0,0.3782,0.0945,Right Back,404548
-John Finn,Stade de Reims,Ligue 2,2026/27,8,2,267,0,0,1,0,4,4,5,0,1.3483,0.3371,1.6854,0.0,Substitute,313053
-John Otomewo,Stade de Reims,Ligue 2,2026/27,9,0,244,0,0,2,0,6,4,2,1,2.2131,0.7377,0.7377,0.3689,Substitute,3103587
-Mohamed Daramy,Stade de Reims,Ligue 2,2026/27,12,12,875,1,0,0,0,8,21,11,8,0.8229,0.0,1.1314,0.8229,Attacking Midfielder Left,281462
+Daouda Guindo,Stade de Reims,Ligue 2,2026/27,14,14,1252,1,4,4,0,18,15,11,3,1.2939,0.2875,0.7907,0.2157,Left Back,321099
+Jean Mambuku,Stade de Reims,Ligue 2,2026/27,14,11,1042,0,1,0,0,11,18,6,1,0.9501,0.0,0.5182,0.0864,Right Back,404548
+John Finn,Stade de Reims,Ligue 2,2026/27,9,2,282,0,0,1,0,4,4,5,0,1.2766,0.3191,1.5957,0.0,Substitute,313053
+John Otomewo,Stade de Reims,Ligue 2,2026/27,10,1,319,0,0,2,0,7,9,2,1,1.9749,0.5643,0.5643,0.2821,Substitute,3103587
+Joseph Okumu,Stade de Reims,Ligue 2,2026/27,1,1,81,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Center Right Defender,236945
+Mohamed Daramy,Stade de Reims,Ligue 2,2026/27,13,13,911,2,0,0,0,8,21,13,9,0.7903,0.0,1.2843,0.8891,Attacking Midfielder Left,281462
 Mory Gbane,Stade de Reims,Ligue 2,2026/27,1,1,58,0,0,0,0,1,0,0,0,1.5517,0.0,0.0,0.0,Left Midfielder,345470
-N'Tamon Elie Ahouonon,Stade de Reims,Ligue 2,2026/27,13,13,1170,0,0,3,0,10,12,10,3,0.7692,0.2308,0.7692,0.2308,Center Right Defender,373593
+N'Tamon Elie Ahouonon,Stade de Reims,Ligue 2,2026/27,14,13,1179,0,0,3,0,10,12,10,3,0.7634,0.229,0.7634,0.229,Center Right Defender,373593
 Quentin Paris,Stade de Reims,Ligue 2,2026/27,4,0,101,1,0,1,0,2,3,2,2,1.7822,0.8911,1.7822,1.7822,Substitute,390611
-Sambou Soumano,Stade de Reims,Ligue 2,2026/27,13,9,717,2,1,0,0,14,12,14,4,1.7573,0.0,1.7573,0.5021,Forward,314409
-Samuel Junior Kotto,Stade de Reims,Ligue 2,2026/27,13,13,1170,1,0,1,0,10,15,7,3,0.7692,0.0769,0.5385,0.2308,Center Left Defender,337021
+Sambou Soumano,Stade de Reims,Ligue 2,2026/27,14,10,792,2,1,0,0,15,13,16,6,1.7045,0.0,1.8182,0.6818,Forward,314409
+Samuel Junior Kotto,Stade de Reims,Ligue 2,2026/27,14,14,1260,1,0,1,0,10,17,8,3,0.7143,0.0714,0.5714,0.2143,Center Left Defender,337021
 Sergio Akieme,Stade de Reims,Ligue 2,2026/27,3,0,50,0,0,0,0,1,1,0,0,1.8,0.0,0.0,0.0,Substitute,231918
-Seydou Dembélé,Stade de Reims,Ligue 2,2026/27,6,4,313,0,1,1,0,8,8,5,1,2.3003,0.2875,1.4377,0.2875,Right Midfielder,404391
-Theo Leoni,Stade de Reims,Ligue 2,2026/27,13,12,1067,0,0,0,0,14,14,3,2,1.1809,0.0,0.253,0.1687,Left Midfielder,308154
+Seydou Dembélé,Stade de Reims,Ligue 2,2026/27,7,4,367,0,1,1,0,10,8,8,3,2.4523,0.2452,1.9619,0.7357,Right Midfielder,404391
+Theo Leoni,Stade de Reims,Ligue 2,2026/27,14,13,1157,0,0,0,0,16,15,5,2,1.2446,0.0,0.3889,0.1556,Left Midfielder,308154
 Théo Deflorenne,Stade de Reims,Ligue 2,2026/27,2,2,107,0,1,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Left Midfielder,3124721
 Tidiane Diarrassouba,Stade de Reims,Ligue 2,2026/27,4,0,86,0,0,0,0,1,0,2,2,1.0465,0.0,2.093,2.093,Substitute,413856
-Tom Hülsmann,Stade de Reims,Ligue 2,2026/27,13,13,1170,0,0,1,0,0,5,0,0,0.0,0.0769,0.0,0.0,Goalkeeper,346756
-Yaya Fofana,Stade de Reims,Ligue 2,2026/27,13,13,1105,11,2,3,0,10,10,40,18,0.8145,0.2443,3.2579,1.4661,Attacking Midfielder,329454
-Youssef El Kachati,Stade de Reims,Ligue 2,2026/27,12,5,464,2,1,1,0,15,12,10,7,2.9095,0.194,1.9397,1.3578,Substitute,281525
+Tom Hülsmann,Stade de Reims,Ligue 2,2026/27,14,14,1260,0,0,1,0,0,6,0,0,0.0,0.0714,0.0,0.0,Goalkeeper,346756
+Yaya Fofana,Stade de Reims,Ligue 2,2026/27,14,14,1195,11,2,3,0,11,11,43,19,0.8285,0.2259,3.2385,1.431,Attacking Midfielder,329454
+Youssef El Kachati,Stade de Reims,Ligue 2,2026/27,13,5,479,2,1,1,0,15,13,10,7,2.8184,0.1879,1.8789,1.3152,Substitute,281525
 Adrian Gill,Atlanta United FC,MLS,2026/27,7,3,361,0,0,2,0,3,3,2,1,0.7479,0.4986,0.4986,0.2493,Substitute,371431
 Alexey Miranchuk,Atlanta United FC,MLS,2026/27,19,18,1588,2,5,1,0,11,18,30,8,0.6234,0.0567,1.7003,0.4534,Right Forward,185897
 Arif Kovac,Atlanta United FC,MLS,2026/27,1,0,7,0,0,0,0,1,0,0,0,12.8571,0.0,0.0,0.0,Substitute,3106014
@@ -11664,29 +11667,30 @@ Soufiane Messeguem,Académico de Viseu,Primeira Liga,2026/27,13,13,1135,3,1,4,0,
 Tomás Domingos,Académico de Viseu,Primeira Liga,2026/27,3,0,70,0,0,1,0,2,0,0,0,2.5714,1.2857,0.0,0.0,Substitute,344846
 Valery Fernández,Académico de Viseu,Primeira Liga,2026/27,1,0,5,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,282669
 Álvaro Zamora,Académico de Viseu,Primeira Liga,2026/27,9,3,288,0,0,1,0,5,7,2,1,1.5625,0.3125,0.625,0.3125,Substitute,350718
-André Vidigal,Alverca,Primeira Liga,2026/27,8,1,246,1,0,1,0,5,3,7,2,1.8293,0.3659,2.561,0.7317,Substitute,260804
+André Vidigal,Alverca,Primeira Liga,2026/27,9,2,315,2,0,1,0,5,6,11,4,1.4286,0.2857,3.1429,1.1429,Substitute,260804
 Bastien Meupiyou,Alverca,Primeira Liga,2026/27,2,2,172,0,0,0,0,2,2,0,0,1.0465,0.0,0.0,0.0,Center Left Defender,367550
 Chiquinho,Alverca,Primeira Liga,2026/27,10,10,787,2,5,4,1,21,45,24,7,2.4015,0.5718,2.7446,0.8005,Center Right Forward,321359
-Chissumba,Alverca,Primeira Liga,2026/27,11,8,587,1,0,1,0,10,3,5,1,1.5332,0.1533,0.7666,0.1533,Left Midfielder,379620
+Chissumba,Alverca,Primeira Liga,2026/27,12,8,595,1,0,1,0,11,3,6,1,1.6639,0.1513,0.9076,0.1513,Left Midfielder,379620
 Cédric Nuozzi,Alverca,Primeira Liga,2026/27,4,0,34,0,0,0,0,0,2,2,0,0.0,0.0,5.2941,0.0,Substitute,406867
-Davy Gui,Alverca,Primeira Liga,2026/27,11,10,804,0,0,4,0,18,8,14,3,2.0149,0.4478,1.5672,0.3358,Center Left Midfielder,399003
-Dawda Camara,Alverca,Primeira Liga,2026/27,8,7,522,4,0,1,0,8,2,16,9,1.3793,0.1724,2.7586,1.5517,Forward,329667
-Diogo Spencer,Alverca,Primeira Liga,2026/27,8,6,642,0,3,2,0,8,5,7,1,1.1215,0.2804,0.9813,0.1402,Right Midfielder,381436
-Ian Luccas,Alverca,Primeira Liga,2026/27,10,9,740,3,0,3,0,10,3,12,4,1.2162,0.3649,1.4595,0.4865,Center Right Midfielder,304380
-Isaac James,Alverca,Primeira Liga,2026/27,12,12,1020,0,2,0,0,5,3,3,1,0.4412,0.0,0.2647,0.0882,Center Left Defender,380857
-Lucas Figueiredo,Alverca,Primeira Liga,2026/27,12,12,901,2,0,2,0,21,20,18,8,2.0977,0.1998,1.798,0.7991,Center Left Forward,314864
+Davy Gui,Alverca,Primeira Liga,2026/27,12,11,894,0,0,4,0,20,11,16,4,2.0134,0.4027,1.6107,0.4027,Center Left Midfielder,399003
+Dawda Camara,Alverca,Primeira Liga,2026/27,9,8,591,5,0,1,0,10,7,17,10,1.5228,0.1523,2.5888,1.5228,Forward,329667
+Diogo Spencer,Alverca,Primeira Liga,2026/27,9,7,732,0,3,2,0,9,5,7,1,1.1066,0.2459,0.8607,0.123,Right Midfielder,381436
+Ian Luccas,Alverca,Primeira Liga,2026/27,11,10,822,3,0,3,0,10,4,13,4,1.0949,0.3285,1.4234,0.438,Center Right Midfielder,304380
+Isaac James,Alverca,Primeira Liga,2026/27,13,13,1102,0,3,0,0,7,3,3,1,0.5717,0.0,0.245,0.0817,Center Left Defender,380857
+Julián Martinez,Alverca,Primeira Liga,2026/27,1,1,90,0,0,1,0,2,0,0,0,2.0,1.0,0.0,0.0,Center Left Defender,360071
+Lucas Figueiredo,Alverca,Primeira Liga,2026/27,13,13,983,3,0,2,0,24,22,20,9,2.1974,0.1831,1.8311,0.824,Center Left Forward,314864
 Marco Essimi,Alverca,Primeira Liga,2026/27,4,0,61,0,0,1,0,3,1,1,0,4.4262,1.4754,1.4754,0.0,Substitute,290756
-Matheus França,Alverca,Primeira Liga,2026/27,7,0,172,0,0,0,0,4,2,7,3,2.093,0.0,3.6628,1.5698,Substitute,318087
-Matheus Mendes,Alverca,Primeira Liga,2026/27,12,12,1080,0,1,1,0,1,5,0,0,0.0833,0.0833,0.0,0.0,Goalkeeper,302601
+Matheus França,Alverca,Primeira Liga,2026/27,8,0,193,1,0,0,0,4,2,8,4,1.8653,0.0,3.7306,1.8653,Substitute,318087
+Matheus Mendes,Alverca,Primeira Liga,2026/27,13,13,1170,0,1,1,0,1,5,0,0,0.0769,0.0769,0.0,0.0,Goalkeeper,302601
 Mofe Jemide,Alverca,Primeira Liga,2026/27,1,0,11,0,0,0,0,1,0,0,0,8.1818,0.0,0.0,0.0,Substitute,366068
 Nabili Touaizi,Alverca,Primeira Liga,2026/27,6,5,396,0,0,1,0,6,0,4,1,1.3636,0.2273,0.9091,0.2273,Right Midfielder,276256
-Rayan Lucas,Alverca,Primeira Liga,2026/27,9,6,492,0,1,0,0,7,3,4,0,1.2805,0.0,0.7317,0.0,Substitute,359450
+Rayan Lucas,Alverca,Primeira Liga,2026/27,10,6,500,0,1,1,0,7,3,4,0,1.26,0.18,0.72,0.0,Substitute,359450
 Samy Jr. Merheg,Alverca,Primeira Liga,2026/27,5,0,101,0,0,0,0,2,1,0,0,1.7822,0.0,0.0,0.0,Substitute,380621
-Sergi Gómez,Alverca,Primeira Liga,2026/27,9,8,728,0,0,0,0,10,0,1,0,1.2363,0.0,0.1236,0.0,Center Defender,120708
-Steven Baseya,Alverca,Primeira Liga,2026/27,9,9,725,0,0,0,1,5,11,4,1,0.6207,0.1241,0.4966,0.1241,Center Right Defender,364697
+Sergi Gómez,Alverca,Primeira Liga,2026/27,10,9,818,0,1,0,0,10,0,1,0,1.1002,0.0,0.11,0.0,Center Defender,120708
+Steven Baseya,Alverca,Primeira Liga,2026/27,10,10,815,0,0,0,1,5,15,4,1,0.5521,0.1104,0.4417,0.1104,Center Right Defender,364697
 Toni Tamarit,Alverca,Primeira Liga,2026/27,1,1,90,0,0,0,0,1,0,0,0,1.0,0.0,0.0,0.0,Right Midfielder,409256
-Vasco Moreira,Alverca,Primeira Liga,2026/27,4,0,62,0,1,0,0,2,1,1,0,2.9032,0.0,1.4516,0.0,Substitute,411399
-Vivaldo Semedo,Alverca,Primeira Liga,2026/27,10,5,420,3,0,1,0,10,5,10,4,2.1429,0.2143,2.1429,0.8571,Forward,349681
+Vasco Moreira,Alverca,Primeira Liga,2026/27,5,0,70,0,1,0,0,3,1,1,0,3.8571,0.0,1.2857,0.0,Substitute,411399
+Vivaldo Semedo,Alverca,Primeira Liga,2026/27,11,5,441,3,0,2,0,11,5,10,4,2.2449,0.4082,2.0408,0.8163,Substitute,349681
 Yahya Bojang,Alverca,Primeira Liga,2026/27,11,9,868,0,0,5,0,7,5,3,1,0.7258,0.5184,0.3111,0.1037,Center Defender,373196
 Zakaria Kessary,Alverca,Primeira Liga,2026/27,3,0,53,0,0,0,0,3,1,2,1,5.0943,0.0,3.3962,1.6981,Substitute,417824
 Zé Rafael,Alverca,Primeira Liga,2026/27,4,0,64,0,0,0,0,1,2,1,0,1.4062,0.0,1.4062,0.0,Substitute,201660
@@ -11961,7 +11965,7 @@ Maxime Dominguez,Maritimo,Primeira Liga,2026/27,8,3,282,0,1,1,0,7,3,3,1,2.234,0.
 Mons Bassouamina,Maritimo,Primeira Liga,2026/27,7,1,128,0,0,0,0,4,2,8,1,2.8125,0.0,5.625,0.7031,Substitute,276452
 Nilton,Maritimo,Primeira Liga,2026/27,6,1,200,0,0,0,0,1,3,2,1,0.45,0.0,0.9,0.45,Substitute,296555
 Paulo Henrique,Maritimo,Primeira Liga,2026/27,12,12,1054,1,0,1,0,8,13,13,4,0.6831,0.0854,1.1101,0.3416,Left Back,222217
-Rafaël Fernandes,Maritimo,Primeira Liga,2026/27,7,7,626,0,0,0,0,5,6,2,0,0.7188,0.0,0.2875,0.0,Center Right Defender,346675
+Rafael Fernandes,Maritimo,Primeira Liga,2026/27,7,7,626,0,0,0,0,5,6,2,0,0.7188,0.0,0.2875,0.0,Center Right Defender,346675
 Raphael Guzzo,Maritimo,Primeira Liga,2026/27,11,11,879,1,0,4,0,14,12,5,4,1.4334,0.4096,0.5119,0.4096,Attacking Midfielder,219235
 Rodrigo Andrade,Maritimo,Primeira Liga,2026/27,12,11,894,0,0,4,0,28,8,4,2,2.8188,0.4027,0.4027,0.2013,Right Midfielder,324713
 Romain Correia,Maritimo,Primeira Liga,2026/27,11,11,988,1,0,0,1,8,6,9,1,0.7287,0.0911,0.8198,0.0911,Center Left Defender,274283
@@ -11971,28 +11975,28 @@ Tomas Tavares,Maritimo,Primeira Liga,2026/27,5,3,197,0,0,2,0,2,1,1,0,0.9137,0.91
 Vladan Danilovic,Maritimo,Primeira Liga,2026/27,9,9,679,1,1,2,0,11,6,6,2,1.458,0.2651,0.7953,0.2651,Left Midfielder,305116
 Yellu Santiago,Maritimo,Primeira Liga,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,340196
 Afonso Vieira,Moreirense,Primeira Liga,2026/27,4,2,119,0,0,0,0,1,1,0,0,0.7563,0.0,0.0,0.0,Substitute,3101772
-Alexandre Parsemain,Moreirense,Primeira Liga,2026/27,7,5,454,1,1,1,0,10,7,6,4,1.9824,0.1982,1.1894,0.793,Forward,306836
-André Ferreira,Moreirense,Primeira Liga,2026/27,12,12,1080,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,75433
-Dinis Pinto,Moreirense,Primeira Liga,2026/27,11,10,920,1,0,1,0,13,9,13,3,1.2717,0.0978,1.2717,0.2935,Right Back,333090
+Alexandre Parsemain,Moreirense,Primeira Liga,2026/27,8,5,499,1,2,1,0,10,8,6,4,1.8036,0.1804,1.0822,0.7214,Forward,306836
+André Ferreira,Moreirense,Primeira Liga,2026/27,13,13,1170,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,75433
+Dinis Pinto,Moreirense,Primeira Liga,2026/27,12,11,1010,1,0,1,0,15,9,14,3,1.3366,0.0891,1.2475,0.2673,Right Back,333090
 Gilberto Batista,Moreirense,Primeira Liga,2026/27,12,12,1080,0,0,5,0,11,3,2,0,0.9167,0.4167,0.1667,0.0,Center Right Defender,365774
-Guilherme Liberato,Moreirense,Primeira Liga,2026/27,10,10,834,0,0,2,1,23,25,2,2,2.482,0.3237,0.2158,0.2158,Left Midfielder,301820
+Guilherme Liberato,Moreirense,Primeira Liga,2026/27,11,11,924,0,0,3,1,25,26,4,2,2.4351,0.3896,0.3896,0.1948,Left Midfielder,301820
 João Veloso,Moreirense,Primeira Liga,2026/27,5,2,249,1,1,1,0,2,6,4,2,0.7229,0.3614,1.4458,0.7229,Substitute,403154
-Jóbson Maracás,Moreirense,Primeira Liga,2026/27,7,7,608,0,0,2,0,3,4,1,0,0.4441,0.2961,0.148,0.0,Center Left Defender,219004
-Kevyn,Moreirense,Primeira Liga,2026/27,9,5,483,0,0,1,0,7,5,2,0,1.3043,0.1863,0.3727,0.0,Center Left Defender,381522
+Jóbson Maracás,Moreirense,Primeira Liga,2026/27,8,8,698,0,0,3,0,6,5,3,1,0.7736,0.3868,0.3868,0.1289,Center Left Defender,219004
+Kevyn,Moreirense,Primeira Liga,2026/27,10,6,573,0,0,2,0,9,5,2,0,1.4136,0.3141,0.3141,0.0,Center Left Defender,381522
 Kiko,Moreirense,Primeira Liga,2026/27,10,10,831,1,0,2,0,11,7,5,1,1.1913,0.2166,0.5415,0.1083,Left Back,406868
 Kiko Bondoso,Moreirense,Primeira Liga,2026/27,8,4,356,0,1,1,0,6,10,1,0,1.5169,0.2528,0.2528,0.0,Substitute,321375
-Landerson,Moreirense,Primeira Liga,2026/27,12,8,651,1,0,1,0,7,12,5,1,0.9677,0.1382,0.6912,0.1382,Attacking Midfielder Left,359433
-Leandro Santos,Moreirense,Primeira Liga,2026/27,6,2,251,0,0,1,0,3,3,1,0,1.0757,0.3586,0.3586,0.0,Substitute,395893
-Leonardo Vonic,Moreirense,Primeira Liga,2026/27,7,7,476,1,1,0,0,3,6,12,5,0.5672,0.0,2.2689,0.9454,Forward,366820
-Manuel Mendonça,Moreirense,Primeira Liga,2026/27,10,10,758,2,1,1,0,12,9,14,6,1.4248,0.1187,1.6623,0.7124,Attacking Midfielder,400267
+Landerson,Moreirense,Primeira Liga,2026/27,13,9,717,1,0,1,0,7,14,6,2,0.8787,0.1255,0.7531,0.251,Attacking Midfielder Left,359433
+Leandro Santos,Moreirense,Primeira Liga,2026/27,7,2,265,0,0,1,0,3,3,1,0,1.0189,0.3396,0.3396,0.0,Substitute,395893
+Leonardo Vonic,Moreirense,Primeira Liga,2026/27,8,8,559,2,1,0,0,4,6,15,6,0.644,0.0,2.415,0.966,Forward,366820
+Manuel Mendonça,Moreirense,Primeira Liga,2026/27,11,11,803,2,1,1,0,14,9,14,6,1.5691,0.1121,1.5691,0.6725,Attacking Midfielder,400267
 Mateja Stjepanovic,Moreirense,Primeira Liga,2026/27,8,2,278,0,0,1,0,3,3,1,0,0.9712,0.3237,0.3237,0.0,Substitute,359248
 Michael Dacosta Gonzalez,Moreirense,Primeira Liga,2026/27,1,0,6,0,0,0,0,0,0,1,0,0.0,0.0,15.0,0.0,Substitute,357254
-Nile John,Moreirense,Primeira Liga,2026/27,12,12,906,3,0,2,0,9,13,17,4,0.894,0.1987,1.6887,0.3974,Right Midfielder,314574
-Rodri Alonso,Moreirense,Primeira Liga,2026/27,12,3,424,0,0,1,0,15,8,0,0,3.184,0.2123,0.0,0.0,Substitute,343635
-Songa Chipyoka,Moreirense,Primeira Liga,2026/27,5,1,127,0,0,0,0,0,3,3,1,0.0,0.0,2.126,0.7087,Substitute,391113
-Tiago Andrade,Moreirense,Primeira Liga,2026/27,9,6,560,2,2,0,0,3,25,14,3,0.4821,0.0,2.25,0.4821,Attacking Midfielder Left,420165
-Yan Maranhão,Moreirense,Primeira Liga,2026/27,9,0,187,0,0,1,0,5,7,7,3,2.4064,0.4813,3.369,1.4439,Substitute,394475
-Álvaro Martínez,Moreirense,Primeira Liga,2026/27,4,2,242,0,0,0,0,3,0,1,0,1.1157,0.0,0.3719,0.0,Substitute,393761
+Nile John,Moreirense,Primeira Liga,2026/27,13,13,951,3,0,2,0,11,14,17,4,1.041,0.1893,1.6088,0.3785,Right Midfielder,314574
+Rodri Alonso,Moreirense,Primeira Liga,2026/27,13,3,469,0,0,1,0,16,8,0,0,3.0704,0.1919,0.0,0.0,Substitute,343635
+Songa Chipyoka,Moreirense,Primeira Liga,2026/27,6,1,151,0,0,0,0,1,7,5,1,0.596,0.0,2.9801,0.596,Substitute,391113
+Tiago Andrade,Moreirense,Primeira Liga,2026/27,10,7,650,3,3,0,0,5,28,15,4,0.6923,0.0,2.0769,0.5538,Attacking Midfielder Left,420165
+Yan Maranhão,Moreirense,Primeira Liga,2026/27,10,0,194,0,0,1,0,5,7,7,3,2.3196,0.4639,3.2474,1.3918,Substitute,394475
+Álvaro Martínez,Moreirense,Primeira Liga,2026/27,5,3,318,0,0,0,0,5,2,1,0,1.4151,0.0,0.283,0.0,Left Back,393761
 Andreas Ntoi,Rio Ave,Primeira Liga,2026/27,11,10,881,0,0,1,2,15,6,3,0,1.5323,0.3065,0.3065,0.0,Left Midfielder,325226
 Antoine Wenck,Rio Ave,Primeira Liga,2026/27,1,0,17,0,0,0,0,1,1,0,0,5.2941,0.0,0.0,0.0,Substitute,3125444
 Brandon Aguilera,Rio Ave,Primeira Liga,2026/27,1,0,22,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,310001
@@ -12742,32 +12746,33 @@ Tom Renaud,Heart of Midlothian,Scottish Premiership,2026/27,2,1,77,2,0,0,0,1,1,3
 Tómas Magnússon,Heart of Midlothian,Scottish Premiership,2026/27,9,5,494,0,0,0,0,6,9,5,1,1.0931,0.0,0.9109,0.1822,Substitute,405748
 Yan Dhanda,Heart of Midlothian,Scottish Premiership,2026/27,3,2,139,0,0,2,0,2,4,2,0,1.295,1.295,1.295,0.0,Right Midfielder,204352
 Adam Major,Hibernian,Scottish Premiership,2026/27,9,8,718,1,0,1,0,8,5,9,2,1.0028,0.1253,1.1281,0.2507,Left Back,348287
-Alex Williams,Hibernian,Scottish Premiership,2026/27,5,3,361,0,0,1,0,4,2,0,0,0.9972,0.2493,0.0,0.0,Right Back,4599
+Alex Williams,Hibernian,Scottish Premiership,2026/27,6,3,362,0,0,1,0,4,2,0,0,0.9945,0.2486,0.0,0.0,Substitute,4599
 Ante Suto,Hibernian,Scottish Premiership,2026/27,10,3,312,0,0,1,0,12,4,8,1,3.4615,0.2885,2.3077,0.2885,Substitute,418566
 Azeem Abdulai,Hibernian,Scottish Premiership,2026/27,4,1,115,0,0,1,0,0,3,3,0,0.0,0.7826,2.3478,0.0,Substitute,324615
-Callum Wright,Hibernian,Scottish Premiership,2026/27,12,6,585,3,1,0,0,11,7,18,9,1.6923,0.0,2.7692,1.3846,Substitute,145819
+Callum Wright,Hibernian,Scottish Premiership,2026/27,13,7,675,3,1,1,0,14,8,21,11,1.8667,0.1333,2.8,1.4667,Substitute,145819
 Felix Passlack,Hibernian,Scottish Premiership,2026/27,12,11,923,0,2,1,0,9,8,11,1,0.8776,0.0975,1.0726,0.0975,Right Back,225573
 Grant Hanley,Hibernian,Scottish Premiership,2026/27,7,4,431,0,1,1,0,4,3,3,0,0.8353,0.2088,0.6265,0.0,Center Left Defender,146577
 Jack Iredale,Hibernian,Scottish Premiership,2026/27,7,6,491,0,0,0,1,4,3,5,0,0.7332,0.1833,0.9165,0.0,Left Back,260280
-Jacob Devaney,Hibernian,Scottish Premiership,2026/27,8,4,320,0,0,0,1,10,2,2,0,2.8125,0.2812,0.5625,0.0,Substitute,384068
-Jamie McGrath,Hibernian,Scottish Premiership,2026/27,12,10,895,2,0,1,0,9,22,20,5,0.905,0.1006,2.0112,0.5028,Attacking Midfielder,220683
-Jason Kerr,Hibernian,Scottish Premiership,2026/27,16,16,1440,0,0,0,0,10,19,14,4,0.625,0.0,0.875,0.25,Center Right Defender,212372
+Jacob Devaney,Hibernian,Scottish Premiership,2026/27,9,5,394,0,0,1,1,11,2,3,0,2.5127,0.4569,0.6853,0.0,Substitute,384068
+Jamie McGrath,Hibernian,Scottish Premiership,2026/27,13,11,985,2,0,1,0,9,24,21,5,0.8223,0.0914,1.9188,0.4569,Attacking Midfielder,220683
+Jason Kerr,Hibernian,Scottish Premiership,2026/27,17,17,1530,0,0,0,0,11,20,14,4,0.6471,0.0,0.8235,0.2353,Center Right Defender,212372
 Joe Newell,Hibernian,Scottish Premiership,2026/27,9,7,519,0,2,0,1,13,5,4,1,2.2543,0.1734,0.6936,0.1734,Left Midfielder,157670
-Jordan Obita,Hibernian,Scottish Premiership,2026/27,7,5,465,0,0,0,0,6,3,1,0,1.1613,0.0,0.1935,0.0,Left Back,150970
+Jordan Obita,Hibernian,Scottish Premiership,2026/27,8,6,555,0,0,0,0,8,3,2,0,1.2973,0.0,0.3243,0.0,Left Back,150970
 Josh Campbell,Hibernian,Scottish Premiership,2026/27,1,1,56,1,0,0,0,0,2,2,1,0.0,0.0,3.2143,1.6071,Attacking Midfielder,259074
-Josh Mulligan,Hibernian,Scottish Premiership,2026/27,16,16,1346,0,1,3,0,38,15,35,7,2.5409,0.2006,2.3403,0.4681,Center Right Midfielder,288580
+Josh Mulligan,Hibernian,Scottish Premiership,2026/27,17,17,1436,0,1,4,0,41,16,36,7,2.5696,0.2507,2.2563,0.4387,Center Right Midfielder,288580
 K. Megwa,Hibernian,Scottish Premiership,2026/27,3,2,112,0,0,0,0,1,1,1,1,0.8036,0.0,0.8036,0.8036,Right Back,347065
-Marko Ivezic,Hibernian,Scottish Premiership,2026/27,9,9,754,1,0,2,0,9,3,2,1,1.0743,0.2387,0.2387,0.1194,Center Left Defender,338304
+Marko Ivezic,Hibernian,Scottish Premiership,2026/27,10,10,844,1,0,2,0,9,3,2,1,0.9597,0.2133,0.2133,0.1066,Center Left Defender,338304
 Martin Boyle,Hibernian,Scottish Premiership,2026/27,13,11,890,4,0,3,0,9,22,26,8,0.9101,0.3034,2.6292,0.809,Attacking Midfielder Left,139748
-Miguel Chaiwa,Hibernian,Scottish Premiership,2026/27,16,13,1133,0,2,3,0,9,23,9,1,0.7149,0.2383,0.7149,0.0794,Right Midfielder,330824
+Miguel Chaiwa,Hibernian,Scottish Premiership,2026/27,17,14,1223,0,2,3,0,10,26,9,1,0.7359,0.2208,0.6623,0.0736,Right Midfielder,330824
 Nathan Lowe,Hibernian,Scottish Premiership,2026/27,8,4,437,1,1,0,0,9,8,13,4,1.8535,0.0,2.6773,0.8238,Forward,282449
-Nicky Cadden,Hibernian,Scottish Premiership,2026/27,9,2,279,2,0,0,0,1,4,6,3,0.3226,0.0,1.9355,0.9677,Substitute,194180
-Owen Elding,Hibernian,Scottish Premiership,2026/27,13,10,845,3,1,1,0,4,7,22,5,0.426,0.1065,2.3432,0.5325,Forward,418350
-Rabbi Matondo,Hibernian,Scottish Premiership,2026/27,8,0,200,0,0,0,0,3,3,11,1,1.35,0.0,4.95,0.45,Substitute,261425
-Raphael Sallinger,Hibernian,Scottish Premiership,2026/27,16,16,1440,0,0,1,0,0,2,0,0,0.0,0.0625,0.0,0.0,Goalkeeper,218661
+Nicky Cadden,Hibernian,Scottish Premiership,2026/27,10,3,353,2,0,0,0,1,4,7,3,0.255,0.0,1.7847,0.7649,Substitute,194180
+Owen Elding,Hibernian,Scottish Premiership,2026/27,14,11,935,4,1,1,0,4,7,24,6,0.385,0.0963,2.3102,0.5775,Forward,418350
+Rabbi Matondo,Hibernian,Scottish Premiership,2026/27,9,0,216,0,0,0,0,3,3,11,1,1.25,0.0,4.5833,0.4167,Substitute,261425
+Raphael Sallinger,Hibernian,Scottish Premiership,2026/27,17,17,1530,0,0,2,0,0,2,0,0,0.0,0.1176,0.0,0.0,Goalkeeper,218661
 Rudi Molotnikov,Hibernian,Scottish Premiership,2026/27,1,0,31,0,0,0,0,0,0,1,0,0.0,0.0,2.9032,0.0,Substitute,347068
-Thibault Klidje,Hibernian,Scottish Premiership,2026/27,14,6,490,1,0,1,0,11,12,18,6,2.0204,0.1837,3.3061,1.102,Substitute,272137
+Thibault Klidje,Hibernian,Scottish Premiership,2026/27,15,6,506,1,0,1,0,12,14,19,6,2.1344,0.1779,3.3794,1.0672,Substitute,272137
 Warren O'Hora,Hibernian,Scottish Premiership,2026/27,2,2,180,0,0,0,0,1,1,0,0,0.5,0.0,0.0,0.0,Center Right Defender,277173
+Zach Bruce,Hibernian,Scottish Premiership,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,388133
 Aaron Tshibola,Kilmarnock,Scottish Premiership,2026/27,15,12,1134,0,2,1,1,30,17,12,7,2.381,0.1587,0.9524,0.5556,Center Right Midfielder,175104
 Bailey Rice,Kilmarnock,Scottish Premiership,2026/27,8,3,272,0,0,2,0,7,0,5,2,2.3162,0.6618,1.6544,0.6618,Substitute,354402
 Calum Ferie,Kilmarnock,Scottish Premiership,2026/27,4,4,360,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,240492
@@ -12823,30 +12828,30 @@ Stephen O'Donnell,Motherwell,Scottish Premiership,2026/27,6,2,252,0,0,1,0,3,2,0,
 Tawanda Maswanhise,Motherwell,Scottish Premiership,2026/27,17,15,1229,2,2,1,0,18,14,34,14,1.3181,0.0732,2.4898,1.0252,Attacking Midfielder Right,307108
 Tom Sparrow,Motherwell,Scottish Premiership,2026/27,17,17,1416,0,3,4,0,25,14,6,1,1.589,0.2542,0.3814,0.0636,Right Back,319094
 Willy Gabriel Vogt Veigantes,Motherwell,Scottish Premiership,2026/27,6,3,250,0,0,0,0,1,1,3,0,0.36,0.0,1.08,0.0,Substitute,3103163
-Badredine Bouanani,Rangers,Scottish Premiership,2026/27,11,6,550,2,2,3,0,7,7,23,8,1.1455,0.4909,3.7636,1.3091,Substitute,345115
-Ben Godfrey,Rangers,Scottish Premiership,2026/27,7,2,140,0,0,0,0,0,2,1,0,0.0,0.0,0.6429,0.0,Substitute,212953
+Badredine Bouanani,Rangers,Scottish Premiership,2026/27,12,7,633,2,2,3,0,7,9,29,8,0.9953,0.4265,4.1232,1.1374,Attacking Midfielder Right,345115
+Ben Godfrey,Rangers,Scottish Premiership,2026/27,8,2,152,0,0,0,0,0,2,1,0,0.0,0.0,0.5921,0.0,Substitute,212953
 Bojan Miovski,Rangers,Scottish Premiership,2026/27,6,0,50,1,0,0,0,1,0,2,1,1.8,0.0,3.6,1.8,Substitute,326077
 Cameron Devlin,Rangers,Scottish Premiership,2026/27,6,4,335,0,0,1,0,12,7,2,1,3.2239,0.2687,0.5373,0.2687,Left Midfielder,276917
 Daisuke Yokota,Rangers,Scottish Premiership,2026/27,4,1,119,0,0,0,0,1,3,4,0,0.7563,0.0,3.0252,0.0,Substitute,322494
-Daniel Neil,Rangers,Scottish Premiership,2026/27,14,12,1097,1,1,1,0,16,15,14,4,1.3127,0.082,1.1486,0.3282,Left Midfielder,283179
-Djeidi Gassama,Rangers,Scottish Premiership,2026/27,16,13,1023,1,4,0,0,5,38,49,12,0.4399,0.0,4.3109,1.0557,Attacking Midfielder Left,340208
+Daniel Neil,Rangers,Scottish Premiership,2026/27,15,13,1187,1,1,1,0,17,17,17,4,1.289,0.0758,1.289,0.3033,Left Midfielder,283179
+Djeidi Gassama,Rangers,Scottish Premiership,2026/27,17,14,1106,1,4,0,0,6,43,52,12,0.4882,0.0,4.2315,0.9765,Attacking Midfielder Left,340208
 Dujon Sterling,Rangers,Scottish Premiership,2026/27,14,13,1102,0,0,4,0,15,15,6,2,1.225,0.3267,0.49,0.1633,Right Back,231170
-Emmanuel Fernandez,Rangers,Scottish Premiership,2026/27,16,16,1440,1,0,2,0,20,18,11,3,1.25,0.125,0.6875,0.1875,Center Right Defender,322732
-Findlay Curtis,Rangers,Scottish Premiership,2026/27,15,5,580,0,0,1,0,3,15,24,5,0.4655,0.1552,3.7241,0.7759,Substitute,368045
-Ivor Pandur,Rangers,Scottish Premiership,2026/27,16,16,1440,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,277234
-James Penrice,Rangers,Scottish Premiership,2026/27,13,12,1027,0,1,2,0,15,9,16,4,1.3145,0.1753,1.4021,0.3505,Left Back,232289
-Kevin Kelsy,Rangers,Scottish Premiership,2026/27,12,8,654,5,0,0,0,14,5,24,11,1.9266,0.0,3.3028,1.5138,Forward,354979
-Kim Min-Su,Rangers,Scottish Premiership,2026/27,14,12,992,1,1,2,0,16,14,42,15,1.4516,0.1815,3.8105,1.3609,Attacking Midfielder,388617
+Emmanuel Fernandez,Rangers,Scottish Premiership,2026/27,17,17,1530,1,0,2,0,21,19,13,3,1.2353,0.1176,0.7647,0.1765,Center Right Defender,322732
+Findlay Curtis,Rangers,Scottish Premiership,2026/27,16,5,581,0,0,1,0,3,15,24,5,0.4647,0.1549,3.7177,0.7745,Substitute,368045
+Ivor Pandur,Rangers,Scottish Premiership,2026/27,17,17,1530,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,277234
+James Penrice,Rangers,Scottish Premiership,2026/27,14,13,1103,0,1,2,1,18,9,17,4,1.4687,0.2448,1.3871,0.3264,Left Back,232289
+Kevin Kelsy,Rangers,Scottish Premiership,2026/27,13,8,661,5,0,0,0,14,5,24,11,1.9062,0.0,3.2678,1.4977,Forward,354979
+Kim Min-Su,Rangers,Scottish Premiership,2026/27,15,13,1070,1,1,2,0,17,15,43,16,1.4299,0.1682,3.6168,1.3458,Attacking Midfielder,388617
 Kosta Nedeljkovic,Rangers,Scottish Premiership,2026/27,4,1,130,0,0,1,0,3,3,1,0,2.0769,0.6923,0.6923,0.0,Substitute,365367
 Lawrence Shankland,Rangers,Scottish Premiership,2026/27,5,5,362,3,0,0,0,4,1,14,7,0.9945,0.0,3.4807,1.7403,Forward,173306
 Mohammed Diomande,Rangers,Scottish Premiership,2026/27,2,1,135,0,0,0,0,0,3,4,1,0.0,0.0,2.6667,0.6667,Right Midfielder,303049
-Nicolas Raskin,Rangers,Scottish Premiership,2026/27,14,14,1215,3,0,3,0,25,16,27,9,1.8519,0.2222,2.0,0.6667,Right Midfielder,260027
-Olwethu Makhanya,Rangers,Scottish Premiership,2026/27,15,15,1350,1,1,2,0,12,8,5,2,0.8,0.1333,0.3333,0.1333,Center Left Defender,351372
+Nicolas Raskin,Rangers,Scottish Premiership,2026/27,15,15,1305,3,0,3,0,27,16,28,9,1.8621,0.2069,1.931,0.6207,Right Midfielder,260027
+Olwethu Makhanya,Rangers,Scottish Premiership,2026/27,16,16,1440,1,1,2,0,13,8,5,2,0.8125,0.125,0.3125,0.125,Center Left Defender,351372
 Ross McCrorie,Rangers,Scottish Premiership,2026/27,3,0,72,0,1,1,0,3,0,1,0,3.75,1.25,1.25,0.0,Substitute,206581
-Ryan Naderi,Rangers,Scottish Premiership,2026/27,15,12,1150,9,4,1,0,28,24,44,21,2.1913,0.0783,3.4435,1.6435,Attacking Midfielder,392280
+Ryan Naderi,Rangers,Scottish Premiership,2026/27,16,13,1240,11,4,1,0,29,24,46,23,2.1048,0.0726,3.3387,1.6694,Attacking Midfielder,392280
 Thelo Aasgaard,Rangers,Scottish Premiership,2026/27,2,1,113,1,0,0,0,1,0,5,2,0.7965,0.0,3.9823,1.5929,Attacking Midfielder,307477
-Tochi Phil Chukwuani,Rangers,Scottish Premiership,2026/27,10,1,160,1,0,1,0,4,1,2,2,2.25,0.5625,1.125,1.125,Substitute,293872
-Tuur Rommens,Rangers,Scottish Premiership,2026/27,9,4,469,0,1,1,0,8,5,5,2,1.5352,0.1919,0.9595,0.3838,Substitute,323129
+Tochi Phil Chukwuani,Rangers,Scottish Premiership,2026/27,11,1,167,1,0,1,0,4,1,2,2,2.1557,0.5389,1.0778,1.0778,Substitute,293872
+Tuur Rommens,Rangers,Scottish Premiership,2026/27,10,5,559,0,1,1,0,8,6,5,2,1.288,0.161,0.805,0.322,Substitute,323129
 Vanja Dragojevic,Rangers,Scottish Premiership,2026/27,3,1,57,0,0,1,0,2,1,2,0,3.1579,1.5789,3.1579,0.0,Substitute,405692
 Youssef Chermiti,Rangers,Scottish Premiership,2026/27,2,1,80,0,0,0,0,2,1,5,2,2.25,0.0,5.625,2.25,Substitute,346819
 Bozo Mikulic,St Johnstone,Scottish Premiership,2026/27,5,3,181,0,0,0,0,1,0,2,0,0.4972,0.0,0.9945,0.0,Substitute,263340
@@ -13001,35 +13006,36 @@ Roberto Piccoli,Bologna,Serie A,2026/27,11,7,535,1,0,1,0,15,14,14,3,2.5234,0.168
 Samuel Mbangula,Bologna,Serie A,2026/27,8,2,266,3,0,0,0,1,9,9,4,0.3383,0.0,3.0451,1.3534,Substitute,355997
 Tommaso Pobega,Bologna,Serie A,2026/27,13,13,995,3,0,4,0,16,9,20,8,1.4472,0.3618,1.809,0.7236,Center Left Midfielder,276654
 Torbjørn Heggem,Bologna,Serie A,2026/27,8,6,570,0,0,3,0,7,3,1,0,1.1053,0.4737,0.1579,0.0,Center Left Defender,272867
-Adam Obert,Cagliari,Serie A,2026/27,12,12,1069,0,1,0,1,8,7,6,2,0.6735,0.0842,0.5051,0.1684,Left Back,322913
-Alessandro Deiola,Cagliari,Serie A,2026/27,13,10,972,0,0,4,0,12,3,8,0,1.1111,0.3704,0.7407,0.0,Center Right Defender,186437
-Alessandro Romano,Cagliari,Serie A,2026/27,13,13,1108,1,0,0,0,19,10,14,7,1.5433,0.0,1.1372,0.5686,Center Right Midfielder,6729
+Adam Obert,Cagliari,Serie A,2026/27,13,13,1159,0,1,0,1,8,7,6,2,0.6212,0.0777,0.4659,0.1553,Left Back,322913
+Alessandro Deiola,Cagliari,Serie A,2026/27,14,11,1060,0,0,5,0,12,3,9,0,1.0189,0.4245,0.7642,0.0,Center Right Defender,186437
+Alessandro Romano,Cagliari,Serie A,2026/27,14,14,1188,1,0,1,0,20,11,15,8,1.5152,0.0758,1.1364,0.6061,Center Right Midfielder,6729
 Alessandro Sugamele,Cagliari,Serie A,2026/27,2,0,80,0,0,0,0,2,1,2,1,2.25,0.0,2.25,1.125,Substitute,387844
-Alieu Fadera,Cagliari,Serie A,2026/27,11,3,360,0,1,1,0,9,11,9,2,2.25,0.25,2.25,0.5,Substitute,324705
-Daniel Maldini,Cagliari,Serie A,2026/27,13,12,842,5,0,1,0,8,15,19,7,0.8551,0.1069,2.0309,0.7482,Center Left Forward,290545
-Elia Caprile,Cagliari,Serie A,2026/27,13,13,1170,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,278987
+Alieu Fadera,Cagliari,Serie A,2026/27,12,3,370,0,1,1,0,9,11,9,2,2.1892,0.2432,2.1892,0.4865,Substitute,324705
+Daniel Maldini,Cagliari,Serie A,2026/27,14,13,932,5,1,1,0,10,17,19,7,0.9657,0.0966,1.8348,0.676,Center Left Forward,290545
+Elia Caprile,Cagliari,Serie A,2026/27,14,14,1260,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,278987
 Gabriele Zappa,Cagliari,Serie A,2026/27,1,0,25,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,275943
 Gennaro Borrelli,Cagliari,Serie A,2026/27,2,0,38,0,0,0,0,1,1,2,0,2.3684,0.0,4.7368,0.0,Substitute,286948
 Giuseppe Aurelio,Cagliari,Serie A,2026/27,2,0,9,0,0,0,0,1,0,0,0,10.0,0.0,0.0,0.0,Substitute,303910
-Harry Winks,Cagliari,Serie A,2026/27,9,9,721,0,0,1,0,10,7,6,3,1.2483,0.1248,0.749,0.3745,Center Midfielder,202332
-Jacopo Fazzini,Cagliari,Serie A,2026/27,9,6,440,0,1,3,0,6,4,6,1,1.2273,0.6136,1.2273,0.2045,Attacking Midfielder Left,333938
+Harry Winks,Cagliari,Serie A,2026/27,10,10,801,0,0,1,0,11,7,6,3,1.236,0.1124,0.6742,0.3371,Center Midfielder,202332
+Jacopo Fazzini,Cagliari,Serie A,2026/27,10,7,502,0,1,3,0,8,6,6,1,1.4343,0.5378,1.0757,0.1793,Attacking Midfielder Left,333938
 Joseph Liteta,Cagliari,Serie A,2026/27,4,0,65,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,407930
-Juan Rodríguez,Cagliari,Serie A,2026/27,13,12,1019,0,0,3,0,15,2,4,1,1.3248,0.265,0.3533,0.0883,Center Left Defender,361506
-Kevin Carlos,Cagliari,Serie A,2026/27,7,0,154,0,0,1,0,2,3,4,2,1.1688,0.5844,2.3377,1.1688,Substitute,304151
+Juan Rodríguez,Cagliari,Serie A,2026/27,14,13,1064,0,0,3,0,15,2,4,1,1.2688,0.2538,0.3383,0.0846,Center Left Defender,361506
+Kevin Carlos,Cagliari,Serie A,2026/27,8,0,156,0,0,1,0,2,3,4,2,1.1538,0.5769,2.3077,1.1538,Substitute,304151
 Kingstone Mutandwa,Cagliari,Serie A,2026/27,1,0,4,0,0,0,0,2,0,0,0,45.0,0.0,0.0,0.0,Substitute,368312
 M'Bala Nzola,Cagliari,Serie A,2026/27,6,3,243,2,0,0,0,5,5,7,3,1.8519,0.0,2.5926,1.1111,Substitute,261173
 Mattia Felici,Cagliari,Serie A,2026/27,2,0,38,0,0,0,0,1,0,1,1,2.3684,0.0,2.3684,2.3684,Substitute,285937
-Michel Adopo,Cagliari,Serie A,2026/27,13,13,1129,1,2,0,0,11,6,10,6,0.8769,0.0,0.7972,0.4783,Center Right Midfielder,272745
-Nicola Grandu,Cagliari,Serie A,2026/27,3,2,173,0,0,2,0,2,2,0,0,1.0405,1.0405,0.0,0.0,Left Back,411232
-Paul Mendy,Cagliari,Serie A,2026/27,13,11,876,1,2,0,0,25,15,24,8,2.5685,0.0,2.4658,0.8219,Forward,418819
+Michel Adopo,Cagliari,Serie A,2026/27,14,14,1219,2,2,0,0,12,6,13,8,0.886,0.0,0.9598,0.5906,Center Right Midfielder,272745
+Nicola Grandu,Cagliari,Serie A,2026/27,4,2,218,0,0,2,0,2,3,0,0,0.8257,0.8257,0.0,0.0,Substitute,411232
+Paul Mendy,Cagliari,Serie A,2026/27,14,12,962,1,2,0,1,28,18,24,8,2.6195,0.0936,2.2453,0.7484,Forward,418819
 Raphael Kofler,Cagliari,Serie A,2026/27,7,3,346,0,0,0,0,1,2,1,0,0.2601,0.0,0.2601,0.0,Substitute,346596
 Riccardo Ciervo,Cagliari,Serie A,2026/27,2,0,21,0,0,0,0,0,0,1,0,0.0,0.0,4.2857,0.0,Substitute,307860
-Roberto Gagliardini,Cagliari,Serie A,2026/27,3,0,68,0,0,1,0,2,0,0,0,2.6471,1.3235,0.0,0.0,Substitute,193977
+Riyad Idrissi,Cagliari,Serie A,2026/27,1,0,28,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,387036
+Roberto Gagliardini,Cagliari,Serie A,2026/27,4,0,78,0,0,1,0,2,0,0,0,2.3077,1.1538,0.0,0.0,Substitute,193977
 Yael Trepy,Cagliari,Serie A,2026/27,5,1,113,0,0,0,0,1,1,6,3,0.7965,0.0,4.7788,2.3894,Substitute,407931
 Yanis Massolin,Cagliari,Serie A,2026/27,4,2,157,0,0,0,0,1,3,0,0,0.5732,0.0,0.0,0.0,Center Right Forward,345390
 Yerry Mina,Cagliari,Serie A,2026/27,4,4,360,0,0,0,0,3,3,3,1,0.75,0.0,0.75,0.25,Center Defender,196901
 Yukinari Sugawara,Cagliari,Serie A,2026/27,6,1,236,0,0,0,0,2,2,1,0,0.7627,0.0,0.3814,0.0,Substitute,265965
-Zé Pedro,Cagliari,Serie A,2026/27,13,13,1036,0,0,3,0,10,2,5,0,0.8687,0.2606,0.4344,0.0,Right Back,332684
+Zé Pedro,Cagliari,Serie A,2026/27,14,14,1126,0,0,3,0,11,4,5,0,0.8792,0.2398,0.3996,0.0,Right Back,332684
 Adrian Lahdo,Como,Serie A,2026/27,2,0,20,0,0,0,0,0,1,2,2,0.0,0.0,9.0,9.0,Substitute,380970
 Assane Diao,Como,Serie A,2026/27,7,5,456,2,1,2,0,7,3,14,4,1.3816,0.3947,2.7632,0.7895,Attacking Midfielder Right,364742
 Ivan Smolcic,Como,Serie A,2026/27,9,1,235,0,0,0,0,4,1,0,0,1.5319,0.0,0.0,0.0,Substitute,323273
@@ -13056,29 +13062,29 @@ Willy Kambwala,Como,Serie A,2026/27,2,1,53,0,0,0,0,2,0,0,0,3.3962,0.0,0.0,0.0,Su
 Yan Couto,Como,Serie A,2026/27,13,13,1081,0,4,2,0,9,9,9,4,0.7493,0.1665,0.7493,0.333,Right Back,297084
 Álex Valle,Como,Serie A,2026/27,11,9,643,0,2,2,0,7,3,5,1,0.9798,0.2799,0.6998,0.14,Left Back,192146
 Albert Gudmundsson,Fiorentina,Serie A,2026/27,1,1,70,0,0,1,0,2,1,4,1,2.5714,1.2857,5.1429,1.2857,Left Forward,224044
-Alieu Njie,Fiorentina,Serie A,2026/27,11,9,803,3,2,2,0,16,16,20,9,1.7933,0.2242,2.2416,1.0087,Left Forward,367743
-Arthur Atta,Fiorentina,Serie A,2026/27,6,4,343,0,0,0,0,1,2,11,3,0.2624,0.0,2.8863,0.7872,Left Midfielder,356213
-Beto,Fiorentina,Serie A,2026/27,11,2,250,0,1,0,0,6,1,13,1,2.16,0.0,4.68,0.36,Substitute,289511
-Cher Ndour,Fiorentina,Serie A,2026/27,13,12,1105,0,2,2,0,15,3,15,3,1.2217,0.1629,1.2217,0.2443,Right Midfielder,360061
-Christ Inao Oulaï,Fiorentina,Serie A,2026/27,8,5,394,0,0,2,0,8,11,5,1,1.8274,0.4569,1.1421,0.2284,Substitute,386989
-David de Gea,Fiorentina,Serie A,2026/27,13,13,1125,0,0,1,0,0,3,0,0,0.0,0.08,0.0,0.0,Goalkeeper,108482
+Alieu Njie,Fiorentina,Serie A,2026/27,12,9,818,3,2,2,0,16,16,20,9,1.7604,0.22,2.2005,0.9902,Left Forward,367743
+Arthur Atta,Fiorentina,Serie A,2026/27,7,4,358,0,0,0,0,2,2,12,4,0.5028,0.0,3.0168,1.0056,Substitute,356213
+Beto,Fiorentina,Serie A,2026/27,12,2,253,0,2,0,0,6,1,13,1,2.1344,0.0,4.6245,0.3557,Substitute,289511
+Cher Ndour,Fiorentina,Serie A,2026/27,14,13,1195,0,2,2,0,17,3,18,5,1.2803,0.1506,1.3556,0.3766,Right Midfielder,360061
+Christ Inao Oulaï,Fiorentina,Serie A,2026/27,9,6,484,1,0,2,0,9,14,7,2,1.6736,0.3719,1.3017,0.3719,Substitute,386989
+David de Gea,Fiorentina,Serie A,2026/27,14,14,1215,0,0,1,0,0,3,0,0,0.0,0.0741,0.0,0.0,Goalkeeper,108482
 Dodô,Fiorentina,Serie A,2026/27,4,1,139,0,0,1,0,2,1,1,0,1.295,0.6475,0.6475,0.0,Substitute,168453
-Franco Mastantuono,Fiorentina,Serie A,2026/27,13,13,1008,4,0,2,0,11,23,47,14,0.9821,0.1786,4.1964,1.25,Right Forward,376473
-João Mário,Fiorentina,Serie A,2026/27,9,7,589,1,0,0,0,6,15,8,3,0.9168,0.0,1.2224,0.4584,Left Back,139008
-Luca Ranieri,Fiorentina,Serie A,2026/27,6,5,460,0,0,3,0,8,2,2,0,1.5652,0.587,0.3913,0.0,Center Left Defender,262481
-Marco Brescianini,Fiorentina,Serie A,2026/27,10,6,477,0,1,0,0,5,4,4,3,0.9434,0.0,0.7547,0.566,Left Midfielder,276237
+Franco Mastantuono,Fiorentina,Serie A,2026/27,14,14,1083,4,0,2,0,11,25,50,14,0.9141,0.1662,4.1551,1.1634,Right Forward,376473
+João Mário,Fiorentina,Serie A,2026/27,10,7,650,1,0,0,0,8,16,9,3,1.1077,0.0,1.2462,0.4154,Left Back,139008
+Luca Ranieri,Fiorentina,Serie A,2026/27,7,6,550,0,0,3,0,9,4,2,0,1.4727,0.4909,0.3273,0.0,Center Left Defender,262481
+Marco Brescianini,Fiorentina,Serie A,2026/27,11,7,567,0,1,0,0,6,5,5,3,0.9524,0.0,0.7937,0.4762,Left Midfielder,276237
 Marin Pongracic,Fiorentina,Serie A,2026/27,5,3,208,1,0,0,0,6,2,2,1,2.5962,0.0,0.8654,0.4327,Center Left Defender,255650
-Mateo Pellegrino,Fiorentina,Serie A,2026/27,13,11,969,4,0,2,0,13,19,21,9,1.2074,0.1858,1.9505,0.8359,Forward,312757
+Mateo Pellegrino,Fiorentina,Serie A,2026/27,14,12,1056,6,0,2,0,15,20,29,13,1.2784,0.1705,2.4716,1.108,Forward,312757
 Moise Kean,Fiorentina,Serie A,2026/27,1,0,28,0,0,0,0,0,2,2,2,0.0,0.0,6.4286,6.4286,Substitute,248633
 Nicolò Fagioli,Fiorentina,Serie A,2026/27,12,10,854,0,2,1,0,6,10,11,4,0.6323,0.1054,1.1593,0.4215,Center Midfielder,276254
 Oliver Christensen,Fiorentina,Serie A,2026/27,1,0,45,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,249668
-Pedro Gonçalves,Fiorentina,Serie A,2026/27,10,3,289,0,2,0,0,5,2,10,2,1.5571,0.0,3.1142,0.6228,Substitute,262591
-Radu Dragusin,Fiorentina,Serie A,2026/27,13,13,1170,0,1,3,0,15,11,5,0,1.1538,0.2308,0.3846,0.0,Center Right Defender,310216
+Pedro Gonçalves,Fiorentina,Serie A,2026/27,11,4,364,0,2,1,0,6,2,16,5,1.4835,0.2473,3.956,1.2363,Substitute,262591
+Radu Dragusin,Fiorentina,Serie A,2026/27,14,14,1260,0,1,3,0,17,11,5,0,1.2143,0.2143,0.3571,0.0,Center Right Defender,310216
 Rolando Mandragora,Fiorentina,Serie A,2026/27,2,0,37,0,0,0,0,1,1,1,1,2.4324,0.0,2.4324,2.4324,Substitute,210392
 Viery,Fiorentina,Serie A,2026/27,11,8,700,0,0,3,0,11,3,4,1,1.4143,0.3857,0.5143,0.1286,Center Left Defender,364156
-Víctor Valdepeñas,Fiorentina,Serie A,2026/27,10,4,515,1,0,1,0,7,6,4,2,1.2233,0.1748,0.699,0.3495,Substitute,401558
+Víctor Valdepeñas,Fiorentina,Serie A,2026/27,11,5,544,1,0,1,0,7,7,4,2,1.1581,0.1654,0.6618,0.3309,Substitute,401558
 Wilfried Gnonto,Fiorentina,Serie A,2026/27,10,2,331,0,0,2,0,8,3,9,3,2.1752,0.5438,2.4471,0.8157,Substitute,297784
-Álex Jiménez,Fiorentina,Serie A,2026/27,12,11,963,2,2,1,0,4,13,11,4,0.3738,0.0935,1.028,0.3738,Right Back,367861
+Álex Jiménez,Fiorentina,Serie A,2026/27,13,12,1053,2,3,1,0,4,13,13,4,0.3419,0.0855,1.1111,0.3419,Right Back,367861
 Aleksa Terzic,Frosinone,Serie A,2026/27,8,1,266,1,0,1,0,6,2,7,1,2.0301,0.3383,2.3684,0.3383,Substitute,260005
 Alessio Zerbin,Frosinone,Serie A,2026/27,12,1,304,1,3,0,0,6,6,7,5,1.7763,0.0,2.0724,1.4803,Substitute,252447
 Anouar El Azzouzi,Frosinone,Serie A,2026/27,3,0,32,0,0,0,0,1,0,1,0,2.8125,0.0,2.8125,0.0,Substitute,324433
@@ -13313,32 +13319,32 @@ Simone Lontani,Parma,Serie A,2026/27,13,7,627,3,0,1,0,6,11,17,4,0.8612,0.1435,2.
 Thomás De Martis,Parma,Serie A,2026/27,1,0,1,0,0,0,0,1,0,0,0,90.0,0.0,0.0,0.0,Substitute,402608
 Vincent Sierro,Parma,Serie A,2026/27,10,8,650,1,1,1,0,12,5,4,2,1.6615,0.1385,0.5538,0.2769,Center Right Midfielder,218857
 Andrea Ghion,Sassuolo,Serie A,2026/27,2,0,32,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Substitute,288788
-Arijanet Muric,Sassuolo,Serie A,2026/27,10,10,900,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,259838
-Armand Laurienté,Sassuolo,Serie A,2026/27,13,12,1066,2,1,1,0,11,22,44,11,0.9287,0.0844,3.7148,0.9287,Left Forward,272719
-Benjamín Domínguez,Sassuolo,Serie A,2026/27,8,1,199,0,0,0,0,1,9,4,1,0.4523,0.0,1.809,0.4523,Substitute,331231
+Arijanet Muric,Sassuolo,Serie A,2026/27,11,11,990,0,0,0,0,0,3,0,0,0.0,0.0,0.0,0.0,Goalkeeper,259838
+Armand Laurienté,Sassuolo,Serie A,2026/27,14,13,1136,2,1,2,0,11,25,45,11,0.8715,0.1585,3.5651,0.8715,Left Forward,272719
+Benjamín Domínguez,Sassuolo,Serie A,2026/27,9,1,208,0,0,0,0,1,9,5,2,0.4327,0.0,2.1635,0.8654,Substitute,331231
 Cas Odenthal,Sassuolo,Serie A,2026/27,4,3,335,2,0,0,0,3,3,4,2,0.806,0.0,1.0746,0.5373,Center Right Defender,291729
 Cristian Volpato,Sassuolo,Serie A,2026/27,5,3,208,1,0,1,0,3,3,5,4,1.2981,0.4327,2.1635,1.7308,Right Forward,330259
-Darryl Bakola,Sassuolo,Serie A,2026/27,10,7,678,0,2,0,0,5,13,8,3,0.6637,0.0,1.0619,0.3982,Left Midfielder,384170
-Domenico Berardi,Sassuolo,Serie A,2026/27,11,9,798,2,0,2,0,6,14,20,12,0.6767,0.2256,2.2556,1.3534,Attacking Midfielder Right,173817
-Duje Caleta-Car,Sassuolo,Serie A,2026/27,8,7,630,0,0,0,0,6,1,3,1,0.8571,0.0,0.4286,0.1429,Center Left Defender,194766
+Darryl Bakola,Sassuolo,Serie A,2026/27,11,8,723,0,2,0,0,5,15,8,3,0.6224,0.0,0.9959,0.3734,Left Midfielder,384170
+Domenico Berardi,Sassuolo,Serie A,2026/27,12,10,888,2,0,2,0,9,16,24,12,0.9122,0.2027,2.4324,1.2162,Right Forward,173817
+Duje Caleta-Car,Sassuolo,Serie A,2026/27,9,8,720,0,0,1,0,7,1,3,1,0.875,0.125,0.375,0.125,Center Left Defender,194766
 Fali Candé,Sassuolo,Serie A,2026/27,5,3,254,0,0,0,0,8,3,1,1,2.8346,0.0,0.3543,0.3543,Center Left Defender,287677
 Fedde Leysen,Sassuolo,Serie A,2026/27,6,5,402,0,1,1,0,4,1,2,0,0.8955,0.2239,0.4478,0.0,Center Left Defender,310140
 Gabriel Kulla,Sassuolo,Serie A,2026/27,2,0,5,0,0,1,0,0,1,0,0,0.0,18.0,0.0,0.0,Substitute,3129533
-Ignace van der Brempt,Sassuolo,Serie A,2026/27,5,4,381,0,0,1,0,8,2,1,0,1.8898,0.2362,0.2362,0.0,Right Back,292199
-Jay Idzes,Sassuolo,Serie A,2026/27,7,7,620,0,0,2,0,9,4,3,0,1.3065,0.2903,0.4355,0.0,Center Right Defender,272873
-Josh Doig,Sassuolo,Serie A,2026/27,13,11,922,1,0,0,0,5,3,9,1,0.4881,0.0,0.8785,0.0976,Left Back,290418
-Kieron Bowie,Sassuolo,Serie A,2026/27,13,5,662,1,0,1,0,12,13,18,4,1.6314,0.136,2.4471,0.5438,Substitute,283375
-Kristian Thorstvedt,Sassuolo,Serie A,2026/27,11,7,588,1,0,2,1,7,13,14,6,1.0714,0.4592,2.1429,0.9184,Substitute,284212
+Ignace van der Brempt,Sassuolo,Serie A,2026/27,6,4,426,0,0,1,0,9,3,1,0,1.9014,0.2113,0.2113,0.0,Right Back,292199
+Jay Idzes,Sassuolo,Serie A,2026/27,8,8,710,0,0,2,0,9,4,3,0,1.1408,0.2535,0.3803,0.0,Center Right Defender,272873
+Josh Doig,Sassuolo,Serie A,2026/27,14,12,1003,1,0,0,0,6,5,9,1,0.5384,0.0,0.8076,0.0897,Left Back,290418
+Kieron Bowie,Sassuolo,Serie A,2026/27,14,6,679,2,0,1,1,14,14,19,5,1.8557,0.2651,2.5184,0.6627,Substitute,283375
+Kristian Thorstvedt,Sassuolo,Serie A,2026/27,12,8,669,1,0,2,1,9,15,15,6,1.2108,0.4036,2.0179,0.8072,Substitute,284212
 Laurs Skjellerup,Sassuolo,Serie A,2026/27,1,0,9,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,303980
 Luca Lipani,Sassuolo,Serie A,2026/27,9,3,317,0,0,2,0,4,1,2,0,1.1356,0.5678,0.5678,0.0,Substitute,347408
-Nemanja Matic,Sassuolo,Serie A,2026/27,12,12,903,0,2,2,0,7,9,6,1,0.6977,0.1993,0.598,0.0997,Center Midfielder,135743
-Rafael Obrador,Sassuolo,Serie A,2026/27,7,2,248,0,0,0,0,1,3,0,0,0.3629,0.0,0.0,0.0,Substitute,304217
+Nemanja Matic,Sassuolo,Serie A,2026/27,13,13,993,0,2,2,0,7,10,7,1,0.6344,0.1813,0.6344,0.0906,Center Midfielder,135743
+Rafael Obrador,Sassuolo,Serie A,2026/27,8,2,257,0,0,0,0,1,3,1,1,0.3502,0.0,0.3502,0.3502,Substitute,304217
 Riccardo Ciervo,Sassuolo,Serie A,2026/27,1,0,3,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,307860
-Sebastian Walukiewicz,Sassuolo,Serie A,2026/27,5,4,355,0,0,0,0,1,2,1,0,0.2535,0.0,0.2535,0.0,Right Back,288483
-Sebastiano Esposito,Sassuolo,Serie A,2026/27,10,8,560,2,1,0,0,12,14,8,3,1.9286,0.0,1.2857,0.4821,Forward,286929
+Sebastian Walukiewicz,Sassuolo,Serie A,2026/27,6,5,435,0,0,0,0,1,2,1,0,0.2069,0.0,0.2069,0.0,Right Back,288483
+Sebastiano Esposito,Sassuolo,Serie A,2026/27,11,8,570,2,1,0,0,12,14,8,3,1.8947,0.0,1.2632,0.4737,Forward,286929
 Simone Cinquegrano,Sassuolo,Serie A,2026/27,10,7,623,0,1,0,0,8,5,7,2,1.1557,0.0,1.0112,0.2889,Right Back,412248
 Stefano Turati,Sassuolo,Serie A,2026/27,3,3,270,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,261399
-Sulemana,Sassuolo,Serie A,2026/27,6,3,325,0,0,1,0,2,1,3,0,0.5538,0.2769,0.8308,0.0,Substitute,347018
+Sulemana,Sassuolo,Serie A,2026/27,7,3,345,0,0,1,0,2,1,3,0,0.5217,0.2609,0.7826,0.0,Substitute,347018
 Tommaso Macchioni,Sassuolo,Serie A,2026/27,1,1,73,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Center Left Defender,415197
 Vasilije Adzic,Sassuolo,Serie A,2026/27,9,6,444,3,1,0,0,7,1,12,5,1.4189,0.0,2.4324,1.0135,Right Midfielder,344917
 Adrian Ismajli,Torino,Serie A,2026/27,12,8,866,0,0,2,0,7,5,2,0,0.7275,0.2079,0.2079,0.0,Center Defender,239120
@@ -13394,30 +13400,31 @@ Oier Zarraga,Udinese,Serie A,2026/27,8,4,282,0,0,0,0,5,2,1,0,1.5957,0.0,0.3191,0
 Oumar Solet,Udinese,Serie A,2026/27,9,9,754,0,0,1,0,8,7,6,1,0.9549,0.1194,0.7162,0.1194,Center Left Defender,261066
 Sandi Lovric,Udinese,Serie A,2026/27,5,3,233,1,0,0,0,4,5,5,2,1.5451,0.0,1.9313,0.7725,Center Right Midfielder,219725
 Unai Gómez,Udinese,Serie A,2026/27,11,4,379,0,1,1,0,4,7,8,2,0.9499,0.2375,1.8997,0.4749,Substitute,362376
-Akor Adams,Venezia,Serie A,2026/27,13,13,1098,2,0,0,0,15,6,37,14,1.2295,0.0,3.0328,1.1475,Center Left Forward,288472
+Akor Adams,Venezia,Serie A,2026/27,14,14,1180,2,0,0,0,17,6,41,14,1.2966,0.0,3.1271,1.0678,Center Left Forward,288472
 Albion Rrahmani,Venezia,Serie A,2026/27,10,1,162,0,0,1,0,2,1,7,2,1.1111,0.5556,3.8889,1.1111,Substitute,342763
-Antoine Hainaut,Venezia,Serie A,2026/27,13,13,1116,2,2,1,0,16,10,16,4,1.2903,0.0806,1.2903,0.3226,Right Midfielder,346916
+Andrea Adorante,Venezia,Serie A,2026/27,1,0,45,2,0,0,0,1,0,4,3,2.0,0.0,8.0,6.0,Substitute,286317
+Antoine Hainaut,Venezia,Serie A,2026/27,14,14,1206,2,3,2,0,18,10,19,5,1.3433,0.1493,1.4179,0.3731,Right Midfielder,346916
 Armel Bella-Kotchap,Venezia,Serie A,2026/27,4,3,210,0,0,0,0,1,5,2,0,0.4286,0.0,0.8571,0.0,Center Defender,286128
 Bartol Franjic,Venezia,Serie A,2026/27,2,2,135,0,0,0,0,0,1,2,2,0.0,0.0,1.3333,1.3333,Center Left Defender,291405
-Enrique Perez,Venezia,Serie A,2026/27,13,12,1032,1,0,3,0,21,19,13,5,1.8314,0.2616,1.1337,0.436,Center Right Midfielder,276636
-Filip Stankovic,Venezia,Serie A,2026/27,13,13,1170,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,289560
-Gianluca Busio,Venezia,Serie A,2026/27,8,7,544,0,2,1,0,3,8,10,1,0.4963,0.1654,1.6544,0.1654,Attacking Midfielder,263705
+Enrique Perez,Venezia,Serie A,2026/27,14,13,1084,1,0,4,0,24,19,14,5,1.9926,0.3321,1.1624,0.4151,Center Right Midfielder,276636
+Filip Stankovic,Venezia,Serie A,2026/27,14,14,1260,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,289560
+Gianluca Busio,Venezia,Serie A,2026/27,9,8,613,0,2,2,0,3,9,13,2,0.4405,0.2936,1.9086,0.2936,Attacking Midfielder,263705
 Joel Schingtienne,Venezia,Serie A,2026/27,7,5,477,0,0,3,0,3,0,1,0,0.566,0.566,0.1887,0.0,Center Right Defender,345152
-John Yeboah,Venezia,Serie A,2026/27,13,9,856,1,0,0,0,3,15,34,10,0.3154,0.0,3.5748,1.0514,Center Right Forward,265926
-Juan Jesus,Venezia,Serie A,2026/27,10,9,832,0,0,4,0,10,2,4,0,1.0817,0.4327,0.4327,0.0,Center Left Defender,170663
+John Yeboah,Venezia,Serie A,2026/27,14,10,946,1,0,0,0,4,18,36,10,0.3805,0.0,3.4249,0.9514,Center Right Forward,265926
+Juan Jesus,Venezia,Serie A,2026/27,11,10,922,0,0,4,0,12,3,5,1,1.1714,0.3905,0.4881,0.0976,Center Left Defender,170663
 Lamine Dabo,Venezia,Serie A,2026/27,3,0,34,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Substitute,361838
 Lion Lauberbach,Venezia,Serie A,2026/27,10,3,270,0,0,0,0,2,3,5,2,0.6667,0.0,1.6667,0.6667,Substitute,259357
-Matteo Dagasso,Venezia,Serie A,2026/27,4,0,80,0,0,1,0,2,1,3,0,2.25,1.125,3.375,0.0,Substitute,366972
-Matías Moreno,Venezia,Serie A,2026/27,11,10,852,0,0,3,0,12,5,8,0,1.2676,0.3169,0.8451,0.0,Center Defender,186457
-Pasquale Mazzocchi,Venezia,Serie A,2026/27,5,3,274,0,1,1,0,3,1,2,0,0.9854,0.3285,0.6569,0.0,Left Midfielder,260188
-Redouane Halhal,Venezia,Serie A,2026/27,10,9,855,0,0,1,0,12,5,4,1,1.2632,0.1053,0.4211,0.1053,Center Right Defender,328300
+Matteo Dagasso,Venezia,Serie A,2026/27,5,0,125,0,0,1,0,2,1,5,0,1.44,0.72,3.6,0.0,Substitute,366972
+Matías Moreno,Venezia,Serie A,2026/27,12,11,897,0,0,4,0,13,6,9,0,1.3043,0.4013,0.903,0.0,Center Defender,186457
+Pasquale Mazzocchi,Venezia,Serie A,2026/27,6,3,282,0,1,1,0,3,1,2,0,0.9574,0.3191,0.6383,0.0,Substitute,260188
+Redouane Halhal,Venezia,Serie A,2026/27,11,10,945,0,0,1,0,12,7,7,2,1.1429,0.0952,0.6667,0.1905,Center Right Defender,328300
 Richie Sagrado,Venezia,Serie A,2026/27,7,1,283,1,1,0,0,2,3,5,1,0.636,0.0,1.5901,0.318,Substitute,345713
-Ridgeciano Haps,Venezia,Serie A,2026/27,10,7,612,0,1,1,0,2,11,5,1,0.2941,0.1471,0.7353,0.1471,Left Midfielder,181192
-Simon Sohm,Venezia,Serie A,2026/27,12,11,890,0,1,3,0,8,5,4,1,0.809,0.3034,0.4045,0.1011,Attacking Midfielder,275015
+Ridgeciano Haps,Venezia,Serie A,2026/27,11,8,702,0,1,1,0,4,12,9,2,0.5128,0.1282,1.1538,0.2564,Left Midfielder,181192
+Simon Sohm,Venezia,Serie A,2026/27,13,12,935,0,1,4,0,9,5,4,1,0.8663,0.385,0.385,0.0963,Attacking Midfielder,275015
 Thierry Correia,Venezia,Serie A,2026/27,5,3,192,0,0,1,0,5,3,5,1,2.3438,0.4688,2.3438,0.4688,Left Midfielder,275983
 Thorir Johann Helgason,Venezia,Serie A,2026/27,8,3,330,0,0,0,0,4,1,4,2,1.0909,0.0,1.0909,0.5455,Substitute,275227
-Toma Basic,Venezia,Serie A,2026/27,8,6,506,1,0,1,0,1,6,7,3,0.1779,0.1779,1.2451,0.5336,Center Left Midfielder,221057
-Toni Fernández,Venezia,Serie A,2026/27,3,0,60,0,0,1,0,2,0,0,0,3.0,1.5,0.0,0.0,Substitute,388285
+Toma Basic,Venezia,Serie A,2026/27,9,6,544,1,0,1,0,1,7,9,3,0.1654,0.1654,1.489,0.4963,Center Left Midfielder,221057
+Toni Fernández,Venezia,Serie A,2026/27,4,0,81,0,0,1,0,2,0,0,0,2.2222,1.1111,0.0,0.0,Substitute,388285
 Alberto Cerri,Arezzo,Serie B,2026/27,12,6,546,0,0,1,0,24,11,12,3,3.956,0.1648,1.978,0.4945,Substitute,184881
 Alessandro Arena,Arezzo,Serie B,2026/27,13,9,663,1,1,1,0,8,9,16,4,1.086,0.1357,2.1719,0.543,Right Midfielder,366228
 Alessandro Nunziante,Arezzo,Serie B,2026/27,15,15,1350,0,0,0,0,1,7,0,0,0.0667,0.0,0.0,0.0,Goalkeeper,362555
@@ -13465,52 +13472,52 @@ Simone D'Uffizi,Ascoli,Serie B,2026/27,15,15,1248,2,1,2,0,13,42,23,7,0.9375,0.14
 Tommaso Milanese,Ascoli,Serie B,2026/27,15,8,785,1,1,0,0,2,8,8,2,0.2293,0.0,0.9172,0.2293,Substitute,309581
 Angelo Talia,Benevento,Serie B,2026/27,1,0,20,0,0,0,0,1,0,0,0,4.5,0.0,0.0,0.0,,325013
 Antonio Prisco,Benevento,Serie B,2026/27,12,6,512,2,0,2,1,4,1,6,3,0.7031,0.5273,1.0547,0.5273,Substitute,333742
-Antonis Siatounis,Benevento,Serie B,2026/27,14,11,914,5,0,2,0,19,1,20,7,1.8709,0.1969,1.9694,0.6893,Center Right Midfielder,323150
-Christian Dalle Mura,Benevento,Serie B,2026/27,9,5,514,0,0,0,0,1,0,3,0,0.1751,0.0,0.5253,0.0,Center Left Defender,297232
-Christian Kouan,Benevento,Serie B,2026/27,13,11,1016,1,2,6,0,19,18,20,6,1.6831,0.5315,1.7717,0.5315,Center Left Midfielder,269096
-David Okereke,Benevento,Serie B,2026/27,14,10,904,3,4,0,0,11,4,32,8,1.0951,0.0,3.1858,0.7965,Left Midfielder,233087
-Davide Lamesta,Benevento,Serie B,2026/27,13,10,716,1,1,0,0,8,5,22,4,1.0056,0.0,2.7654,0.5028,Right Midfielder,308300
+Antonis Siatounis,Benevento,Serie B,2026/27,15,11,939,5,0,2,0,19,1,21,7,1.8211,0.1917,2.0128,0.6709,Center Right Midfielder,323150
+Christian Dalle Mura,Benevento,Serie B,2026/27,10,5,523,0,0,0,0,1,0,3,0,0.1721,0.0,0.5163,0.0,Center Left Defender,297232
+Christian Kouan,Benevento,Serie B,2026/27,14,12,1106,1,3,6,0,22,21,24,8,1.7902,0.4882,1.953,0.651,Center Left Midfielder,269096
+David Okereke,Benevento,Serie B,2026/27,15,11,977,5,4,0,0,11,5,37,11,1.0133,0.0,3.4084,1.0133,Left Midfielder,233087
+Davide Lamesta,Benevento,Serie B,2026/27,14,10,733,1,1,0,0,8,5,23,4,0.9823,0.0,2.824,0.4911,Right Midfielder,308300
 Edoardo Pierozzi,Benevento,Serie B,2026/27,8,6,550,1,0,0,0,7,6,6,1,1.1455,0.0,0.9818,0.1636,Right Back,323727
 Emanuele Schimmenti,Benevento,Serie B,2026/27,3,0,30,0,0,0,0,2,2,0,0,6.0,0.0,0.0,0.0,Substitute,324528
-Francesco Salvemini,Benevento,Serie B,2026/27,15,12,1098,4,1,3,0,29,20,32,14,2.377,0.2459,2.623,1.1475,Forward,222658
-Gianmarco Vannucchi,Benevento,Serie B,2026/27,15,15,1350,0,0,1,0,0,4,0,0,0.0,0.0667,0.0,0.0,Goalkeeper,180714
+Francesco Salvemini,Benevento,Serie B,2026/27,16,13,1188,4,2,3,0,30,22,35,14,2.2727,0.2273,2.6515,1.0606,Forward,222658
+Gianmarco Vannucchi,Benevento,Serie B,2026/27,16,16,1440,0,0,1,0,0,4,0,0,0.0,0.0625,0.0,0.0,Goalkeeper,180714
 Guglielmo Mignani,Benevento,Serie B,2026/27,7,1,126,1,0,0,0,7,4,9,2,5.0,0.0,6.4286,1.4286,Substitute,3099459
-Leonardo Sernicola,Benevento,Serie B,2026/27,12,9,722,1,0,3,0,11,11,6,2,1.3712,0.374,0.7479,0.2493,Right Back,234425
-Luca Caldirola,Benevento,Serie B,2026/27,2,1,83,0,0,0,0,1,1,0,0,1.0843,0.0,0.0,0.0,Center Right Defender,132063
-Luigi Cherubini,Benevento,Serie B,2026/27,14,9,789,2,0,1,0,8,15,22,7,0.9125,0.1141,2.5095,0.7985,Left Midfielder,353352
+Leonardo Sernicola,Benevento,Serie B,2026/27,13,10,812,1,0,3,0,11,12,7,2,1.2192,0.3325,0.7759,0.2217,Right Back,234425
+Luca Caldirola,Benevento,Serie B,2026/27,3,2,164,0,0,0,0,3,1,0,0,1.6463,0.0,0.0,0.0,Center Right Defender,132063
+Luigi Cherubini,Benevento,Serie B,2026/27,15,10,854,2,0,2,0,9,17,25,7,0.9485,0.2108,2.6347,0.7377,Left Midfielder,353352
 Marco Tumminello,Benevento,Serie B,2026/27,7,4,312,1,0,1,0,8,1,13,3,2.3077,0.2885,3.75,0.8654,Substitute,227274
-Mattia Maita,Benevento,Serie B,2026/27,15,15,1285,0,2,4,0,16,14,12,2,1.1206,0.2802,0.8405,0.1401,Center Midfielder,153307
+Mattia Maita,Benevento,Serie B,2026/27,16,16,1375,0,2,4,0,16,14,13,2,1.0473,0.2618,0.8509,0.1309,Center Midfielder,153307
 Mattia Mannini,Benevento,Serie B,2026/27,2,0,30,0,0,0,0,1,0,0,0,3.0,0.0,0.0,0.0,Substitute,372786
-Pier Luigi Simonetti,Benevento,Serie B,2026/27,4,0,46,0,0,0,0,4,3,1,0,7.8261,0.0,1.9565,0.0,Substitute,279953
-Pietro Beruatto,Benevento,Serie B,2026/27,14,11,998,0,0,3,0,17,7,17,4,1.5331,0.2705,1.5331,0.3607,Left Back,276253
-Pietro Saio,Benevento,Serie B,2026/27,13,10,968,0,1,1,0,10,6,7,2,0.9298,0.093,0.6508,0.186,Center Left Defender,310796
-Raffaele Romano,Benevento,Serie B,2026/27,10,4,416,0,0,3,0,8,12,2,1,1.7308,0.649,0.4327,0.2163,Substitute,3099478
-Simone Verdi,Benevento,Serie B,2026/27,5,1,142,0,0,2,0,5,6,4,2,3.169,1.2676,2.5352,1.2676,Substitute,142164
+Pier Luigi Simonetti,Benevento,Serie B,2026/27,5,1,111,0,0,0,0,5,3,3,1,4.0541,0.0,2.4324,0.8108,Substitute,279953
+Pietro Beruatto,Benevento,Serie B,2026/27,15,12,1071,0,0,3,0,17,7,20,4,1.4286,0.2521,1.6807,0.3361,Left Back,276253
+Pietro Saio,Benevento,Serie B,2026/27,14,11,1058,0,1,2,0,12,6,7,2,1.0208,0.1701,0.5955,0.1701,Center Left Defender,310796
+Raffaele Romano,Benevento,Serie B,2026/27,11,4,433,0,0,3,0,8,12,2,1,1.6628,0.6236,0.4157,0.2079,Substitute,3099478
+Simone Verdi,Benevento,Serie B,2026/27,6,1,167,1,0,2,0,6,6,5,3,3.2335,1.0778,2.6946,1.6168,Substitute,142164
 Stefano Scognamillo,Benevento,Serie B,2026/27,14,14,1260,0,0,5,0,21,10,6,1,1.5,0.3571,0.4286,0.0714,Center Right Defender,165468
 Colin Dagba,Carrarese,Serie B,2026/27,5,2,164,0,0,0,0,2,1,2,1,1.0976,0.0,1.0976,0.5488,Right Midfielder,276335
-Fabio Abiuso,Carrarese,Serie B,2026/27,15,15,1156,2,2,3,0,20,28,36,11,1.5571,0.2336,2.8028,0.8564,Center Right Forward,346625
-Fabio Ruggeri,Carrarese,Serie B,2026/27,15,15,1283,0,1,4,0,21,12,8,2,1.4731,0.2806,0.5612,0.1403,Center Right Defender,359648
-Filippo Oliana,Carrarese,Serie B,2026/27,15,15,1350,0,0,2,0,18,5,10,1,1.2,0.1333,0.6667,0.0667,Center Defender,387879
-Filippo Reale,Carrarese,Serie B,2026/27,15,14,1235,0,0,1,0,18,8,4,0,1.3117,0.0729,0.2915,0.0,Center Left Defender,379646
-Gabriele Parlanti,Carrarese,Serie B,2026/27,15,13,1178,2,2,3,0,23,29,13,5,1.7572,0.2292,0.9932,0.382,Right Midfielder,388551
+Fabio Abiuso,Carrarese,Serie B,2026/27,16,16,1233,3,2,3,0,21,31,41,12,1.5328,0.219,2.9927,0.8759,Center Right Forward,346625
+Fabio Ruggeri,Carrarese,Serie B,2026/27,16,16,1373,0,1,5,0,23,13,9,2,1.5076,0.3277,0.5899,0.1311,Center Right Defender,359648
+Filippo Oliana,Carrarese,Serie B,2026/27,16,16,1440,0,0,3,0,21,6,10,1,1.3125,0.1875,0.625,0.0625,Center Defender,387879
+Filippo Reale,Carrarese,Serie B,2026/27,16,15,1325,0,0,1,0,20,9,4,0,1.3585,0.0679,0.2717,0.0,Center Left Defender,379646
+Gabriele Parlanti,Carrarese,Serie B,2026/27,16,14,1265,3,3,3,0,24,32,17,7,1.7075,0.2134,1.2095,0.498,Center Right Midfielder,388551
 Giacomo Marconi,Carrarese,Serie B,2026/27,12,2,424,0,1,3,0,9,6,14,2,1.9104,0.6368,2.9717,0.4245,Substitute,325173
 Giovanni Garofani,Carrarese,Serie B,2026/27,2,2,180,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,310963
-Jacopo Martini,Carrarese,Serie B,2026/27,14,5,597,0,0,0,0,13,2,7,2,1.9598,0.0,1.0553,0.3015,Substitute,366914
-Jonas Rouhi,Carrarese,Serie B,2026/27,15,15,1308,2,2,3,0,14,9,10,2,0.9633,0.2064,0.6881,0.1376,Left Midfielder,355999
-Lorenzo Romani,Carrarese,Serie B,2026/27,6,4,384,0,0,0,0,2,1,4,1,0.4688,0.0,0.9375,0.2344,Center Left Defender,403083
+Jacopo Martini,Carrarese,Serie B,2026/27,15,6,687,0,1,1,0,15,2,7,2,1.9651,0.131,0.917,0.262,Substitute,366914
+Jonas Rouhi,Carrarese,Serie B,2026/27,16,16,1398,2,2,4,0,14,11,10,2,0.9013,0.2575,0.6438,0.1288,Left Midfielder,355999
+Lorenzo Romani,Carrarese,Serie B,2026/27,7,4,414,0,0,0,0,2,1,4,1,0.4348,0.0,0.8696,0.2174,Center Left Defender,403083
 Luka Topalovic,Carrarese,Serie B,2026/27,14,5,500,1,1,2,0,9,3,18,4,1.62,0.36,3.24,0.72,Substitute,364026
-Matthias Braunöder,Carrarese,Serie B,2026/27,12,10,889,1,0,1,0,13,16,15,2,1.3161,0.1012,1.5186,0.2025,Attacking Midfielder,305676
+Matthias Braunöder,Carrarese,Serie B,2026/27,13,11,979,1,0,1,0,13,19,16,2,1.1951,0.0919,1.4709,0.1839,Attacking Midfielder,305676
 Mattia Finotto,Carrarese,Serie B,2026/27,6,0,65,0,0,0,0,3,1,1,0,4.1538,0.0,1.3846,0.0,Substitute,208525
-Moustapha Cissé,Carrarese,Serie B,2026/27,10,4,387,0,1,0,0,9,3,14,4,2.093,0.0,3.2558,0.9302,Substitute,337127
-Niccolò Belloni,Carrarese,Serie B,2026/27,11,8,660,0,2,2,0,15,11,4,2,2.0455,0.2727,0.5455,0.2727,Right Midfielder,181286
+Moustapha Cissé,Carrarese,Serie B,2026/27,11,4,400,0,1,0,0,9,3,15,4,2.025,0.0,3.375,0.9,Substitute,337127
+Niccolò Belloni,Carrarese,Serie B,2026/27,12,9,747,0,2,2,0,19,11,4,2,2.2892,0.241,0.4819,0.241,Right Midfielder,181286
 Nicholas Bonfanti,Carrarese,Serie B,2026/27,1,0,4,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,297227
 Nicholas Schiavi,Carrarese,Serie B,2026/27,15,14,1126,1,1,2,0,9,22,17,7,0.7194,0.1599,1.3588,0.5595,Attacking Midfielder,205331
-Nicolò Cudrig,Carrarese,Serie B,2026/27,7,0,70,0,0,0,0,3,2,2,1,3.8571,0.0,2.5714,1.2857,Substitute,297215
+Nicolò Cudrig,Carrarese,Serie B,2026/27,8,0,73,0,0,0,0,3,3,2,1,3.6986,0.0,2.4658,1.2329,Substitute,297215
 Pietro Pinelli,Carrarese,Serie B,2026/27,1,0,16,1,0,0,0,0,0,1,1,0.0,0.0,5.625,5.625,Substitute,408244
-Semuel Pizzignacco,Carrarese,Serie B,2026/27,13,13,1170,0,0,0,0,0,3,0,0,0.0,0.0,0.0,0.0,Goalkeeper,270186
-Tommaso Guercio,Carrarese,Serie B,2026/27,6,0,119,0,0,0,0,4,4,0,0,3.0252,0.0,0.0,0.0,Substitute,355412
+Semuel Pizzignacco,Carrarese,Serie B,2026/27,14,14,1260,0,0,0,0,0,4,0,0,0.0,0.0,0.0,0.0,Goalkeeper,270186
+Tommaso Guercio,Carrarese,Serie B,2026/27,7,0,122,0,0,0,0,5,4,0,0,3.6885,0.0,0.0,0.0,Substitute,355412
 Tommaso Macchioni,Carrarese,Serie B,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,415197
-Tommaso Rubino,Carrarese,Serie B,2026/27,11,8,531,5,0,1,0,4,17,26,10,0.678,0.1695,4.4068,1.6949,Center Left Forward,394995
+Tommaso Rubino,Carrarese,Serie B,2026/27,12,9,591,5,0,1,0,5,17,28,10,0.7614,0.1523,4.264,1.5228,Center Left Forward,394995
 Yanis Khafi,Carrarese,Serie B,2026/27,1,1,58,0,0,0,0,4,1,0,0,6.2069,0.0,0.0,0.0,Attacking Midfielder,411462
 Alejo Garnica,Catanzaro,Serie B,2026/27,2,0,18,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,3118183
 Antonio Candela,Catanzaro,Serie B,2026/27,14,11,961,1,1,3,0,20,11,6,3,1.873,0.281,0.5619,0.281,Right Midfielder,250668
@@ -13669,32 +13676,32 @@ Saná Fernandes,Juve Stabia,Serie B,2026/27,9,0,161,0,1,0,0,3,5,4,0,1.677,0.0,2.
 Terrence Douglas,Juve Stabia,Serie B,2026/27,9,8,699,0,2,0,0,7,13,1,0,0.9013,0.0,0.1288,0.0,Left Back,287173
 Thomas Battistella,Juve Stabia,Serie B,2026/27,11,4,441,0,1,2,1,16,13,15,3,3.2653,0.6122,3.0612,0.6122,Substitute,286990
 Tommaso Maggioni,Juve Stabia,Serie B,2026/27,12,11,1025,0,0,0,0,2,12,3,1,0.1756,0.0,0.2634,0.0878,Right Back,323747
-Alessio Castellini,Mantova,Serie B,2026/27,15,15,1335,1,5,5,0,22,7,21,8,1.4831,0.3371,1.4157,0.5393,Center Left Defender,387007
+Alessio Castellini,Mantova,Serie B,2026/27,16,16,1425,1,5,5,0,23,10,21,8,1.4526,0.3158,1.3263,0.5053,Center Left Defender,387007
 Andrea Meroni,Mantova,Serie B,2026/27,2,0,71,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Substitute,277182
 Bodin Tomasevic,Mantova,Serie B,2026/27,14,14,1162,1,0,3,0,22,7,11,2,1.704,0.2324,0.852,0.1549,Center Right Defender,364410
 David Wieser,Mantova,Serie B,2026/27,4,0,106,0,0,0,0,1,2,0,0,0.8491,0.0,0.0,0.0,Substitute,309596
 Davide Bragantini,Mantova,Serie B,2026/27,14,8,725,2,2,0,0,12,13,25,11,1.4897,0.0,3.1034,1.3655,Center Right Forward,357236
 Eman Kospo,Mantova,Serie B,2026/27,2,0,13,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,403581
-Ettore Gliozzi,Mantova,Serie B,2026/27,10,7,509,2,1,0,0,5,14,18,6,0.8841,0.0,3.1827,1.0609,Forward,192461
-Fahem Benaissa-Yahia,Mantova,Serie B,2026/27,15,15,1345,1,3,2,0,24,11,5,1,1.6059,0.1338,0.3346,0.0669,Left Midfielder,379808
+Ettore Gliozzi,Mantova,Serie B,2026/27,11,7,538,2,1,0,0,5,15,18,6,0.8364,0.0,3.0112,1.0037,Forward,192461
+Fahem Benaissa-Yahia,Mantova,Serie B,2026/27,16,16,1418,1,4,2,0,24,11,5,1,1.5233,0.1269,0.3173,0.0635,Left Midfielder,379808
 Federico Chinetti,Mantova,Serie B,2026/27,2,0,35,0,0,0,0,1,0,1,0,2.5714,0.0,2.5714,0.0,Substitute,377848
-Filippo Vesentini,Mantova,Serie B,2026/27,3,1,124,0,0,0,0,0,6,3,2,0.0,0.0,2.1774,1.4516,Substitute,3100042
-Flavio Paoletti,Mantova,Serie B,2026/27,2,0,16,0,0,0,0,1,0,0,0,5.625,0.0,0.0,0.0,Substitute,356575
-Francesco Bardi,Mantova,Serie B,2026/27,15,15,1350,0,0,1,0,0,1,0,0,0.0,0.0667,0.0,0.0,Goalkeeper,138836
+Filippo Vesentini,Mantova,Serie B,2026/27,4,1,141,0,0,0,0,1,6,3,2,0.6383,0.0,1.9149,1.2766,Substitute,3100042
+Flavio Paoletti,Mantova,Serie B,2026/27,3,0,45,0,0,0,0,1,0,1,0,2.0,0.0,2.0,0.0,Substitute,356575
+Francesco Bardi,Mantova,Serie B,2026/27,16,16,1440,0,0,1,0,0,1,0,0,0.0,0.0625,0.0,0.0,Goalkeeper,138836
 Francesco Ruocco,Mantova,Serie B,2026/27,13,13,952,5,0,0,0,14,21,29,10,1.3235,0.0,2.7416,0.9454,Center Left Forward,323137
-Ismael Cajazzo,Mantova,Serie B,2026/27,10,0,195,1,0,1,0,5,4,5,3,2.3077,0.4615,2.3077,1.3846,Substitute,3105904
+Ismael Cajazzo,Mantova,Serie B,2026/27,11,0,212,1,0,1,0,5,4,7,4,2.1226,0.4245,2.9717,1.6981,Substitute,3105904
 Jean-Pierre Mboyo,Mantova,Serie B,2026/27,6,1,136,1,0,0,0,3,1,4,4,1.9853,0.0,2.6471,2.6471,Substitute,405772
-Jonathan Silva,Mantova,Serie B,2026/27,8,8,668,0,0,2,0,12,4,3,0,1.6168,0.2695,0.4042,0.0,Right Midfielder,367744
-Lorenzo Ignacchiti,Mantova,Serie B,2026/27,14,10,845,0,2,0,0,5,9,15,4,0.5325,0.0,1.5976,0.426,Center Left Midfielder,362896
+Jonathan Silva,Mantova,Serie B,2026/27,9,9,745,0,0,2,0,13,4,4,1,1.5705,0.2416,0.4832,0.1208,Right Midfielder,367744
+Lorenzo Ignacchiti,Mantova,Serie B,2026/27,15,11,935,0,2,0,0,6,10,15,4,0.5775,0.0,1.4439,0.385,Center Left Midfielder,362896
 Matteo Spinaccè,Mantova,Serie B,2026/27,7,3,367,2,0,1,0,14,5,16,8,3.4332,0.2452,3.9237,1.9619,Substitute,402511
-Nicolò Radaelli,Mantova,Serie B,2026/27,3,2,126,0,0,1,0,2,2,0,0,1.4286,0.7143,0.0,0.0,Right Midfielder,285165
-Rachid Kouda,Mantova,Serie B,2026/27,14,10,944,2,2,2,0,8,28,20,9,0.7627,0.1907,1.9068,0.8581,Center Left Midfielder,365697
-Rares Ilie,Mantova,Serie B,2026/27,14,11,842,2,2,1,0,14,11,20,8,1.4964,0.1069,2.1378,0.8551,Center Right Forward,322795
+Nicolò Radaelli,Mantova,Serie B,2026/27,4,2,139,0,0,1,0,3,2,0,0,1.9424,0.6475,0.0,0.0,Right Midfielder,285165
+Rachid Kouda,Mantova,Serie B,2026/27,15,11,1017,3,4,2,0,8,28,23,11,0.708,0.177,2.0354,0.9735,Center Left Midfielder,365697
+Rares Ilie,Mantova,Serie B,2026/27,15,12,932,3,2,1,0,15,14,24,11,1.4485,0.0966,2.3176,1.0622,Center Right Forward,322795
 Sambaly Keïta,Mantova,Serie B,2026/27,1,0,8,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,378019
-Simone Trimboli,Mantova,Serie B,2026/27,10,10,900,1,0,5,0,19,27,14,4,1.9,0.5,1.4,0.4,Center Right Midfielder,285718
-Stefano Cella,Mantova,Serie B,2026/27,15,15,1332,0,1,5,0,28,5,1,0,1.8919,0.3378,0.0676,0.0,Center Defender,282649
-Tommaso Del Lungo,Mantova,Serie B,2026/27,10,5,472,0,1,1,0,5,4,2,0,0.9534,0.1907,0.3814,0.0,Substitute,363070
-Vanja Vlahovic,Mantova,Serie B,2026/27,10,2,273,2,1,0,0,4,3,12,3,1.3187,0.0,3.956,0.989,Substitute,322245
+Simone Trimboli,Mantova,Serie B,2026/27,11,11,961,1,0,6,0,20,28,15,5,1.873,0.5619,1.4048,0.4683,Center Right Midfielder,285718
+Stefano Cella,Mantova,Serie B,2026/27,16,16,1422,0,1,5,0,29,7,1,0,1.8354,0.3165,0.0633,0.0,Center Defender,282649
+Tommaso Del Lungo,Mantova,Serie B,2026/27,11,6,562,0,1,1,0,6,4,2,0,0.9609,0.1601,0.3203,0.0,Substitute,363070
+Vanja Vlahovic,Mantova,Serie B,2026/27,11,3,334,4,1,0,0,6,4,16,6,1.6168,0.0,4.3114,1.6168,Substitute,322245
 Alessandro Bianco,Modena,Serie B,2026/27,15,15,1220,1,3,4,0,23,18,24,8,1.6967,0.2951,1.7705,0.5902,Center Left Midfielder,251776
 Andrea Belotti,Modena,Serie B,2026/27,11,5,546,7,0,2,0,4,16,22,9,0.6593,0.3297,3.6264,1.4835,Substitute,170755
 Antonio Imputato,Modena,Serie B,2026/27,11,6,649,0,1,1,1,9,16,10,2,1.2481,0.2773,1.3867,0.2773,Substitute,357340
@@ -13721,32 +13728,32 @@ Pedro Mendes,Modena,Serie B,2026/27,1,1,62,0,0,0,0,1,2,2,0,1.4516,0.0,2.9032,0.0
 Simone Santoro,Modena,Serie B,2026/27,14,11,1049,1,0,2,0,13,24,21,5,1.1153,0.1716,1.8017,0.429,Center Right Midfielder,263700
 Stenio Zanetti Toledo,Modena,Serie B,2026/27,2,0,35,0,0,1,0,2,1,0,0,5.1429,2.5714,0.0,0.0,Substitute,304439
 Wisdom Acquah,Modena,Serie B,2026/27,7,0,88,0,0,0,0,1,0,0,0,1.0227,0.0,0.0,0.0,Substitute,417402
-Alessandro Capelli,Padova,Serie B,2026/27,14,7,723,1,1,3,0,10,3,11,2,1.2448,0.3734,1.3693,0.249,Substitute,387014
+Alessandro Capelli,Padova,Serie B,2026/27,15,8,813,1,2,3,0,10,3,11,2,1.107,0.3321,1.2177,0.2214,Substitute,387014
 Alessandro Dellavalle,Padova,Serie B,2026/27,11,10,914,0,0,5,0,13,5,5,1,1.2801,0.4923,0.4923,0.0985,Center Right Defender,346142
-Alessandro Seghetti,Padova,Serie B,2026/27,12,2,329,0,0,0,0,9,5,6,3,2.462,0.0,1.6413,0.8207,Substitute,359679
-Alessandro Sorrentino,Padova,Serie B,2026/27,15,15,1350,0,0,1,0,0,3,0,0,0.0,0.0667,0.0,0.0,Goalkeeper,291578
+Alessandro Seghetti,Padova,Serie B,2026/27,13,2,343,0,0,0,0,9,5,7,4,2.3615,0.0,1.8367,1.0496,Substitute,359679
+Alessandro Sorrentino,Padova,Serie B,2026/27,16,16,1440,0,0,2,0,0,3,0,0,0.0,0.125,0.0,0.0,Goalkeeper,291578
 Antonio Barreca,Padova,Serie B,2026/27,1,0,31,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,201365
-Carlo Faedo,Padova,Serie B,2026/27,3,2,188,0,0,0,0,5,0,1,0,2.3936,0.0,0.4787,0.0,Center Right Defender,387016
-Christian Pastina,Padova,Serie B,2026/27,11,11,907,2,0,2,0,12,4,9,3,1.1907,0.1985,0.8931,0.2977,Center Left Defender,288351
-Diego Marcolini,Padova,Serie B,2026/27,1,0,12,0,0,0,0,2,0,0,0,15.0,0.0,0.0,0.0,Substitute,3099457
-Emanuele Zuelli,Padova,Serie B,2026/27,15,12,1072,1,0,2,0,13,8,16,3,1.0914,0.1679,1.3433,0.2519,Attacking Midfielder,300982
-Enrico Silletti,Padova,Serie B,2026/27,6,5,453,0,0,2,0,5,2,1,0,0.9934,0.3974,0.1987,0.0,Center Defender,3099462
+Carlo Faedo,Padova,Serie B,2026/27,4,2,233,0,0,0,0,5,0,1,0,1.9313,0.0,0.3863,0.0,Center Right Defender,387016
+Christian Pastina,Padova,Serie B,2026/27,12,12,997,2,0,2,0,13,5,9,3,1.1735,0.1805,0.8124,0.2708,Center Left Defender,288351
+Diego Marcolini,Padova,Serie B,2026/27,2,0,43,0,0,0,0,3,1,0,0,6.2791,0.0,0.0,0.0,Substitute,3099457
+Emanuele Zuelli,Padova,Serie B,2026/27,16,12,1103,1,0,2,0,13,8,17,3,1.0607,0.1632,1.3871,0.2448,Attacking Midfielder,300982
+Enrico Silletti,Padova,Serie B,2026/27,7,6,543,0,0,2,0,7,2,1,0,1.1602,0.3315,0.1657,0.0,Center Defender,3099462
 Filippo Sgarbi,Padova,Serie B,2026/27,4,4,311,0,0,0,0,1,2,2,1,0.2894,0.0,0.5788,0.2894,Center Right Defender,231422
-Francesco Di Mariano,Padova,Serie B,2026/27,8,3,304,0,0,0,0,5,10,8,1,1.4803,0.0,2.3684,0.2961,Substitute,195998
+Francesco Di Mariano,Padova,Serie B,2026/27,9,4,380,1,0,0,0,7,11,9,2,1.6579,0.0,2.1316,0.4737,Substitute,195998
 Gabriele Artistico,Padova,Serie B,2026/27,7,6,522,3,1,0,0,4,7,13,6,0.6897,0.0,2.2414,1.0345,Center Left Forward,300009
 Gianluca Caprari,Padova,Serie B,2026/27,5,4,269,0,0,1,0,3,7,4,1,1.0037,0.3346,1.3383,0.3346,Center Left Forward,156792
-Giovanni Giunti,Padova,Serie B,2026/27,11,9,711,1,1,5,0,14,5,8,4,1.7722,0.6329,1.0127,0.5063,Center Left Midfielder,346866
+Giovanni Giunti,Padova,Serie B,2026/27,12,9,756,1,1,5,0,14,6,9,5,1.6667,0.5952,1.0714,0.5952,Center Left Midfielder,346866
 Kevin Lasagna,Padova,Serie B,2026/27,6,2,248,0,0,0,0,2,2,9,1,0.7258,0.0,3.2661,0.3629,Substitute,207819
-Kevin Varas Marcillo,Padova,Serie B,2026/27,10,6,604,1,1,1,0,5,12,8,3,0.745,0.149,1.1921,0.447,Substitute,366443
-Lorenzo Carissoni,Padova,Serie B,2026/27,14,12,1103,0,2,1,1,23,8,3,1,1.8767,0.1632,0.2448,0.0816,Right Midfielder,241354
-Luca Moro,Padova,Serie B,2026/27,14,10,882,1,0,0,0,6,19,24,3,0.6122,0.0,2.449,0.3061,Center Left Forward,278778
+Kevin Varas Marcillo,Padova,Serie B,2026/27,11,7,649,1,1,1,0,5,12,8,3,0.6934,0.1387,1.1094,0.416,Substitute,366443
+Lorenzo Carissoni,Padova,Serie B,2026/27,15,13,1193,0,2,1,1,23,8,3,1,1.7351,0.1509,0.2263,0.0754,Right Midfielder,241354
+Luca Moro,Padova,Serie B,2026/27,15,11,972,1,0,1,0,7,24,25,3,0.6481,0.0926,2.3148,0.2778,Center Right Forward,278778
 Luca Zanimacchia,Padova,Serie B,2026/27,4,3,227,0,0,0,0,1,9,2,1,0.3965,0.0,0.793,0.3965,Left Midfielder,241718
-Marco Pompetti,Padova,Serie B,2026/27,14,11,962,1,1,0,0,11,15,12,4,1.0291,0.0,1.1227,0.3742,Center Right Midfielder,251733
-Matteo Cocchi,Padova,Serie B,2026/27,14,8,733,0,2,3,0,12,10,10,2,1.4734,0.3683,1.2278,0.2456,Left Midfielder,387835
+Marco Pompetti,Padova,Serie B,2026/27,15,12,1021,1,1,0,0,12,15,13,4,1.0578,0.0,1.1459,0.3526,Center Right Midfielder,251733
+Matteo Cocchi,Padova,Serie B,2026/27,15,9,778,0,2,3,0,12,11,10,2,1.3882,0.347,1.1568,0.2314,Left Midfielder,387835
 Matteo Lovato,Padova,Serie B,2026/27,9,9,810,0,0,1,0,5,5,1,1,0.5556,0.1111,0.1111,0.1111,Center Defender,287986
 Mattia Bortolussi,Padova,Serie B,2026/27,10,4,279,0,0,0,0,1,6,6,0,0.3226,0.0,1.9355,0.0,Center Right Forward,213122
 Nicolas Galazzi,Padova,Serie B,2026/27,7,0,108,1,0,0,0,1,4,2,2,0.8333,0.0,1.6667,1.6667,Substitute,308288
-Pietro Fusi,Padova,Serie B,2026/27,13,10,800,1,1,6,0,29,10,15,2,3.2625,0.675,1.6875,0.225,Center Left Midfielder,387018
+Pietro Fusi,Padova,Serie B,2026/27,14,11,859,1,1,6,0,30,11,15,2,3.1432,0.6286,1.5716,0.2095,Center Left Midfielder,387018
 Alessandro Gabrielloni,Palermo,Serie B,2026/27,13,1,234,0,1,1,0,3,6,5,2,1.1538,0.3846,1.9231,0.7692,Substitute,323143
 Antonio Palumbo,Palermo,Serie B,2026/27,6,4,400,2,1,1,0,3,2,16,7,0.675,0.225,3.6,1.575,Attacking Midfielder,207843
 Claudio Gomes,Palermo,Serie B,2026/27,7,1,193,0,1,0,0,0,2,4,1,0.0,0.0,1.8653,0.4663,Substitute,265922
@@ -13776,26 +13783,26 @@ Alessandro Confente,Pisa,Serie B,2026/27,11,11,990,0,0,1,0,0,3,0,0,0.0,0.0909,0.
 Andrea Petagna,Pisa,Serie B,2026/27,11,5,458,0,0,0,0,7,7,10,2,1.3755,0.0,1.9651,0.393,Substitute,181098
 Andrea Primasso,Pisa,Serie B,2026/27,12,11,925,0,1,5,0,22,12,8,2,2.1405,0.4865,0.7784,0.1946,Center Defender,387353
 Antonio Caracciolo,Pisa,Serie B,2026/27,10,5,565,0,0,4,0,14,3,2,0,2.2301,0.6372,0.3186,0.0,Substitute,144600
-Arturo Calabresi,Pisa,Serie B,2026/27,11,9,646,2,0,5,0,10,4,4,3,1.3932,0.6966,0.5573,0.418,Center Right Defender,194758
+Arturo Calabresi,Pisa,Serie B,2026/27,12,10,700,2,0,5,0,11,4,5,3,1.4143,0.6429,0.6429,0.3857,Center Right Defender,194758
 Daniel Denoon,Pisa,Serie B,2026/27,1,0,26,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,390613
-Emanuele Rao,Pisa,Serie B,2026/27,12,3,378,1,1,0,0,5,11,15,4,1.1905,0.0,3.5714,0.9524,Substitute,357855
+Emanuele Rao,Pisa,Serie B,2026/27,13,4,468,1,1,0,0,6,14,16,4,1.1538,0.0,3.0769,0.7692,Substitute,357855
 Felipe Loyola,Pisa,Serie B,2026/27,8,5,412,0,0,3,0,10,6,5,2,2.1845,0.6553,1.0922,0.4369,Substitute,320555
-Filippo Pittarello,Pisa,Serie B,2026/27,13,10,946,5,2,3,0,15,28,31,10,1.4271,0.2854,2.9493,0.9514,Forward,346590
+Filippo Pittarello,Pisa,Serie B,2026/27,14,11,1036,5,2,4,0,16,32,33,11,1.39,0.3475,2.8668,0.9556,Forward,346590
 Francesco Coppola,Pisa,Serie B,2026/27,3,1,145,1,0,1,0,0,2,2,2,0.0,0.6207,1.2414,1.2414,Substitute,154425
-Gabriele Piccinini,Pisa,Serie B,2026/27,7,0,98,0,0,1,0,4,3,5,2,3.6735,0.9184,4.5918,1.8367,Substitute,324253
-Giuseppe Leone,Pisa,Serie B,2026/27,11,10,783,1,0,0,0,6,8,8,2,0.6897,0.0,0.9195,0.2299,Center Right Midfielder,297231
+Gabriele Piccinini,Pisa,Serie B,2026/27,8,0,120,0,0,1,0,5,4,5,2,3.75,0.75,3.75,1.5,Substitute,324253
+Giuseppe Leone,Pisa,Serie B,2026/27,12,11,870,1,0,0,1,7,8,8,2,0.7241,0.1034,0.8276,0.2069,Center Right Midfielder,297231
 Ichem Ferrah,Pisa,Serie B,2026/27,3,0,58,0,0,0,0,0,0,2,2,0.0,0.0,3.1034,3.1034,Substitute,356226
 Isak Vural,Pisa,Serie B,2026/27,8,5,394,0,0,2,0,5,9,6,1,1.1421,0.4569,1.3706,0.2284,Substitute,340184
-Matteo Tramoni,Pisa,Serie B,2026/27,13,11,867,4,5,0,0,8,8,36,11,0.8304,0.0,3.737,1.1419,Center Left Forward,260237
-Mehdi Léris,Pisa,Serie B,2026/27,14,13,1077,1,1,3,1,18,16,20,8,1.5042,0.3343,1.6713,0.6685,Left Midfielder,256212
-Omar Correia,Pisa,Serie B,2026/27,15,14,1289,1,3,1,0,10,15,21,5,0.6982,0.0698,1.4663,0.3491,Center Left Midfielder,345782
-Rosen Bozhinov,Pisa,Serie B,2026/27,11,5,468,0,1,1,0,5,2,2,1,0.9615,0.1923,0.3846,0.1923,Substitute,382742
+Matteo Tramoni,Pisa,Serie B,2026/27,14,12,912,4,5,0,0,8,8,38,11,0.7895,0.0,3.75,1.0855,Center Left Forward,260237
+Mehdi Léris,Pisa,Serie B,2026/27,15,14,1167,1,1,3,1,19,21,21,8,1.4653,0.3085,1.6195,0.617,Left Midfielder,256212
+Omar Correia,Pisa,Serie B,2026/27,16,15,1379,1,3,1,0,12,15,21,5,0.7832,0.0653,1.3706,0.3263,Center Left Midfielder,345782
+Rosen Bozhinov,Pisa,Serie B,2026/27,12,6,536,0,1,1,0,7,2,3,1,1.1754,0.1679,0.5037,0.1679,Substitute,382742
 Samuele Angori,Pisa,Serie B,2026/27,13,12,1101,0,0,1,0,10,13,12,3,0.8174,0.0817,0.9809,0.2452,Center Left Defender,324765
-Simone Canestrelli,Pisa,Serie B,2026/27,8,5,429,1,1,0,0,7,3,3,2,1.4685,0.0,0.6294,0.4196,Substitute,267942
-Simone Scuffet,Pisa,Serie B,2026/27,4,4,360,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,181784
-Simone Zanon,Pisa,Serie B,2026/27,14,9,784,0,2,2,0,12,10,10,3,1.3776,0.2296,1.148,0.3444,Right Midfielder,277459
-Stefano Moreo,Pisa,Serie B,2026/27,12,10,855,2,2,0,0,10,4,18,8,1.0526,0.0,1.8947,0.8421,Center Right Forward,207874
-Tommaso Marras,Pisa,Serie B,2026/27,11,7,704,5,1,1,0,4,8,32,16,0.5114,0.1278,4.0909,2.0455,Substitute,388857
+Simone Canestrelli,Pisa,Serie B,2026/27,9,6,519,1,1,0,0,9,4,3,2,1.5607,0.0,0.5202,0.3468,Substitute,267942
+Simone Scuffet,Pisa,Serie B,2026/27,5,5,450,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,181784
+Simone Zanon,Pisa,Serie B,2026/27,15,10,874,0,2,2,0,14,10,11,3,1.4416,0.2059,1.1327,0.3089,Right Midfielder,277459
+Stefano Moreo,Pisa,Serie B,2026/27,13,10,891,2,2,0,0,12,4,19,9,1.2121,0.0,1.9192,0.9091,Center Right Forward,207874
+Tommaso Marras,Pisa,Serie B,2026/27,12,7,749,5,1,2,0,6,9,33,16,0.721,0.2403,3.9653,1.9226,Substitute,388857
 Tomás Esteves,Pisa,Serie B,2026/27,2,0,38,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Substitute,291045
 Alessandro Bellemo,Sampdoria,Serie B,2026/27,1,1,57,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Left Midfielder,192254
 Alessandro Di Pardo,Sampdoria,Serie B,2026/27,10,9,812,0,0,0,0,5,10,3,0,0.5542,0.0,0.3325,0.0,Right Back,276252
@@ -13874,28 +13881,29 @@ Tomasso Martinelli,US Avellino,Serie B,2026/27,15,15,1350,0,0,1,0,0,8,0,0,0.0,0.
 Tommaso Biasci,US Avellino,Serie B,2026/27,13,3,292,0,0,0,0,7,2,9,4,2.1575,0.0,2.774,1.2329,Substitute,184744
 Tommaso Cancellotti,US Avellino,Serie B,2026/27,7,4,312,0,0,1,0,4,4,0,0,1.1538,0.2885,0.0,0.0,Substitute,175254
 Walid Cheddira,US Avellino,Serie B,2026/27,13,9,834,7,0,0,0,14,16,33,17,1.5108,0.0,3.5612,1.8345,Center Right Forward,292241
-Alessandro Bellemo,Vicenza,Serie B,2026/27,12,10,841,0,0,2,0,9,13,6,1,0.9631,0.214,0.6421,0.107,Attacking Midfielder,192254
-Alessandro Pietrelli,Vicenza,Serie B,2026/27,10,5,364,1,0,0,0,9,4,11,4,2.2253,0.0,2.7198,0.989,Substitute,346479
-Andrea Papetti,Vicenza,Serie B,2026/27,7,6,562,0,1,1,0,12,14,2,0,1.9217,0.1601,0.3203,0.0,Center Right Defender,303576
+Alessandro Bellemo,Vicenza,Serie B,2026/27,13,10,872,0,0,2,0,9,13,6,1,0.9289,0.2064,0.6193,0.1032,Attacking Midfielder,192254
+Alessandro Pietrelli,Vicenza,Serie B,2026/27,11,6,409,1,0,0,0,9,4,12,4,1.9804,0.0,2.6406,0.8802,Substitute,346479
+Andrea Papetti,Vicenza,Serie B,2026/27,8,6,607,0,1,1,0,12,14,2,0,1.7792,0.1483,0.2965,0.0,Center Right Defender,303576
 Armand Rada,Vicenza,Serie B,2026/27,3,2,157,0,0,0,0,1,3,1,1,0.5732,0.0,0.5732,0.5732,Center Right Forward,367359
 Claudio Morra,Vicenza,Serie B,2026/27,11,4,464,2,0,2,0,11,11,16,4,2.1336,0.3879,3.1034,0.7759,Substitute,219398
+Elia Tantalocchi,Vicenza,Serie B,2026/27,1,0,47,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,346384
 Filippo Alessio,Vicenza,Serie B,2026/27,10,5,390,0,0,1,0,10,12,8,2,2.3077,0.2308,1.8462,0.4615,Substitute,332023
-Filippo Costa,Vicenza,Serie B,2026/27,12,8,658,0,2,1,0,9,9,6,2,1.231,0.1368,0.8207,0.2736,Left Midfielder,139990
+Filippo Costa,Vicenza,Serie B,2026/27,13,9,748,0,2,1,0,9,10,6,2,1.0829,0.1203,0.7219,0.2406,Left Midfielder,139990
 Gabriele Moncini,Vicenza,Serie B,2026/27,11,6,454,1,1,1,0,6,2,15,3,1.1894,0.1982,2.9736,0.5947,Substitute,196085
-Giulio Pellizzari,Vicenza,Serie B,2026/27,9,7,656,1,0,1,0,12,18,7,2,1.6463,0.1372,0.9604,0.2744,Center Right Midfielder,408745
-Giuseppe Cuomo,Vicenza,Serie B,2026/27,10,9,699,2,0,3,1,15,4,5,2,1.9313,0.515,0.6438,0.2575,Center Right Defender,243160
-Lorenzo Caferri,Vicenza,Serie B,2026/27,15,11,1030,1,2,2,0,20,17,13,2,1.7476,0.1748,1.1359,0.1748,Right Midfielder,408747
-Loris Zonta,Vicenza,Serie B,2026/27,14,7,788,0,1,2,0,8,3,6,2,0.9137,0.2284,0.6853,0.2284,Substitute,232263
-Marco Carraro,Vicenza,Serie B,2026/27,9,7,513,0,0,1,0,6,5,8,0,1.0526,0.1754,1.4035,0.0,Attacking Midfielder,255917
+Giulio Pellizzari,Vicenza,Serie B,2026/27,10,7,701,1,0,1,0,14,19,7,2,1.7974,0.1284,0.8987,0.2568,Center Right Midfielder,408745
+Giuseppe Cuomo,Vicenza,Serie B,2026/27,11,10,789,2,0,4,1,16,6,6,2,1.8251,0.5703,0.6844,0.2281,Center Right Defender,243160
+Lorenzo Caferri,Vicenza,Serie B,2026/27,16,12,1120,1,2,2,0,21,18,14,2,1.6875,0.1607,1.125,0.1607,Right Midfielder,408747
+Loris Zonta,Vicenza,Serie B,2026/27,15,8,878,0,1,2,0,8,4,8,2,0.82,0.205,0.82,0.205,Substitute,232263
+Marco Carraro,Vicenza,Serie B,2026/27,10,8,572,0,0,1,0,7,6,9,1,1.1014,0.1573,1.4161,0.1573,Attacking Midfielder,255917
 Matteo Vescovi,Vicenza,Serie B,2026/27,2,2,121,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Center Right Defender,408744
-Mattia Valoti,Vicenza,Serie B,2026/27,11,7,673,0,1,3,0,22,6,14,4,2.9421,0.4012,1.8722,0.5349,Center Left Midfielder,153327
+Mattia Valoti,Vicenza,Serie B,2026/27,12,8,743,0,1,4,0,25,7,17,6,3.0283,0.4845,2.0592,0.7268,Center Left Midfielder,153327
 Maxime Leverbe,Vicenza,Serie B,2026/27,4,3,242,0,0,1,0,8,0,0,0,2.9752,0.3719,0.0,0.0,Center Defender,260486
-Niccolò Brighenti,Vicenza,Serie B,2026/27,10,10,876,1,1,4,0,13,10,2,1,1.3356,0.411,0.2055,0.1027,Center Defender,170650
-Nicola Rauti,Vicenza,Serie B,2026/27,14,6,657,2,2,2,0,13,18,17,5,1.7808,0.274,2.3288,0.6849,Substitute,291212
+Niccolò Brighenti,Vicenza,Serie B,2026/27,11,11,921,1,1,5,0,13,10,3,1,1.2704,0.4886,0.2932,0.0977,Center Defender,170650
+Nicola Rauti,Vicenza,Serie B,2026/27,15,6,677,2,2,2,0,14,19,18,6,1.8612,0.2659,2.3929,0.7976,Substitute,291212
 Raul Talarico,Vicenza,Serie B,2026/27,5,0,133,0,0,1,0,2,4,2,0,1.3534,0.6767,1.3534,0.0,Substitute,346961
-Riccardo Gagno,Vicenza,Serie B,2026/27,15,15,1350,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,226114
-Riccardo Marchizza,Vicenza,Serie B,2026/27,10,10,887,0,0,1,0,6,1,6,2,0.6088,0.1015,0.6088,0.2029,Center Left Defender,227272
-Silvio Merkaj,Vicenza,Serie B,2026/27,13,11,950,2,1,1,0,26,14,14,6,2.4632,0.0947,1.3263,0.5684,Center Right Forward,323155
+Riccardo Gagno,Vicenza,Serie B,2026/27,16,16,1393,0,0,0,0,0,2,0,0,0.0,0.0,0.0,0.0,Goalkeeper,226114
+Riccardo Marchizza,Vicenza,Serie B,2026/27,11,11,977,0,0,1,0,8,1,6,2,0.7369,0.0921,0.5527,0.1842,Center Left Defender,227272
+Silvio Merkaj,Vicenza,Serie B,2026/27,14,12,1040,2,1,2,0,29,16,15,6,2.5096,0.1731,1.2981,0.5192,Center Right Forward,323155
 Thomas Sandon,Vicenza,Serie B,2026/27,8,6,560,0,0,1,0,8,0,6,1,1.2857,0.1607,0.9643,0.1607,Center Left Defender,325048
 Tommaso Corazza,Vicenza,Serie B,2026/27,13,8,772,3,1,3,0,7,13,19,5,0.8161,0.3497,2.215,0.5829,Substitute,367436
 Andrea Franzoni,Virtus Entella,Serie B,2026/27,15,14,1175,1,1,4,0,12,26,27,7,0.9191,0.3064,2.0681,0.5362,Center Right Midfielder,406445
@@ -14601,26 +14609,26 @@ Victor Orakpo,Genclerbirligi,Turkish Super Lig,2026/27,8,0,98,0,0,0,0,5,3,3,0,4.
 Yigit Hamza Aydar,Genclerbirligi,Turkish Super Lig,2026/27,5,4,382,0,0,0,0,3,1,0,0,0.7068,0.0,0.0,0.0,Left Back,409145
 Zan Zuzek,Genclerbirligi,Turkish Super Lig,2026/27,3,3,270,0,0,0,0,4,2,3,0,1.3333,0.0,1.0,0.0,Center Left Defender,239754
 Alex Matos,Goztepe,Turkish Super Lig,2026/27,9,4,336,1,0,4,0,12,1,8,1,3.2143,1.0714,2.1429,0.2679,Substitute,335913
-Alexis Antunes,Goztepe,Turkish Super Lig,2026/27,11,8,662,1,2,3,0,20,17,18,4,2.719,0.4079,2.4471,0.5438,Attacking Midfielder,290184
+Alexis Antunes,Goztepe,Turkish Super Lig,2026/27,12,9,752,1,2,3,0,22,17,20,4,2.633,0.359,2.3936,0.4787,Attacking Midfielder,290184
 Amine Cherni,Goztepe,Turkish Super Lig,2026/27,1,1,90,0,0,0,0,0,0,1,0,0.0,0.0,1.0,0.0,Left Midfielder,364744
-André Henrique,Goztepe,Turkish Super Lig,2026/27,13,9,716,4,1,2,0,15,5,27,9,1.8855,0.2514,3.3939,1.1313,Center Right Forward,361901
-Arda Okan Kurtulan,Goztepe,Turkish Super Lig,2026/27,13,13,1161,1,0,4,0,20,14,6,1,1.5504,0.3101,0.4651,0.0775,Right Midfielder,325022
-Arda Ozcimen,Goztepe,Turkish Super Lig,2026/27,10,9,855,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,284251
+André Henrique,Goztepe,Turkish Super Lig,2026/27,14,9,739,5,1,2,0,17,5,28,10,2.0704,0.2436,3.41,1.2179,Center Right Forward,361901
+Arda Okan Kurtulan,Goztepe,Turkish Super Lig,2026/27,14,14,1246,1,0,4,0,21,14,7,1,1.5169,0.2889,0.5056,0.0722,Right Midfielder,325022
+Arda Ozcimen,Goztepe,Turkish Super Lig,2026/27,11,10,945,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Goalkeeper,284251
 Efkan Bekiroglu,Goztepe,Turkish Super Lig,2026/27,10,2,244,3,0,1,0,7,3,7,5,2.582,0.3689,2.582,1.8443,Substitute,271737
-Ege Yildirim,Goztepe,Turkish Super Lig,2026/27,8,5,459,0,0,0,0,3,0,5,1,0.5882,0.0,0.9804,0.1961,Substitute,387319
-Faustino Anjorin,Goztepe,Turkish Super Lig,2026/27,10,1,260,0,1,1,0,6,2,8,3,2.0769,0.3462,2.7692,1.0385,Substitute,282642
-Janderson,Goztepe,Turkish Super Lig,2026/27,13,7,621,0,2,0,0,14,6,16,8,2.029,0.0,2.3188,1.1594,Substitute,358165
-Juan,Goztepe,Turkish Super Lig,2026/27,13,10,877,7,2,3,0,13,10,25,13,1.3341,0.3079,2.5656,1.3341,Center Left Forward,297074
+Ege Yildirim,Goztepe,Turkish Super Lig,2026/27,9,5,464,0,0,0,0,3,0,5,1,0.5819,0.0,0.9698,0.194,Substitute,387319
+Faustino Anjorin,Goztepe,Turkish Super Lig,2026/27,11,2,335,0,1,1,0,8,4,8,3,2.1493,0.2687,2.1493,0.806,Substitute,282642
+Janderson,Goztepe,Turkish Super Lig,2026/27,14,8,688,0,2,0,0,15,6,16,8,1.9622,0.0,2.093,1.0465,Substitute,358165
+Juan,Goztepe,Turkish Super Lig,2026/27,14,11,967,7,2,3,0,14,13,29,15,1.303,0.2792,2.6991,1.3961,Center Left Forward,297074
 Luka Gugeshashvili,Goztepe,Turkish Super Lig,2026/27,4,4,315,0,0,0,0,0,1,0,0,0.0,0.0,0.0,0.0,Goalkeeper,258926
-Malcom Bokele,Goztepe,Turkish Super Lig,2026/27,12,12,1080,0,0,3,0,14,13,13,7,1.1667,0.25,1.0833,0.5833,Center Left Defender,319440
-Noah Sonko Sundberg,Goztepe,Turkish Super Lig,2026/27,6,6,540,0,0,0,0,9,1,2,1,1.5,0.0,0.3333,0.1667,Center Defender,195086
+Malcom Bokele,Goztepe,Turkish Super Lig,2026/27,13,13,1170,0,0,3,0,16,13,13,7,1.2308,0.2308,1.0,0.5385,Center Left Defender,319440
+Noah Sonko Sundberg,Goztepe,Turkish Super Lig,2026/27,7,7,630,0,0,0,0,11,1,2,1,1.5714,0.0,0.2857,0.1429,Center Defender,195086
 Novatus Miroshi,Goztepe,Turkish Super Lig,2026/27,11,11,855,2,0,1,0,16,6,14,6,1.6842,0.1053,1.4737,0.6316,Center Left Midfielder,320217
 Ogün Bayrak,Goztepe,Turkish Super Lig,2026/27,4,1,117,0,0,0,1,2,0,0,0,1.5385,0.7692,0.0,0.0,Substitute,387304
-Rhaldney,Goztepe,Turkish Super Lig,2026/27,13,11,969,1,0,2,0,16,8,16,4,1.4861,0.1858,1.4861,0.3715,Center Right Midfielder,303072
-Richard Akonnor,Goztepe,Turkish Super Lig,2026/27,12,11,960,0,0,1,0,13,12,10,2,1.2188,0.0938,0.9375,0.1875,Left Midfielder,355150
-Santos,Goztepe,Turkish Super Lig,2026/27,4,3,223,0,0,1,0,2,3,1,0,0.8072,0.4036,0.4036,0.0,Center Defender,285141
-Sinclair Armstrong,Goztepe,Turkish Super Lig,2026/27,12,2,308,2,0,2,0,17,3,13,6,4.9675,0.5844,3.7987,1.7532,Substitute,330006
-Taha Altikardes,Goztepe,Turkish Super Lig,2026/27,13,13,1170,0,0,2,0,7,5,13,2,0.5385,0.1538,1.0,0.1538,Center Right Defender,330711
+Rhaldney,Goztepe,Turkish Super Lig,2026/27,14,12,1059,1,0,2,0,17,9,16,4,1.4448,0.17,1.3598,0.3399,Center Right Midfielder,303072
+Richard Akonnor,Goztepe,Turkish Super Lig,2026/27,13,12,1045,0,0,1,0,15,14,11,2,1.2919,0.0861,0.9474,0.1722,Left Midfielder,355150
+Santos,Goztepe,Turkish Super Lig,2026/27,5,3,228,0,0,1,0,2,3,2,0,0.7895,0.3947,0.7895,0.0,Center Defender,285141
+Sinclair Armstrong,Goztepe,Turkish Super Lig,2026/27,13,2,323,2,0,3,0,18,4,15,6,5.0155,0.8359,4.1796,1.6718,Substitute,330006
+Taha Altikardes,Goztepe,Turkish Super Lig,2026/27,14,14,1260,0,0,2,0,9,5,13,2,0.6429,0.1429,0.9286,0.1429,Center Right Defender,330711
 Turaç Böke,Goztepe,Turkish Super Lig,2026/27,5,0,39,0,0,1,0,4,2,1,0,9.2308,2.3077,2.3077,0.0,Substitute,387299
 Abbosbek Fayzullaev,Istanbul Basaksehir,Turkish Super Lig,2026/27,8,5,338,1,1,1,0,6,10,11,4,1.5976,0.2663,2.929,1.0651,Attacking Midfielder Left,317793
 Andreas Skov Olsen,Istanbul Basaksehir,Turkish Super Lig,2026/27,14,14,1033,3,2,0,0,7,6,23,8,0.6099,0.0,2.0039,0.697,Attacking Midfielder Right,259707
@@ -14647,30 +14655,30 @@ Saba Kharebashvili,Istanbul Basaksehir,Turkish Super Lig,2026/27,9,8,675,0,2,3,0
 Umut Bozok,Istanbul Basaksehir,Turkish Super Lig,2026/27,8,3,269,1,2,0,1,4,9,10,4,1.3383,0.3346,3.3457,1.3383,Substitute,252159
 Umut Günes,Istanbul Basaksehir,Turkish Super Lig,2026/27,8,6,542,1,0,3,0,10,9,2,1,1.6605,0.4982,0.3321,0.1661,Left Midfielder,266576
 Yusuf Sari,Istanbul Basaksehir,Turkish Super Lig,2026/27,7,1,252,0,0,0,0,1,3,10,4,0.3571,0.0,3.5714,1.4286,Substitute,262947
-Adem Arous,Kasimpasa,Turkish Super Lig,2026/27,12,10,876,2,1,3,0,7,1,5,2,0.7192,0.3082,0.5137,0.2055,Center Right Defender,410358
-Adrian Benedyczak,Kasimpasa,Turkish Super Lig,2026/27,13,13,1126,9,2,1,0,16,10,42,17,1.2789,0.0799,3.357,1.3588,Forward,288482
+Adem Arous,Kasimpasa,Turkish Super Lig,2026/27,13,11,966,2,1,4,0,9,1,5,2,0.8385,0.3727,0.4658,0.1863,Center Right Defender,410358
+Adrian Benedyczak,Kasimpasa,Turkish Super Lig,2026/27,14,14,1216,9,2,1,0,17,14,44,18,1.2582,0.074,3.2566,1.3322,Forward,288482
 Ahmet Taha Dagbasi,Kasimpasa,Turkish Super Lig,2026/27,4,1,79,0,0,0,0,1,0,0,0,1.1392,0.0,0.0,0.0,Substitute,418731
 Ali Yavuz Kol,Kasimpasa,Turkish Super Lig,2026/27,12,10,819,0,1,4,0,24,8,24,7,2.6374,0.4396,2.6374,0.7692,Attacking Midfielder Left,276799
-Andreas Gianniotis,Kasimpasa,Turkish Super Lig,2026/27,13,13,1170,0,0,0,0,0,5,0,0,0.0,0.0,0.0,0.0,Goalkeeper,178360
-Andri Fannar Baldursson,Kasimpasa,Turkish Super Lig,2026/27,9,7,616,0,0,3,0,26,12,1,1,3.7987,0.4383,0.1461,0.1461,Right Midfielder,298404
+Andreas Gianniotis,Kasimpasa,Turkish Super Lig,2026/27,14,14,1260,0,0,1,0,0,5,0,0,0.0,0.0714,0.0,0.0,Goalkeeper,178360
+Andri Fannar Baldursson,Kasimpasa,Turkish Super Lig,2026/27,10,8,706,0,0,3,0,28,14,1,1,3.5694,0.3824,0.1275,0.1275,Right Midfielder,298404
 Atakan Mujde,Kasimpasa,Turkish Super Lig,2026/27,2,0,10,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,324810
-Ayberk Karapo,Kasimpasa,Turkish Super Lig,2026/27,12,9,799,0,0,4,0,11,17,6,2,1.239,0.4506,0.6758,0.2253,Left Back,369974
-Cláudio Winck,Kasimpasa,Turkish Super Lig,2026/27,13,13,1164,3,2,3,0,19,22,21,7,1.4691,0.232,1.6237,0.5412,Right Back,159052
-Elson Mendes Da Silva,Kasimpasa,Turkish Super Lig,2026/27,12,10,900,1,1,4,0,21,22,13,7,2.1,0.4,1.3,0.7,Right Midfielder,378253
+Ayberk Karapo,Kasimpasa,Turkish Super Lig,2026/27,13,10,889,0,0,4,0,12,20,6,2,1.2148,0.4049,0.6074,0.2025,Left Back,369974
+Cláudio Winck,Kasimpasa,Turkish Super Lig,2026/27,14,14,1254,3,3,4,0,21,26,23,8,1.5072,0.2871,1.6507,0.5742,Right Back,159052
+Elson Mendes Da Silva,Kasimpasa,Turkish Super Lig,2026/27,13,11,990,1,1,4,0,21,24,13,7,1.9091,0.3636,1.1818,0.6364,Right Midfielder,378253
 Emi̇Rhan Boz,Kasimpasa,Turkish Super Lig,2026/27,6,1,120,0,0,1,0,3,0,0,0,2.25,0.75,0.0,0.0,Substitute,3114977
 Fousseni Diabate,Kasimpasa,Turkish Super Lig,2026/27,3,2,180,1,0,0,0,1,1,2,1,0.5,0.0,1.0,0.5,Attacking Midfielder,219463
-Guven Yalcin,Kasimpasa,Turkish Super Lig,2026/27,13,6,540,2,0,2,0,7,8,13,2,1.1667,0.3333,2.1667,0.3333,Substitute,266003
-Haris Hajradinovic,Kasimpasa,Turkish Super Lig,2026/27,9,5,511,1,4,1,0,7,16,4,3,1.2329,0.1761,0.7045,0.5284,Substitute,191946
+Guven Yalcin,Kasimpasa,Turkish Super Lig,2026/27,14,6,551,2,0,2,0,7,8,13,2,1.1434,0.3267,2.1234,0.3267,Substitute,266003
+Haris Hajradinovic,Kasimpasa,Turkish Super Lig,2026/27,10,6,601,1,4,1,0,8,18,5,3,1.198,0.1498,0.7488,0.4493,Substitute,191946
 Jakob Jessen,Kasimpasa,Turkish Super Lig,2026/27,8,4,394,0,0,1,0,5,3,0,0,1.1421,0.2284,0.0,0.0,Left Back,406539
-Jesurun Rak-Sakyi,Kasimpasa,Turkish Super Lig,2026/27,9,7,561,1,2,1,0,12,7,8,1,1.9251,0.1604,1.2834,0.1604,Attacking Midfielder Right,317718
+Jesurun Rak-Sakyi,Kasimpasa,Turkish Super Lig,2026/27,10,8,640,1,2,1,0,12,7,8,1,1.6875,0.1406,1.125,0.1406,Attacking Midfielder Right,317718
 Kerem Demirbay,Kasimpasa,Turkish Super Lig,2026/27,12,12,998,0,2,3,0,23,13,15,3,2.0741,0.2705,1.3527,0.2705,Left Midfielder,188053
 Kevin Mouanga,Kasimpasa,Turkish Super Lig,2026/27,4,3,275,0,0,0,0,4,2,0,0,1.3091,0.0,0.0,0.0,Center Right Defender,282674
-Marcus Rafferty,Kasimpasa,Turkish Super Lig,2026/27,11,3,316,1,1,0,0,5,4,5,2,1.4241,0.0,1.4241,0.5696,Substitute,364830
-Matei Ilie,Kasimpasa,Turkish Super Lig,2026/27,13,13,1169,0,0,2,0,17,3,4,0,1.3088,0.154,0.308,0.0,Center Left Defender,307848
+Marcus Rafferty,Kasimpasa,Turkish Super Lig,2026/27,12,3,327,1,1,0,0,5,4,5,2,1.3761,0.0,1.3761,0.5505,Substitute,364830
+Matei Ilie,Kasimpasa,Turkish Super Lig,2026/27,14,14,1259,0,0,2,0,17,3,4,0,1.2153,0.143,0.2859,0.0,Center Left Defender,307848
 Mortadha Ben Ouanes,Kasimpasa,Turkish Super Lig,2026/27,1,1,77,0,0,1,0,3,3,0,0,3.5065,1.1688,0.0,0.0,Attacking Midfielder Right,273170
 Omer Bayram,Kasimpasa,Turkish Super Lig,2026/27,2,0,15,0,0,0,0,1,1,0,0,6.0,0.0,0.0,0.0,Substitute,142975
 Sinan Alkas,Kasimpasa,Turkish Super Lig,2026/27,1,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,Substitute,372924
-Thiemoko Diarra,Kasimpasa,Turkish Super Lig,2026/27,8,0,156,0,0,0,0,0,3,3,2,0.0,0.0,1.7308,1.1538,Substitute,378208
+Thiemoko Diarra,Kasimpasa,Turkish Super Lig,2026/27,9,1,235,1,0,0,0,0,4,7,4,0.0,0.0,2.6809,1.5319,Substitute,378208
 Anfernee Dijksteel,Kocaelispor,Turkish Super Lig,2026/27,13,13,1170,0,1,1,0,8,28,2,1,0.6154,0.0769,0.1538,0.0769,Center Right Defender,246924
 Arda Özyar,Kocaelispor,Turkish Super Lig,2026/27,2,0,11,0,0,0,0,1,0,2,1,8.1818,0.0,16.3636,8.1818,Substitute,419831
 Berkan Kutlu,Kocaelispor,Turkish Super Lig,2026/27,14,14,1184,6,2,1,0,11,12,30,12,0.8361,0.076,2.2804,0.9122,Center Right Midfielder,292252
