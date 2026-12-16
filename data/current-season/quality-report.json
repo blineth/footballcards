@@ -2,7 +2,7 @@
   "source": "ESPN public match-summary player statistics",
   "season": "2026/27",
   "from": "2026-07-01",
-  "to": "2026-12-14",
+  "to": "2026-12-16",
   "competitions": [
     {
       "competition": "Premier League",
@@ -16,12 +16,12 @@
     },
     {
       "competition": "League One",
-      "completed_matches": 221,
+      "completed_matches": 224,
       "failures": []
     },
     {
       "competition": "League Two",
-      "completed_matches": 225,
+      "completed_matches": 226,
       "failures": []
     },
     {
@@ -131,7 +131,7 @@
     },
     {
       "competition": "Saudi Pro League",
-      "completed_matches": 133,
+      "completed_matches": 135,
       "failures": []
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "competition": "A-League Men",
-      "completed_matches": 39,
+      "completed_matches": 40,
       "failures": []
     },
     {
@@ -165,7 +165,7 @@
       "failures": [
         {
           "stage": "scoreboard",
-          "error": "pol.1 scoreboard months failed: [{'month': '202609', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202609&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202609&limit=500'}, {'month': '202610', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202610&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202610&limit=500'}, {'month': '202611', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202611&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202611&limit=500'}, {'month': '202612', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202612&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202612&limit=500'}, {'month': '202607', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202607&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202607&limit=500'}, {'month': '202608', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202608&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202608&limit=500'}]"
+          "error": "pol.1 scoreboard months failed: [{'month': '202609', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202609&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202609&limit=500'}, {'month': '202611', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202611&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202611&limit=500'}, {'month': '202612', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202612&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202612&limit=500'}, {'month': '202607', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202607&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202607&limit=500'}, {'month': '202608', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202608&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202608&limit=500'}, {'month': '202610', 'error': 'Failed https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202610&limit=500: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/pol.1/scoreboard?dates=202610&limit=500'}]"
         }
       ]
     },
@@ -176,27 +176,27 @@
     }
   ],
   "totals": {
-    "player_match_rows": 148475,
-    "player_baselines": 14892,
+    "player_match_rows": 148692,
+    "player_baselines": 14896,
     "league_two_players": 594,
-    "goals": 13583,
-    "assists": 9408,
-    "shots": 129985,
-    "shots_on_target": 43302,
-    "yellows": 17910,
-    "fouls_committed": 113827,
-    "fouls_drawn": 108933
+    "goals": 13606,
+    "assists": 9423,
+    "shots": 130172,
+    "shots_on_target": 43378,
+    "yellows": 17938,
+    "fouls_committed": 113966,
+    "fouls_drawn": 109066
   },
   "neon_sync": {
     "h2h": {
-      "rows": 148475,
+      "rows": 148692,
       "competitions": {
         "2. Bundesliga": {
           "rows": 4197,
           "chunks": 6
         },
         "A-League Men": {
-          "rows": 1188,
+          "rows": 1220,
           "chunks": 2
         },
         "Argentine Liga Profesional": {
@@ -252,11 +252,11 @@
           "chunks": 8
         },
         "League One": {
-          "rows": 6582,
+          "rows": 6675,
           "chunks": 9
         },
         "League Two": {
-          "rows": 6758,
+          "rows": 6788,
           "chunks": 9
         },
         "Liga MX": {
@@ -288,7 +288,7 @@
           "chunks": 5
         },
         "Saudi Pro League": {
-          "rows": 4096,
+          "rows": 4158,
           "chunks": 6
         },
         "Scottish Premiership": {
@@ -314,18 +314,18 @@
       }
     },
     "player_baselines": {
-      "rows": 14892,
+      "rows": 14896,
       "competitions": {
         "2. Bundesliga": {
           "rows": 433,
           "chunks": 1
         },
         "A-League Men": {
-          "rows": 239,
+          "rows": 240,
           "chunks": 1
         },
         "Argentine Liga Profesional": {
-          "rows": 862,
+          "rows": 863,
           "chunks": 2
         },
         "Austrian Bundesliga": {
@@ -377,7 +377,7 @@
           "chunks": 1
         },
         "League One": {
-          "rows": 608,
+          "rows": 610,
           "chunks": 1
         },
         "League Two": {

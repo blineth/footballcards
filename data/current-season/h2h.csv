@@ -4261,7 +4261,7 @@ Ty Mckibbin,Central Coast Mariners FC,Newcastle Jets,2026-10-17,A-League Men,hom
 Alex Robinson,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,90,0,0,0,0,0,0,0,0,350647
 Apostolos Stamatelopoulos,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,63,0,0,2,0,0,0,0,0,264656
 Ben Gibson,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,72,0,0,1,1,1,0,1,0,147131
-Bernardo Oliveira,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,36,0,0,0,1,1,0,0,0,241696
+Bernardo Dias,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,36,0,0,0,1,1,0,0,0,241696
 Callum Talbot,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,90,0,0,2,4,0,0,0,0,295549
 Connor Pain,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,54,0,0,0,1,0,0,0,0,182553
 Dean Bosnjak,Macarthur FC,Perth Glory FC,2026-10-17,A-League Men,home,18,0,0,0,0,0,0,1,0,388447
@@ -4400,7 +4400,7 @@ Van Fitzharris,Auckland FC,Western Sydney Wanderers FC,2026-10-24,A-League Men,a
 Alex Robinson,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,90,0,0,0,0,0,0,0,0,350647
 Apostolos Stamatelopoulos,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,68,0,0,0,0,0,0,0,0,264656
 Ben Gibson,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,28,0,0,1,1,1,1,0,0,147131
-Bernardo Oliveira,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,55,0,0,0,1,1,0,0,0,241696
+Bernardo Dias,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,55,0,0,0,1,1,0,0,0,241696
 Callum Talbot,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,90,0,0,1,0,0,0,0,0,295549
 Connor Pain,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,45,0,0,0,0,0,0,0,0,182553
 Dean Bosnjak,Macarthur FC,Newcastle Jets,2026-10-24,A-League Men,away,62,0,0,0,3,0,0,0,0,388447
@@ -5384,6 +5384,38 @@ Nathan Barrie,Western Sydney Wanderers FC,Wellington Phoenix,2026-12-13,A-League
 Nicolas Milanovic,Western Sydney Wanderers FC,Wellington Phoenix,2026-12-13,A-League Men,home,90,0,0,1,3,3,0,0,0,304671
 Panashe Madanha,Western Sydney Wanderers FC,Wellington Phoenix,2026-12-13,A-League Men,home,45,0,0,1,1,1,0,0,0,346464
 Steven Ugarkovic,Western Sydney Wanderers FC,Wellington Phoenix,2026-12-13,A-League Men,home,17,0,0,0,0,0,0,0,0,232294
+Anselmo,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,34,0,0,0,0,1,0,0,0,143959
+Bart Vriends,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,75,0,0,0,1,0,0,0,0,124962
+Brody Burkitt,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,76,0,0,2,2,1,1,0,0,415818
+Craig Goodwin,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,14,0,0,0,0,1,0,0,0,170754
+Dylan Pierias,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,15,0,0,0,0,0,0,0,0,252907
+Ethan Alagich,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,90,0,0,2,1,3,0,1,0,328924
+Harry Crawford,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,90,0,0,0,1,4,2,0,0,144554
+Jacob Brazete,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,23,0,0,1,1,0,0,0,0,388448
+Jay Barnett,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,90,0,0,0,0,2,2,0,0,267312
+Joey Garuccio,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,56,0,0,1,2,0,0,0,0,392484
+Jonny Yull,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,67,0,0,1,0,1,1,0,0,312891
+Joshua Smits,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,90,0,0,0,0,0,0,0,0,161822
+Juan Muñiz,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,34,0,0,0,0,2,2,0,0,147544
+Luke Duzel,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,56,0,0,1,0,2,2,0,0,296952
+Panagiotis Kikianis,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,90,0,0,1,2,1,0,0,0,357239
+Ryan Kitto,Adelaide United FC,Brisbane Roar FC,2026-12-15,A-League Men,home,90,0,0,2,0,2,1,0,0,195788
+Emin Durakovic,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,17,0,0,0,0,0,0,0,0,346554
+George Plusnin,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,90,0,0,0,0,0,0,0,0,3114274
+Hosine Bility,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,29,0,0,1,0,0,0,1,0,310465
+Jacob Nasso,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,6,0,0,0,0,0,0,0,0,418495
+Joel King,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,90,0,0,0,0,0,0,0,0,276916
+Jordan Lauton,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,29,0,0,1,4,0,0,1,0,346731
+Marko Ilic,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,61,0,1,1,0,2,1,0,0,238233
+Milorad Stajic,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,61,0,0,0,1,1,0,0,0,304792
+Nam Tae-Hee,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,73,1,0,0,1,1,1,0,0,136694
+Nathan Amanatidis,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,29,0,0,0,0,2,2,0,0,368567
+Noah Maieroni,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,90,0,0,1,1,1,1,0,0,412799
+Sabit Ngor,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,90,0,0,0,1,1,1,0,0,392308
+Tate Russell,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,84,0,0,1,1,0,0,0,0,259602
+Tom Aldred,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,90,0,0,2,1,1,0,0,0,129654
+Tyrese Francois,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,90,0,0,2,0,0,0,1,0,267709
+Virgiliu Postolachi,Brisbane Roar FC,Adelaide United FC,2026-12-15,A-League Men,away,61,0,0,1,1,2,1,0,0,276332
 Alan Lescano,Argentinos Juniors,Sarmiento (Junín),2026-07-23,Argentine Liga Profesional,away,90,1,0,1,1,2,2,1,0,336485
 Brayan Cortés,Argentinos Juniors,Sarmiento (Junín),2026-07-23,Argentine Liga Profesional,away,90,0,0,0,0,0,0,0,0,200687
 Diego Porcel,Argentinos Juniors,Sarmiento (Junín),2026-07-23,Argentine Liga Profesional,away,19,1,0,2,0,1,1,0,1,382948
@@ -5472,7 +5504,7 @@ José Goméz,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-2
 Leonardo Marchi,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,90,0,0,1,0,0,0,0,0,278508
 Lucas González,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,13,0,0,0,0,0,0,0,0,276229
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,13,0,0,1,0,0,0,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,77,0,0,2,0,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,77,0,0,2,0,1,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,90,0,0,2,0,5,2,0,0,131758
 Santiago Moyano,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,69,0,0,2,2,0,0,1,0,257734
 Thiago Cravero,Central Córdoba (Santiago del Estero),Gimnasia (Mendoza),2026-07-24,Argentine Liga Profesional,away,90,0,0,2,0,0,0,0,0,318767
@@ -6195,7 +6227,7 @@ José Goméz,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-3
 Lucas González,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,90,0,0,0,2,3,0,0,0,276229
 Lucas Varaldo,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,76,0,0,2,1,1,0,0,0,297758
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,86,0,0,0,3,2,1,0,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,90,0,0,0,1,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,90,0,0,0,1,1,0,0,0,218440
 Santiago Moyano,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,75,0,0,0,1,0,0,0,0,257734
 Thiago Cravero,Central Córdoba (Santiago del Estero),Atlético Tucumán,2026-07-31,Argentine Liga Profesional,home,29,0,0,1,0,0,0,0,0,318767
 Facundo Zabala,Independiente,Newell's Old Boys,2026-07-31,Argentine Liga Profesional,home,90,0,0,2,0,2,1,0,0,310003
@@ -6664,7 +6696,7 @@ Leonardo Marchi,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Ar
 Lucas González,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,88,0,0,1,2,3,0,0,0,276229
 Lucas Varaldo,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,19,0,0,1,0,0,0,1,0,297758
 Marco Iacobellis,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,77,0,0,2,1,3,1,0,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,90,0,0,1,0,2,2,1,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,90,0,0,1,0,2,2,1,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,71,1,0,0,1,3,2,0,0,131758
 Santiago Moyano,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,77,0,1,4,1,0,0,1,0,257734
 Thiago Cravero,Central Córdoba (Santiago del Estero),San Lorenzo,2026-08-04,Argentine Liga Profesional,home,13,0,0,0,0,0,0,0,0,318767
@@ -7206,7 +7238,7 @@ Horacio Tijanovich,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026
 Leonardo Sequeira,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,70,0,1,1,0,2,0,1,0,216663
 Lucas González,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,70,0,0,0,1,0,0,0,0,276229
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,4,0,0,0,0,0,0,0,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,90,0,0,0,1,0,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,90,0,0,0,1,0,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,86,1,0,0,1,3,2,0,0,131758
 Santiago Moyano,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,20,0,0,1,0,0,0,1,0,257734
 Thiago Cravero,Central Córdoba (Santiago del Estero),Unión (Santa Fe),2026-08-11,Argentine Liga Profesional,away,20,0,0,0,1,0,0,0,0,318767
@@ -7496,7 +7528,7 @@ Joaquín Flores,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026
 Leonardo Sequeira,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,45,0,0,0,1,1,0,0,0,216663
 Lucas González,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,45,0,0,0,2,1,0,0,0,276229
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,45,0,0,2,0,0,0,0,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,90,0,0,2,0,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,90,0,0,2,0,1,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,90,0,0,3,2,1,0,0,0,131758
 Santiago Moyano,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,60,0,0,1,1,0,0,0,0,257734
 Yuri Casermeiro,Central Córdoba (Santiago del Estero),Instituto (Córdoba),2026-08-16,Argentine Liga Profesional,home,90,0,0,2,0,1,0,0,0,382884
@@ -7571,7 +7603,7 @@ Elías Verón,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesi
 Emanuel Coronel,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,18,0,0,1,1,0,0,0,0,262567
 Facundo Mallo,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,90,0,0,2,0,0,0,1,0,255382
 Guillermo Fernández,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,82,0,0,1,0,0,0,0,0,172427
-Juan Gimenez,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,58,0,0,1,0,0,0,1,0,338923
+Juan Giménez,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,58,0,0,1,0,0,0,1,0,338923
 Julián Fernández,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,82,0,0,0,2,3,1,0,0,335238
 Luca Raffin,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,8,0,0,0,0,0,0,0,0,372662
 Lucas Ramos,Rosario Central,Barracas Central,2026-08-16,Argentine Liga Profesional,away,18,0,0,0,0,1,1,0,0,290803
@@ -8425,7 +8457,7 @@ Joaquín Flores,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-
 José Goméz,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-08-30,Argentine Liga Profesional,away,8,0,0,0,0,0,0,0,0,340104
 Lucas González,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-08-30,Argentine Liga Profesional,away,90,0,0,1,1,2,0,0,0,276229
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-08-30,Argentine Liga Profesional,away,90,0,0,2,2,7,1,0,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-08-30,Argentine Liga Profesional,away,90,0,0,1,2,0,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-08-30,Argentine Liga Profesional,away,90,0,0,1,2,0,0,0,0,218440
 Santiago Moyano,Central Córdoba (Santiago del Estero),Talleres (Córdoba),2026-08-30,Argentine Liga Profesional,away,90,0,0,1,0,0,0,0,0,257734
 Agustín Módica,Gimnasia (Mendoza),Independiente,2026-08-30,Argentine Liga Profesional,away,64,0,0,0,0,2,0,0,0,371423
 Brian Andrada,Gimnasia (Mendoza),Independiente,2026-08-30,Argentine Liga Profesional,away,28,0,0,0,0,0,0,0,0,217089
@@ -8872,7 +8904,7 @@ Horacio Tijanovich,Central Córdoba (Santiago del Estero),Independiente,2026-09-
 Leonardo Sequeira,Central Córdoba (Santiago del Estero),Independiente,2026-09-06,Argentine Liga Profesional,home,25,0,0,1,0,6,0,0,0,216663
 Lucas González,Central Córdoba (Santiago del Estero),Independiente,2026-09-06,Argentine Liga Profesional,home,90,0,0,0,0,2,0,0,0,276229
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Independiente,2026-09-06,Argentine Liga Profesional,home,90,0,0,2,0,3,2,0,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Independiente,2026-09-06,Argentine Liga Profesional,home,90,0,0,0,0,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Independiente,2026-09-06,Argentine Liga Profesional,home,90,0,0,0,0,1,0,0,0,218440
 Santiago Moyano,Central Córdoba (Santiago del Estero),Independiente,2026-09-06,Argentine Liga Profesional,home,73,0,0,2,1,2,0,0,0,257734
 Agustin Hausch,Defensa y Justicia,Lanús,2026-09-06,Argentine Liga Profesional,away,62,0,0,0,2,1,0,0,0,301971
 César Pérez,Defensa y Justicia,Lanús,2026-09-06,Argentine Liga Profesional,away,90,0,0,0,1,1,1,0,0,192087
@@ -9230,7 +9262,7 @@ Lucas González,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,A
 Lucas Varaldo,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,Argentine Liga Profesional,away,15,0,0,0,1,2,0,0,0,297758
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,Argentine Liga Profesional,away,90,0,0,2,4,6,0,0,0,292018
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,Argentine Liga Profesional,away,26,1,0,1,0,1,1,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,Argentine Liga Profesional,away,90,0,0,2,0,0,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,Argentine Liga Profesional,away,90,0,0,2,0,0,0,0,0,218440
 Santiago Moyano,Central Córdoba (Santiago del Estero),Boca Juniors,2026-09-12,Argentine Liga Profesional,away,64,0,0,0,0,0,0,1,0,257734
 Adolfo Gaich,Estudiantes de La Plata,Platense,2026-09-12,Argentine Liga Profesional,home,90,1,0,4,2,2,2,0,0,276024
 Alexis Castro,Estudiantes de La Plata,Platense,2026-09-12,Argentine Liga Profesional,home,11,0,0,0,0,0,0,0,0,234873
@@ -9590,7 +9622,7 @@ Lucas González,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-0
 Lucas Varaldo,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,22,0,0,0,0,0,0,0,0,297758
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,90,1,0,1,2,3,1,0,0,292018
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,78,0,0,0,1,2,1,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,90,0,0,1,0,0,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,90,0,0,1,0,0,0,0,0,218440
 Santiago Moyano,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,68,0,0,0,1,1,0,0,0,257734
 Yuri Casermeiro,Central Córdoba (Santiago del Estero),Defensa y Justicia,2026-09-18,Argentine Liga Profesional,home,45,0,0,0,0,1,1,1,0,382884
 Agustin Hausch,Defensa y Justicia,Central Córdoba (Santiago del Estero),2026-09-18,Argentine Liga Profesional,away,1,0,0,0,0,0,0,0,0,301971
@@ -10341,7 +10373,7 @@ Leonardo Sequeira,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-
 Lucas González,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,73,0,0,0,3,1,0,0,0,276229
 Lucas Varaldo,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,33,0,0,0,1,0,0,0,0,297758
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,90,0,0,2,1,3,1,1,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,90,0,0,3,0,0,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,90,0,0,3,0,0,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,57,1,0,0,0,3,1,0,0,131758
 Nicolás Garrido,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,33,0,0,0,0,0,0,0,0,412316
 Santiago Moyano,Central Córdoba (Santiago del Estero),Deportivo Riestra,2026-10-05,Argentine Liga Profesional,away,17,0,0,0,0,0,0,0,0,257734
@@ -10619,7 +10651,7 @@ Leonardo Sequeira,Central Córdoba (Santiago del Estero),Estudiantes de La Plata
 Lucas González,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,87,0,0,2,1,1,0,0,0,276229
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,90,0,1,1,3,3,3,0,0,292018
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,19,0,0,2,0,1,0,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,66,0,0,0,0,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,66,0,0,0,0,1,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,71,1,0,0,1,5,2,0,0,131758
 Yuri Casermeiro,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,2026-10-10,Argentine Liga Profesional,home,3,0,0,0,0,0,0,0,0,382884
 Agustin Hausch,Defensa y Justicia,Unión (Santa Fe),2026-10-10,Argentine Liga Profesional,away,17,0,0,0,1,0,0,0,0,301971
@@ -10836,7 +10868,7 @@ Gastón Ávila,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga
 Giovanni Cantizano,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,45,0,0,1,2,0,0,0,0,383012
 Ignacio Ovando,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,90,0,1,1,2,2,1,0,0,400123
 Jeremias Ledesma,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,90,0,0,0,1,0,0,0,0,195621
-Juan Gimenez,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,15,0,0,0,0,1,0,0,0,338923
+Juan Giménez,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,15,0,0,0,0,1,0,0,0,338923
 Julián Fernández,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,19,0,0,0,0,0,0,0,0,335238
 Jáminton Campaz,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,70,1,0,1,2,2,2,0,0,255295
 Marco Ruben,Rosario Central,Independiente Rivadavia,2026-10-11,Argentine Liga Profesional,home,19,1,0,0,0,1,1,0,0,114906
@@ -11179,7 +11211,7 @@ Gastón Ávila,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Prof
 Giovanni Cantizano,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,77,0,1,2,1,0,0,1,0,383012
 Ignacio Ovando,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,90,0,0,1,1,0,0,0,0,400123
 Jeremias Ledesma,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,90,0,0,0,0,0,0,0,0,195621
-Juan Gimenez,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,1,0,0,0,0,0,0,0,0,338923
+Juan Giménez,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,1,0,0,0,0,0,0,0,0,338923
 Julián Fernández,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,13,1,0,0,0,1,1,0,0,335238
 Jáminton Campaz,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,90,0,0,0,0,1,0,0,0,255295
 Marco Ruben,Rosario Central,Atlético Tucumán,2026-10-17,Argentine Liga Profesional,away,13,0,0,0,0,3,3,0,0,114906
@@ -11383,7 +11415,7 @@ Leonardo Sequeira,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-
 Lucas González,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,90,0,0,4,2,1,0,0,0,276229
 Lucas Varaldo,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,17,0,0,1,0,0,0,0,0,297758
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,90,0,0,3,6,0,0,1,0,292018
-Matias Vera,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,90,0,0,1,0,0,0,1,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,90,0,0,1,0,0,0,1,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,73,0,0,2,0,0,0,0,0,131758
 Yuri Casermeiro,Central Córdoba (Santiago del Estero),Newell's Old Boys,2026-10-19,Argentine Liga Profesional,away,90,0,0,1,0,0,0,1,0,382884
 Alan Soñora,Newell's Old Boys,Central Córdoba (Santiago del Estero),2026-10-19,Argentine Liga Profesional,home,20,0,0,1,0,0,0,0,0,288740
@@ -11747,7 +11779,7 @@ Gastón Ávila,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,ho
 Giovanni Cantizano,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,13,0,0,0,0,1,1,0,0,383012
 Ignacio Ovando,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,90,0,0,2,2,0,0,0,0,400123
 Jeremias Ledesma,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,90,0,0,0,0,0,0,0,0,195621
-Juan Gimenez,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,13,0,0,1,0,0,0,0,0,338923
+Juan Giménez,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,13,0,0,1,0,0,0,0,0,338923
 Julián Fernández,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,9,0,0,0,0,0,0,0,0,335238
 Jáminton Campaz,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,81,0,1,1,0,5,1,0,0,255295
 Marco Ruben,Rosario Central,Huracán,2026-10-25,Argentine Liga Profesional,home,9,0,0,0,0,0,0,0,0,114906
@@ -11781,7 +11813,7 @@ Juan Pablo Pignani,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-
 Leonardo Sequeira,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,87,0,0,1,3,3,1,0,0,216663
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,45,0,0,1,0,2,0,0,0,292018
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,16,0,0,0,0,1,0,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,90,0,0,1,0,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,90,0,0,1,0,1,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,74,0,0,1,0,2,1,0,0,131758
 Nicolás Garrido,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,90,0,0,0,0,1,0,0,0,412316
 Santiago Moyano,Central Córdoba (Santiago del Estero),Vélez Sarsfield,2026-10-26,Argentine Liga Profesional,home,36,0,0,0,0,0,0,0,0,257734
@@ -12029,7 +12061,7 @@ Franco Cervi,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profes
 Gastón Ávila,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,90,2,0,1,1,5,3,0,0,285885
 Ignacio Ovando,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,90,0,1,0,0,0,0,0,0,400123
 Jeremias Ledesma,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,90,0,0,0,0,0,0,0,0,195621
-Juan Gimenez,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,34,0,0,0,0,0,0,0,0,338923
+Juan Giménez,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,34,0,0,0,0,0,0,0,0,338923
 Julián Fernández,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,32,0,0,0,0,2,1,0,0,335238
 Jáminton Campaz,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,90,0,0,1,1,2,1,0,0,255295
 Marco Ruben,Rosario Central,Sarmiento (Junín),2026-10-31,Argentine Liga Profesional,away,16,0,0,0,0,1,0,0,0,114906
@@ -12261,7 +12293,7 @@ Fernando Martínez,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Ar
 Ignacio Nahuel Santillan,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,16,0,0,0,0,0,0,0,0,3144424
 Leonardo Sequeira,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,90,0,0,0,1,1,0,0,0,216663
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,22,0,0,2,0,1,0,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,90,0,0,0,1,1,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,90,0,0,0,1,1,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,90,0,0,3,1,3,2,0,0,131758
 Nicolás Garrido,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,90,0,0,3,0,0,0,0,0,412316
 Santiago Moyano,Central Córdoba (Santiago del Estero),Platense,2026-11-02,Argentine Liga Profesional,away,68,0,0,1,0,0,0,0,0,257734
@@ -12794,7 +12826,7 @@ Leonardo Sequeira,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argen
 Lucas Bernabéu,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,7,0,0,0,0,0,0,0,0,368151
 Marco Iacobellis,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,83,0,0,1,1,2,0,0,0,292018
 Martín Francisco Cuitiño,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,1,0,0,1,0,0,0,0,0,3108989
-Matias Vera,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,90,0,0,0,1,0,0,0,0,218440
+Matías Vera,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,90,0,0,0,1,0,0,0,0,218440
 Michael Santos,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,90,0,0,0,0,2,0,0,0,131758
 Nicolás Garrido,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,90,0,0,1,0,0,0,1,0,412316
 Yuri Casermeiro,Central Córdoba (Santiago del Estero),Lanús,2026-11-08,Argentine Liga Profesional,home,20,0,0,0,0,0,0,0,0,382884
@@ -12995,7 +13027,7 @@ Franco Cervi,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profes
 Franco Ibarra,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,90,0,0,5,2,0,0,0,0,300115
 Ignacio Ovando,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,90,0,0,0,1,0,0,0,0,400123
 Jeremias Ledesma,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,90,0,0,0,0,0,0,0,0,195621
-Juan Gimenez,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,61,0,1,0,0,0,0,0,0,338923
+Juan Giménez,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,61,0,1,0,0,0,0,0,0,338923
 Julián Fernández,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,66,0,0,1,2,4,0,0,0,335238
 Jáminton Campaz,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,90,1,1,0,0,2,1,0,0,255295
 Marco Ruben,Rosario Central,Gimnasia (Mendoza),2026-11-22,Argentine Liga Profesional,home,24,0,0,1,1,3,1,0,0,114906
@@ -13227,7 +13259,7 @@ Franco Cervi,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesio
 Franco Ibarra,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,90,0,0,3,1,0,0,0,0,300115
 Gastón Ávila,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,68,1,0,0,2,1,1,0,0,285885
 Ignacio Ovando,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,56,0,0,1,1,0,0,0,0,400123
-Juan Gimenez,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,34,0,0,1,1,0,0,0,0,338923
+Juan Giménez,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,34,0,0,1,1,0,0,0,0,338923
 Julián Fernández,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,5,0,0,0,2,1,0,0,0,335238
 Jáminton Campaz,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,90,0,1,3,5,3,0,1,0,255295
 Marco Ruben,Rosario Central,Barracas Central,2026-11-29,Argentine Liga Profesional,home,1,0,0,0,0,0,0,0,0,114906
@@ -13289,7 +13321,7 @@ Enzo Copetti,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,
 Facundo Mallo,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,26,0,0,1,0,0,0,1,0,255382
 Franco Ibarra,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,77,0,0,1,2,0,0,0,0,300115
 Giovanni Cantizano,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,26,0,0,0,1,2,1,0,0,383012
-Juan Gimenez,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,77,0,0,0,0,0,0,0,0,338923
+Juan Giménez,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,77,0,0,0,0,0,0,0,0,338923
 Julián Fernández,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,64,0,0,0,1,2,0,0,0,335238
 Jáminton Campaz,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,41,0,0,0,1,1,0,0,0,255295
 Sebastian Zaracho,Rosario Central,Boca Juniors,2026-12-07,Argentine Liga Profesional,home,13,0,0,0,1,0,0,0,0,270968
@@ -13324,7 +13356,7 @@ Gastón Ávila,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional
 Giovanni Cantizano,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,52,0,0,0,0,0,0,0,0,383012
 Guillermo Fernández,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,1,0,0,1,0,0,0,0,0,172427
 Ignacio Ovando,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,90,0,0,1,1,1,0,1,0,400123
-Juan Gimenez,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,8,0,0,0,2,0,0,0,0,338923
+Juan Giménez,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,8,0,0,0,2,0,0,0,0,338923
 Julián Fernández,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,68,0,0,1,1,1,0,0,0,335238
 Jáminton Campaz,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,22,0,0,3,0,3,2,0,0,255295
 Vicente Pizarro,Rosario Central,River Plate,2026-12-12,Argentine Liga Profesional,home,90,0,0,0,2,1,0,0,0,289076
@@ -16494,7 +16526,7 @@ Kyan Vaesen,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League
 Lukasz Lakomy,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,21,0,0,0,0,0,0,0,0,341446
 Noe Dussenne,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,90,0,0,2,1,1,0,0,0,194352
 Roggerio Nyakossi,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,90,0,0,0,2,0,0,0,0,323045
-Shin Yamada,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,15,0,0,1,0,0,0,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,15,0,0,1,0,0,0,0,0,291782
 Siebe Schrijvers,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,90,0,0,3,0,3,0,0,0,180547
 Takuya Ogiwara,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,27,0,0,1,0,0,0,0,0,271374
 William Balikwisha,Oud-Heverlee Leuven,Royal Charleroi SC,2026-08-09,Belgian Pro League,away,75,0,0,1,1,0,0,0,0,276727
@@ -16681,7 +16713,7 @@ Kyan Vaesen,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,7
 Lukasz Lakomy,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,16,0,0,0,0,0,0,0,0,341446
 Noe Dussenne,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,74,0,0,1,0,1,0,0,0,194352
 Roggerio Nyakossi,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,85,0,0,0,0,2,0,0,0,323045
-Shin Yamada,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,16,0,0,0,1,0,0,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,16,0,0,0,1,0,0,0,0,291782
 Siebe Schrijvers,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,90,0,0,0,1,3,0,0,0,180547
 Takuya Ogiwara,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,16,0,0,1,0,0,0,0,0,271374
 William Balikwisha,Oud-Heverlee Leuven,Club Brugge,2026-08-15,Belgian Pro League,home,90,0,0,1,1,4,1,0,0,276727
@@ -17148,7 +17180,7 @@ Kyan Vaesen,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,hom
 Lukasz Lakomy,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,5,0,0,0,0,0,0,0,0,341446
 Noe Dussenne,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,90,0,0,2,1,3,0,0,0,194352
 Roggerio Nyakossi,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,85,0,0,2,1,0,0,1,0,323045
-Shin Yamada,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,5,0,0,0,0,0,0,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,5,0,0,0,0,0,0,0,0,291782
 Siebe Schrijvers,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,90,0,0,1,1,2,0,1,0,180547
 William Balikwisha,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,85,0,0,1,0,2,0,0,0,276727
 Wouter George,Oud-Heverlee Leuven,Standard Liege,2026-08-29,Belgian Pro League,home,90,1,0,0,0,3,2,0,0,300983
@@ -17414,7 +17446,7 @@ Jamie Lawrence,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,9
 Kyan Vaesen,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,24,0,0,0,0,0,0,0,0,343979
 Lukasz Lakomy,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,66,0,0,0,0,0,0,0,0,341446
 Noe Dussenne,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,76,0,0,1,0,0,0,0,0,194352
-Shin Yamada,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,66,0,0,0,1,1,0,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,66,0,0,0,1,1,0,0,0,291782
 Takuya Ogiwara,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,14,0,0,0,0,0,0,0,0,271374
 William Balikwisha,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,90,0,0,0,2,1,1,0,0,276727
 Wouter George,Oud-Heverlee Leuven,KAA Gent,2026-09-03,Belgian Pro League,away,76,0,0,1,2,2,0,1,0,300983
@@ -17645,7 +17677,7 @@ Jamie Lawrence,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro Leagu
 Kyan Vaesen,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,4,0,0,0,0,0,0,0,0,343979
 Noe Dussenne,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,90,0,0,2,0,0,0,0,0,194352
 Robin Mirisola,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,19,0,0,0,0,1,0,0,0,401002
-Shin Yamada,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,71,0,0,1,2,2,0,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,71,0,0,1,2,2,0,0,0,291782
 Siebe Schrijvers,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,90,0,0,0,2,3,1,0,0,180547
 Takuya Ogiwara,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,55,0,0,0,1,1,1,0,0,271374
 William Balikwisha,Oud-Heverlee Leuven,Waasland-Beveren,2026-09-06,Belgian Pro League,away,19,0,0,1,0,0,0,0,0,276727
@@ -17784,7 +17816,7 @@ Kyan Vaesen,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,
 Noe Dussenne,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,90,0,0,2,2,2,0,0,0,194352
 Robin Mirisola,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,89,0,0,2,1,0,0,0,0,401002
 Roggerio Nyakossi,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,90,0,0,1,1,0,0,0,0,323045
-Shin Yamada,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,21,0,0,1,0,1,1,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,21,0,0,1,0,1,1,0,0,291782
 Siebe Schrijvers,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,69,0,1,1,1,3,0,1,0,180547
 William Balikwisha,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,21,0,0,1,2,0,0,0,0,276727
 Wouter George,Oud-Heverlee Leuven,Cercle Brugge KSV,2026-09-12,Belgian Pro League,home,90,0,0,0,0,1,0,0,0,300983
@@ -19684,7 +19716,7 @@ Jamie Lawrence,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,hom
 Kyan Vaesen,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,10,0,0,0,0,0,0,0,0,343979
 Robin Mirisola,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,90,1,0,1,1,5,2,0,0,401002
 Roggerio Nyakossi,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,90,0,0,0,1,1,0,0,0,323045
-Shin Yamada,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,18,0,0,2,0,0,0,0,0,291782
+Shinji Yamada,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,18,0,0,2,0,0,0,0,0,291782
 Siebe Schrijvers,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,90,0,1,0,3,1,1,0,0,180547
 Takuya Ogiwara,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,1,0,0,0,0,0,0,0,0,271374
 William Balikwisha,Oud-Heverlee Leuven,KV Kortrijk,2026-11-27,Belgian Pro League,home,90,0,0,0,1,1,1,0,0,276727
@@ -20429,7 +20461,7 @@ Tinga,Coritiba,Palmeiras,2026-07-22,Brazil Serie A,home,76,0,0,0,0,1,0,0,0,20082
 Vini Paulista,Coritiba,Palmeiras,2026-07-22,Brazil Serie A,home,45,0,0,1,0,1,0,0,0,316781
 Alexander Barboza,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,90,0,0,3,0,0,0,1,0,222631
 Andreas Pereira,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,90,0,0,1,2,1,0,0,0,210143
-Carlos Miguel,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,90,0,0,0,1,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,90,0,0,0,1,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,12,0,0,0,0,0,0,0,0,109962
 Gustavo Gómez,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,118395
 Heittor,Palmeiras,Coritiba,2026-07-22,Brazil Serie A,away,1,0,0,1,0,0,0,0,0,412292
@@ -20842,7 +20874,7 @@ Wálter Kannemann,Grêmio,Fluminense,2026-07-26,Brazil Serie A,home,90,0,0,2,1,1
 Agustín Giay,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,58,0,0,1,1,0,0,0,0,315619
 Andreas Pereira,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,90,0,0,0,1,1,1,0,0,210143
 Arthur Gabriel,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,13,0,0,0,1,0,0,0,0,382965
-Carlos Miguel,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,58,0,0,2,0,1,1,0,0,109962
 Felipe Anderson,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,32,1,0,0,1,1,1,0,0,152812
 Gustavo Gómez,Palmeiras,Atlético-MG,2026-07-26,Brazil Serie A,home,90,0,0,0,0,2,0,0,0,118395
@@ -21049,7 +21081,7 @@ Yeferson Soteldo,Fluminense,Bahia,2026-07-30,Brazil Serie A,home,90,0,0,0,0,3,1,
 Alexander Barboza,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,64,0,0,2,0,0,0,0,0,222631
 Allan Elias,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,90,0,0,1,2,1,0,0,0,382966
 Andreas Pereira,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,90,0,0,0,1,3,0,0,0,210143
-Carlos Miguel,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,45,0,0,2,1,0,0,0,0,109962
 Gustavo Gómez,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,45,0,0,0,0,0,0,0,0,118395
 Jhon Arias,Palmeiras,Vitória,2026-07-30,Brazil Serie A,away,73,1,1,1,2,3,2,0,0,239566
@@ -21350,7 +21382,7 @@ Agustín Giay,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,14,0,0,0,1,
 Alexander Barboza,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,90,0,0,2,0,1,0,0,0,222631
 Allan Elias,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,77,0,0,1,2,5,1,0,0,382966
 Andreas Pereira,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,90,0,0,0,3,5,0,0,0,210143
-Carlos Miguel,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,90,0,0,0,1,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,90,0,0,0,1,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,76,0,0,2,1,0,0,0,0,109962
 Felipe Anderson,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,13,0,0,0,0,1,0,0,0,152812
 Jhon Arias,Palmeiras,Internacional,2026-08-09,Brazil Serie A,home,90,0,0,1,4,1,0,0,0,239566
@@ -21459,7 +21491,7 @@ Agustín Giay,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,90,0,0,0,4,0,0
 Allan Elias,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,90,0,0,2,1,2,2,0,0,382966
 Andreas Pereira,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,72,0,0,0,0,0,0,0,0,210143
 Arthur Gabriel,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,45,0,0,0,1,0,0,1,0,382965
-Carlos Miguel,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,18,0,0,0,0,0,0,0,0,109962
 Felipe Anderson,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,11,0,0,0,0,0,0,0,0,152812
 Gustavo Gómez,Palmeiras,Fluminense,2026-08-15,Brazil Serie A,away,90,1,0,4,0,2,1,1,0,118395
@@ -21935,7 +21967,7 @@ Alexander Barboza,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,45,0,0,
 Allan Elias,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,70,0,1,2,0,1,0,0,0,382966
 Andreas Pereira,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,90,0,1,0,0,0,0,0,0,210143
 Arthur Gabriel,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,90,0,0,2,2,0,0,0,0,382965
-Carlos Miguel,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,20,0,0,0,0,0,0,0,0,109962
 Felipe Anderson,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,20,0,0,0,0,1,0,0,0,152812
 Gustavo Gómez,Palmeiras,Vasco da Gama,2026-08-23,Brazil Serie A,home,90,0,0,1,0,0,0,0,0,118395
@@ -22293,7 +22325,7 @@ Willian Machado,Mirassol,Palmeiras,2026-08-30,Brazil Serie A,home,90,0,0,4,1,0,0
 Agustín Giay,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,90,0,0,1,3,1,0,0,0,315619
 Andreas Pereira,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,90,0,0,2,2,0,0,0,0,210143
 Arthur Gabriel,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,90,0,0,3,1,1,0,0,1,382965
-Carlos Miguel,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Felipe Anderson,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,69,0,0,1,2,0,0,0,0,152812
 Gustavo Gómez,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,90,0,1,1,0,2,1,0,0,118395
 Heittor,Palmeiras,Mirassol,2026-08-30,Brazil Serie A,away,4,0,0,0,1,1,0,0,0,412292
@@ -22624,7 +22656,7 @@ Willian Machado,Mirassol,Coritiba,2026-09-06,Brazil Serie A,away,90,0,0,1,0,0,0,
 Agustín Giay,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,79,0,0,0,0,1,0,0,0,315619
 Alexander Barboza,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,90,0,0,3,2,1,0,0,1,222631
 Andreas Pereira,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,87,0,0,0,2,4,2,0,0,210143
-Carlos Miguel,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,11,0,0,1,0,0,0,0,0,109962
 Felipe Anderson,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,79,0,0,1,1,1,0,0,0,152812
 Gustavo Gómez,Palmeiras,Botafogo,2026-09-06,Brazil Serie A,away,90,0,0,0,1,0,0,0,0,118395
@@ -22847,7 +22879,7 @@ Agustín Giay,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,45,0,0,2,2,1,0
 Andreas Pereira,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,90,0,0,1,0,0,0,0,0,210143
 Arthur Gabriel,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,45,0,0,1,0,1,1,0,0,382965
 Bruno Fuchs,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,90,0,0,2,0,0,0,0,0,257050
-Carlos Miguel,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Felipe Anderson,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,24,0,0,0,0,0,0,0,0,152812
 Gustavo Gómez,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,90,0,0,2,0,2,0,1,0,118395
 Jhon Arias,Palmeiras,São Paulo,2026-09-12,Brazil Serie A,home,66,0,0,1,2,1,1,0,0,239566
@@ -23321,7 +23353,7 @@ Agustín Giay,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,87,0,0,2,2,1,0,1,
 Alexander Barboza,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,90,0,0,1,0,3,0,1,0,222631
 Andreas Pereira,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,78,0,0,0,3,1,1,0,0,210143
 Arthur Gabriel,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,11,0,0,0,0,0,0,0,0,382965
-Carlos Miguel,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Felipe Anderson,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,19,0,0,1,1,1,1,0,0,152812
 Gustavo Gómez,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,90,0,0,1,0,1,1,0,0,118395
 Jhon Arias,Palmeiras,Grêmio,2026-09-20,Brazil Serie A,away,71,0,0,0,2,2,0,0,0,239566
@@ -23749,7 +23781,7 @@ Wesley Natã,Fluminense,Coritiba,2026-10-09,Brazil Serie A,home,2,0,1,0,0,1,0,0,
 Alexander Barboza,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,90,0,1,0,0,0,0,0,0,222631
 Andreas Pereira,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,86,0,0,0,1,3,2,0,0,210143
 Arthur Gabriel,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,90,0,0,3,0,0,0,0,0,382965
-Carlos Miguel,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Felipe Anderson,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,4,0,0,1,0,0,0,0,0,152812
 Gustavo Gómez,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,90,0,0,1,1,2,1,0,0,118395
 Jhon Arias,Palmeiras,Bahia,2026-10-09,Brazil Serie A,home,22,0,0,0,2,1,1,0,0,239566
@@ -23924,7 +23956,7 @@ Agustín Giay,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,90,2,0,2,3,2,
 Alexander Barboza,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,90,1,0,2,0,2,2,0,0,222631
 Andreas Pereira,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,90,0,0,0,0,2,0,0,0,210143
 Bruno Fuchs,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,8,0,0,0,0,0,0,0,0,257050
-Carlos Miguel,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,22,0,0,0,0,0,0,0,0,109962
 Gustavo Gómez,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,82,0,0,2,1,1,0,1,0,118395
 Jhon Arias,Palmeiras,Corinthians,2026-10-11,Brazil Serie A,home,90,0,1,2,0,5,3,1,0,239566
@@ -24196,7 +24228,7 @@ Alexander Barboza,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,90,0,0,1
 Andreas Pereira,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,42,0,0,2,0,0,0,0,1,210143
 Arthur Gabriel,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,19,0,0,0,0,0,0,0,0,382965
 Bruno Fuchs,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,89,0,0,0,1,0,0,0,0,257050
-Carlos Miguel,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,19,0,0,0,0,0,0,0,0,109962
 Jhon Arias,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,26,0,0,0,1,0,0,0,0,239566
 Joaquín Piquerez,Palmeiras,Athletico-PR,2026-10-17,Brazil Serie A,away,90,1,0,0,2,1,1,1,0,254007
@@ -24545,7 +24577,7 @@ Agustín Giay,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,90,1,
 Alexander Barboza,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,75,0,0,1,0,2,0,0,0,222631
 Arthur Gabriel,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,90,0,0,0,1,2,0,0,0,382965
 Bruno Fuchs,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,257050
-Carlos Miguel,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,4,0,0,0,0,0,0,0,0,109962
 Felipe Anderson,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,15,0,0,1,0,0,0,0,0,152812
 Gustavo Gómez,Palmeiras,Red Bull Bragantino,2026-10-24,Brazil Serie A,home,90,0,0,1,0,1,1,1,0,118395
@@ -24769,7 +24801,7 @@ Agustín Giay,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,90,0,0,5,3,1,0,1,0
 Alexander Barboza,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,90,0,0,2,0,1,1,1,0,222631
 Andreas Pereira,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,65,0,0,0,0,0,0,0,0,210143
 Arthur Gabriel,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,25,0,0,0,0,0,0,0,0,382965
-Carlos Miguel,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,276741
 Felipe Anderson,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,12,0,0,0,1,0,0,0,0,152812
 Gustavo Gómez,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,90,0,0,0,0,0,0,0,0,118395
 Jhon Arias,Palmeiras,Santos,2026-10-28,Brazil Serie A,away,74,0,0,2,0,1,0,0,0,239566
@@ -25246,7 +25278,7 @@ Alexander Barboza,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,45,0,0,1,0,0,0,0
 Andreas Pereira,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,90,0,0,0,0,3,1,0,0,210143
 Arthur Gabriel,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,90,0,0,1,0,0,0,0,0,382965
 Bruno Fuchs,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,90,0,0,1,1,0,0,0,0,257050
-Carlos Miguel,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,90,0,0,0,0,0,0,0,0,276741
 Emiliano Martínez,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,17,0,0,0,0,0,0,0,0,109962
 Felipe Anderson,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,30,1,0,0,3,2,1,0,0,152812
 Gustavo Gómez,Palmeiras,Remo,2026-11-05,Brazil Serie A,home,45,0,0,1,0,1,0,0,0,118395
@@ -25500,7 +25532,7 @@ Alexander Barboza,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,84,0,0,1,0,0
 Andreas Pereira,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,84,0,0,0,0,0,0,0,0,210143
 Arthur Gabriel,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,90,0,0,0,1,0,0,0,0,382965
 Bruno Fuchs,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,90,0,0,1,0,1,1,1,0,257050
-Carlos Miguel,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,90,0,0,0,1,0,0,0,0,276741
+Carlos Eduardo,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,90,0,0,0,1,0,0,0,0,276741
 Erick Machado,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,7,0,0,1,1,0,0,0,0,402695
 Jhon Arias,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,18,0,0,0,0,0,0,0,0,239566
 José Manuel López,Palmeiras,Cruzeiro,2026-11-18,Brazil Serie A,away,31,0,0,1,3,2,1,0,0,311743
@@ -25755,7 +25787,7 @@ Agustín Giay,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,0,1,5,1,1,0,0
 Andreas Pereira,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,59,0,0,2,0,0,0,1,0,210143
 Arthur Gabriel,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,0,0,3,0,0,0,1,0,382965
 Bruno Fuchs,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,0,0,1,1,0,0,0,0,257050
-Carlos Miguel,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,0,0,0,0,0,0,1,0,276741
+Carlos Eduardo,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,0,0,0,0,0,0,1,0,276741
 Gustavo Gómez,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,0,0,1,0,1,0,0,0,118395
 Jhon Arias,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,90,1,0,3,3,3,2,0,0,239566
 José Manuel López,Palmeiras,Flamengo,2026-11-21,Brazil Serie A,home,70,0,0,1,1,2,2,0,0,311743
@@ -47289,7 +47321,7 @@ Milan Hokke,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,90,0,0,1,0,0,0,0,
 Mylian Jimenez,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,34,0,0,3,0,2,0,0,0,317286
 Nigel Thomas,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,27,0,0,0,0,1,0,0,0,284787
 Pascal Mulder,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,84,0,0,2,3,1,0,0,0,330170
-Sékou Sylla,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,90,0,0,2,1,1,0,0,0,281140
+Sekou Sylla,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,90,0,0,2,1,1,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,AZ Alkmaar,2026-08-08,Eredivisie,away,90,0,0,1,2,2,0,0,0,357092
 Ayoub Oufkir,AZ Alkmaar,ADO Den Haag,2026-08-08,Eredivisie,home,10,0,0,0,1,0,0,0,0,389354
 Calvin Stengs,AZ Alkmaar,ADO Den Haag,2026-08-08,Eredivisie,home,34,1,0,2,0,1,1,0,0,248677
@@ -47701,7 +47733,7 @@ Matteo Waem,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,45,0,0,2,0,1,1,
 Milan Hokke,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,90,0,0,0,1,2,1,0,0,338118
 Othniël Raterink,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,45,0,0,0,0,0,0,0,0,384126
 Pascal Mulder,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,77,0,0,1,1,0,0,0,0,330170
-Sékou Sylla,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,90,0,0,1,1,1,0,0,0,281140
+Sekou Sylla,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,90,0,0,1,1,1,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,FC Groningen,2026-08-16,Eredivisie,home,58,1,0,0,0,2,1,0,0,357092
 Aaron Bouwman,Ajax Amsterdam,Heerenveen,2026-08-16,Eredivisie,home,90,0,0,2,0,0,0,1,0,384127
 Abdellah Ouazane,Ajax Amsterdam,Heerenveen,2026-08-16,Eredivisie,home,86,1,0,0,3,4,1,0,0,403927
@@ -47921,7 +47953,7 @@ Milan Hokke,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,90,0,1,0,0,0
 Nigel Thomas,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,70,0,0,1,0,2,1,0,0,284787
 Othniël Raterink,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,90,0,0,1,1,1,0,0,0,384126
 Pascal Mulder,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,90,0,0,0,0,0,0,0,0,330170
-Sékou Sylla,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,65,0,0,0,2,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,65,0,0,0,2,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,Go Ahead Eagles,2026-08-23,Eredivisie,away,65,0,0,1,1,0,0,0,0,357092
 Brynjólfur Willumsson,FC Groningen,PSV Eindhoven,2026-08-23,Eredivisie,away,66,1,0,2,0,2,2,0,0,289883
 David Van Der Werff,FC Groningen,PSV Eindhoven,2026-08-23,Eredivisie,away,66,0,0,0,1,2,1,0,0,385716
@@ -48141,7 +48173,7 @@ Mylian Jimenez,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,67,0,
 Nigel Thomas,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,61,1,1,0,0,3,1,0,0,284787
 Othniël Raterink,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,90,0,0,0,0,0,0,0,0,384126
 Pascal Mulder,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,90,0,0,1,0,1,0,1,0,330170
-Sékou Sylla,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,79,1,0,1,2,1,1,0,0,281140
+Sekou Sylla,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,79,1,0,1,2,1,1,0,0,281140
 Yannick Eduardo,ADO Den Haag,Feyenoord Rotterdam,2026-08-30,Eredivisie,away,67,0,0,1,0,0,0,0,0,357092
 Aaron Bouwman,Ajax Amsterdam,Telstar,2026-08-30,Eredivisie,away,90,0,0,0,0,0,0,0,0,384127
 Abdellah Ouazane,Ajax Amsterdam,Telstar,2026-08-30,Eredivisie,away,26,0,0,1,0,1,1,0,0,403927
@@ -48426,7 +48458,7 @@ Mylian Jimenez,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,52,0,0,1,
 Nigel Thomas,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,71,0,0,2,2,3,0,0,0,284787
 Othniël Raterink,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,90,0,0,2,0,0,0,0,0,384126
 Pascal Mulder,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,90,0,0,2,1,2,0,0,0,330170
-Sékou Sylla,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,45,0,0,2,1,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,45,0,0,2,1,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,Fortuna Sittard,2026-09-06,Eredivisie,home,63,1,0,2,1,1,1,0,0,357092
 Ayoub Oufkir,AZ Alkmaar,Heerenveen,2026-09-06,Eredivisie,away,9,1,0,1,1,1,1,1,0,389354
 Calvin Stengs,AZ Alkmaar,Heerenveen,2026-09-06,Eredivisie,away,45,0,0,0,0,2,1,0,0,248677
@@ -48671,7 +48703,7 @@ Matteo Waem,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,90,0,0,2,0,0,0,0,0
 Milan Hokke,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,73,0,0,0,0,0,0,0,0,338118
 Othniël Raterink,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,66,0,0,1,0,1,0,0,0,384126
 Pascal Mulder,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,90,0,0,2,0,1,1,0,0,330170
-Sékou Sylla,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,17,0,0,1,2,0,0,1,0,281140
+Sekou Sylla,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,17,0,0,1,2,0,0,1,0,281140
 Yannick Eduardo,ADO Den Haag,FC Twente,2026-09-12,Eredivisie,away,66,0,0,2,0,0,0,0,0,357092
 Abdellah Ouazane,Ajax Amsterdam,Fortuna Sittard,2026-09-12,Eredivisie,away,34,0,0,1,0,1,0,1,0,403927
 Anton Gaaei,Ajax Amsterdam,Fortuna Sittard,2026-09-12,Eredivisie,away,90,0,0,1,0,2,1,0,0,333312
@@ -48987,7 +49019,7 @@ Milan Hokke,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,80,0,0,0,0,1,0,0,
 Nigel Thomas,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,27,0,0,2,0,0,0,1,0,284787
 Othniël Raterink,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,22,0,0,0,0,1,0,0,0,384126
 Pascal Mulder,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,90,0,0,2,0,0,0,0,0,330170
-Sékou Sylla,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,10,0,0,0,1,0,0,1,0,281140
+Sekou Sylla,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,10,0,0,0,1,0,0,1,0,281140
 Yannick Eduardo,ADO Den Haag,SC Cambuur,2026-09-19,Eredivisie,home,90,0,1,2,3,5,2,0,0,357092
 Abdellah Ouazane,Ajax Amsterdam,Excelsior,2026-09-19,Eredivisie,home,14,0,0,0,0,2,1,0,0,403927
 Anton Gaaei,Ajax Amsterdam,Excelsior,2026-09-19,Eredivisie,home,90,0,0,0,0,5,1,0,0,333312
@@ -49384,7 +49416,7 @@ Matteo Waem,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,90,0,0,0,1,0,0,0,0,3
 Milan Hokke,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,12,0,0,1,0,0,0,0,1,338118
 Othniël Raterink,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,45,0,0,0,1,0,0,0,0,384126
 Pascal Mulder,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,90,0,0,0,0,0,0,0,0,330170
-Sékou Sylla,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,31,0,0,0,0,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,31,0,0,0,0,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,Telstar,2026-10-11,Eredivisie,away,70,1,0,5,2,1,1,0,0,357092
 Alireza Jahanbakhsh,Excelsior,FC Groningen,2026-10-11,Eredivisie,home,10,0,0,0,0,1,0,0,0,188055
 Aymen Sliti,Excelsior,FC Groningen,2026-10-11,Eredivisie,home,80,0,0,1,3,2,0,0,0,388327
@@ -49543,7 +49575,7 @@ Matej Sin,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,45,1,0,2,0,1,1,0
 Matteo Waem,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,90,0,0,1,1,1,0,0,0,306880
 Othniël Raterink,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,45,0,0,3,0,0,0,1,0,384126
 Pascal Mulder,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,90,0,0,4,2,2,1,1,0,330170
-Sékou Sylla,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,45,0,0,1,2,0,0,1,0,281140
+Sekou Sylla,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,45,0,0,1,2,0,0,1,0,281140
 Yannick Eduardo,ADO Den Haag,PSV Eindhoven,2026-10-17,Eredivisie,home,90,0,1,2,0,2,0,0,0,357092
 Anis Hadj Moussa,Feyenoord Rotterdam,Telstar,2026-10-17,Eredivisie,away,90,0,0,0,0,1,1,0,0,341711
 Charles Vanhoutte,Feyenoord Rotterdam,Telstar,2026-10-17,Eredivisie,away,64,0,0,3,0,0,0,1,0,276260
@@ -49822,7 +49854,7 @@ Matteo Waem,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,90,0,0,2,0,2,0,0,
 Milan Hokke,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,35,0,0,0,0,2,1,0,0,338118
 Nigel Thomas,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,35,2,0,2,1,2,2,0,0,284787
 Pascal Mulder,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,90,0,0,5,0,1,0,0,0,330170
-Sékou Sylla,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,55,0,0,1,0,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,55,0,0,1,0,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,Heerenveen,2026-10-24,Eredivisie,home,90,0,0,2,1,2,0,1,0,357092
 Adrian Blake,FC Utrecht,PEC Zwolle,2026-10-24,Eredivisie,home,29,0,0,0,3,4,1,0,0,340665
 Artem Stepanov,FC Utrecht,PEC Zwolle,2026-10-24,Eredivisie,home,17,0,0,2,0,1,0,0,0,390471
@@ -50382,7 +50414,7 @@ Milan Hokke,ADO Den Haag,Sparta Rotterdam,2026-11-07,Eredivisie,home,86,0,0,1,0,
 Mylian Jimenez,ADO Den Haag,Sparta Rotterdam,2026-11-07,Eredivisie,home,65,0,0,1,0,1,0,0,0,317286
 Nigel Thomas,ADO Den Haag,Sparta Rotterdam,2026-11-07,Eredivisie,home,65,1,0,1,3,1,1,0,0,284787
 Pascal Mulder,ADO Den Haag,Sparta Rotterdam,2026-11-07,Eredivisie,home,19,0,0,0,0,0,0,0,0,330170
-Sékou Sylla,ADO Den Haag,Sparta Rotterdam,2026-11-07,Eredivisie,home,4,0,0,0,2,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Sparta Rotterdam,2026-11-07,Eredivisie,home,4,0,0,0,2,0,0,0,0,281140
 Alireza Jahanbakhsh,Excelsior,Go Ahead Eagles,2026-11-07,Eredivisie,home,20,0,0,1,2,0,0,1,0,188055
 Aymen Sliti,Excelsior,Go Ahead Eagles,2026-11-07,Eredivisie,home,70,0,0,0,0,1,0,0,0,388327
 Casper Widell,Excelsior,Go Ahead Eagles,2026-11-07,Eredivisie,home,90,0,0,0,0,1,0,0,0,303840
@@ -50790,7 +50822,7 @@ Mylian Jimenez,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,45,0,0,0,1
 Nigel Thomas,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,87,0,0,0,1,1,1,0,0,284787
 Othniël Raterink,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,80,0,0,0,0,0,0,0,0,384126
 Pascal Mulder,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,90,0,0,1,0,0,0,0,0,330170
-Sékou Sylla,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,45,0,0,1,0,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,45,0,0,1,0,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,Ajax Amsterdam,2026-11-22,Eredivisie,away,38,0,0,0,1,0,0,0,0,357092
 Ayoub Oufkir,AZ Alkmaar,Sparta Rotterdam,2026-11-22,Eredivisie,away,90,0,0,1,0,1,1,0,0,389354
 Bendegúz Kovács,AZ Alkmaar,Sparta Rotterdam,2026-11-22,Eredivisie,away,24,0,0,0,3,1,0,0,0,408528
@@ -51037,7 +51069,7 @@ Milan Hokke,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,83,0,0,3,1,3,0,1,
 Nigel Thomas,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,45,0,0,0,1,1,0,0,0,284787
 Othniël Raterink,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,90,0,0,0,3,0,0,0,0,384126
 Pascal Mulder,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,42,0,0,0,0,1,0,0,0,330170
-Sékou Sylla,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,7,0,0,1,0,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,7,0,0,1,0,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,FC Utrecht,2026-11-29,Eredivisie,home,90,2,0,0,3,3,2,1,0,357092
 Ayoub Oufkir,AZ Alkmaar,PEC Zwolle,2026-11-29,Eredivisie,away,90,0,0,1,0,3,1,0,0,389354
 Bendegúz Kovács,AZ Alkmaar,PEC Zwolle,2026-11-29,Eredivisie,away,13,0,1,0,0,3,0,0,0,408528
@@ -51523,7 +51555,7 @@ Milan Hokke,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,90,0,0,0,0,1,0,0,0
 Mylian Jimenez,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,28,0,0,3,0,0,0,0,0,317286
 Othniël Raterink,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,90,0,0,1,1,1,0,0,0,384126
 Pascal Mulder,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,90,0,0,2,1,1,1,1,0,330170
-Sékou Sylla,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,20,0,0,0,0,0,0,0,0,281140
+Sekou Sylla,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,20,0,0,0,0,0,0,0,0,281140
 Yannick Eduardo,ADO Den Haag,Willem II,2026-12-13,Eredivisie,away,90,0,0,2,0,3,0,1,0,357092
 Bendegúz Kovács,AZ Alkmaar,NEC Nijmegen,2026-12-13,Eredivisie,home,45,0,0,2,0,0,0,0,0,408528
 Calvin Stengs,AZ Alkmaar,NEC Nijmegen,2026-12-13,Eredivisie,home,90,0,0,0,4,2,0,0,0,248677
@@ -60699,7 +60731,7 @@ Julen Agirrezabala,Racing Santander,Villarreal,2026-08-16,La Liga,home,90,0,0,0,
 Maguette Gueye,Racing Santander,Villarreal,2026-08-16,La Liga,home,22,0,0,2,1,1,0,0,0,342654
 Manu,Racing Santander,Villarreal,2026-08-16,La Liga,home,75,0,0,0,1,1,0,0,0,259839
 Pablo Ramon,Racing Santander,Villarreal,2026-08-16,La Liga,home,76,0,0,1,1,0,0,1,0,282672
-Pedro Felipe ,Racing Santander,Villarreal,2026-08-16,La Liga,home,15,0,0,0,0,0,0,0,0,361455
+Pedro Felipe,Racing Santander,Villarreal,2026-08-16,La Liga,home,15,0,0,0,0,0,0,0,0,361455
 Sergio Canales,Racing Santander,Villarreal,2026-08-16,La Liga,home,76,0,0,1,1,3,1,0,0,125383
 Sergio Martínez,Racing Santander,Villarreal,2026-08-16,La Liga,home,68,1,0,3,0,1,1,0,0,409318
 Yassir Zabiri,Racing Santander,Villarreal,2026-08-16,La Liga,home,22,0,0,1,0,0,0,0,0,390389
@@ -60930,7 +60962,7 @@ César Tárrega,Valencia,Celta Vigo,2026-08-22,La Liga,home,90,0,0,2,1,0,0,0,0,3
 Filip Ugrinic,Valencia,Celta Vigo,2026-08-22,La Liga,home,68,0,0,1,3,2,1,0,0,248681
 Guido Rodríguez,Valencia,Celta Vigo,2026-08-22,La Liga,home,90,0,0,1,3,1,1,0,0,212185
 Hugo Duro,Valencia,Celta Vigo,2026-08-22,La Liga,home,8,0,0,1,0,0,0,0,0,267477
-Javier Guerra,Valencia,Celta Vigo,2026-08-22,La Liga,home,90,0,0,0,3,1,0,0,0,16340
+Javi Guerra,Valencia,Celta Vigo,2026-08-22,La Liga,home,90,0,0,0,3,1,0,0,0,16340
 Jesús Vázquez,Valencia,Celta Vigo,2026-08-22,La Liga,home,90,0,0,3,3,0,0,0,0,189804
 José Gayà,Valencia,Celta Vigo,2026-08-22,La Liga,home,68,0,0,1,2,0,0,0,0,178747
 Justin de Haas,Valencia,Celta Vigo,2026-08-22,La Liga,home,45,0,0,1,0,0,0,1,0,282086
@@ -61121,7 +61153,7 @@ David Otorbi,Valencia,Real Betis,2026-08-25,La Liga,home,3,0,0,0,1,0,0,0,0,37776
 Filip Ugrinic,Valencia,Real Betis,2026-08-25,La Liga,home,36,0,0,0,1,1,0,0,0,248681
 Guido Rodríguez,Valencia,Real Betis,2026-08-25,La Liga,home,87,0,0,3,1,0,0,0,0,212185
 Hugo Duro,Valencia,Real Betis,2026-08-25,La Liga,home,54,0,0,0,2,0,0,0,0,267477
-Javier Guerra,Valencia,Real Betis,2026-08-25,La Liga,home,90,0,0,0,0,0,0,0,0,16340
+Javi Guerra,Valencia,Real Betis,2026-08-25,La Liga,home,90,0,0,0,0,0,0,0,0,16340
 Jesús Vázquez,Valencia,Real Betis,2026-08-25,La Liga,home,90,0,0,2,1,2,0,0,0,189804
 Luis Rioja,Valencia,Real Betis,2026-08-25,La Liga,home,36,0,0,0,0,2,0,0,0,264177
 Mouctar Diakhaby,Valencia,Real Betis,2026-08-25,La Liga,home,90,0,0,0,0,2,0,1,0,241117
@@ -61470,7 +61502,7 @@ Dani Raba,Valencia,Deportivo,2026-08-30,La Liga,away,9,0,0,0,0,1,0,0,0,253763
 David Otorbi,Valencia,Deportivo,2026-08-30,La Liga,away,31,0,0,0,0,0,0,0,0,377768
 Filip Ugrinic,Valencia,Deportivo,2026-08-30,La Liga,away,90,0,0,1,4,3,1,0,0,248681
 Hugo Duro,Valencia,Deportivo,2026-08-30,La Liga,away,31,0,0,0,0,0,0,0,0,267477
-Javier Guerra,Valencia,Deportivo,2026-08-30,La Liga,away,59,0,0,0,0,2,0,0,0,16340
+Javi Guerra,Valencia,Deportivo,2026-08-30,La Liga,away,59,0,0,0,0,2,0,0,0,16340
 Jesús Vázquez,Valencia,Deportivo,2026-08-30,La Liga,away,90,0,0,1,4,0,0,0,0,189804
 Luis Rioja,Valencia,Deportivo,2026-08-30,La Liga,away,59,0,0,0,1,0,0,0,0,264177
 Mouctar Diakhaby,Valencia,Deportivo,2026-08-30,La Liga,away,90,0,0,1,1,0,0,1,0,241117
@@ -61821,7 +61853,7 @@ Filip Ugrinic,Valencia,Barcelona,2026-09-06,La Liga,home,90,0,0,0,1,0,0,0,0,2486
 Harvey Elliott,Valencia,Barcelona,2026-09-06,La Liga,home,37,0,0,0,0,0,0,0,0,280806
 Hugo Duro,Valencia,Barcelona,2026-09-06,La Liga,home,15,0,0,0,0,0,0,0,0,267477
 Iker Córdoba,Valencia,Barcelona,2026-09-06,La Liga,home,29,0,0,1,0,0,0,0,0,388076
-Javier Guerra,Valencia,Barcelona,2026-09-06,La Liga,home,61,0,0,0,0,0,0,0,0,16340
+Javi Guerra,Valencia,Barcelona,2026-09-06,La Liga,home,61,0,0,0,0,0,0,0,0,16340
 Jesús Vázquez,Valencia,Barcelona,2026-09-06,La Liga,home,53,0,0,0,0,0,0,0,0,189804
 José Gayà,Valencia,Barcelona,2026-09-06,La Liga,home,37,0,0,2,0,0,0,0,0,178747
 Mouctar Diakhaby,Valencia,Barcelona,2026-09-06,La Liga,home,61,0,0,0,0,0,0,0,0,241117
@@ -61917,7 +61949,7 @@ Filip Ugrinic,Valencia,Sevilla,2026-09-11,La Liga,away,90,0,0,1,1,0,0,0,0,248681
 Harvey Elliott,Valencia,Sevilla,2026-09-11,La Liga,away,29,0,0,0,0,0,0,0,0,280806
 Hugo Duro,Valencia,Sevilla,2026-09-11,La Liga,away,8,0,0,0,1,0,0,0,0,267477
 Iker Córdoba,Valencia,Sevilla,2026-09-11,La Liga,away,67,0,0,1,0,0,0,0,0,388076
-Javier Guerra,Valencia,Sevilla,2026-09-11,La Liga,away,82,0,0,0,1,0,0,0,0,16340
+Javi Guerra,Valencia,Sevilla,2026-09-11,La Liga,away,82,0,0,0,1,0,0,0,0,16340
 Jesús Vázquez,Valencia,Sevilla,2026-09-11,La Liga,away,8,0,0,0,1,0,0,0,0,189804
 José Gayà,Valencia,Sevilla,2026-09-11,La Liga,away,82,0,0,1,2,0,0,0,0,178747
 Pablo Maffeo,Valencia,Sevilla,2026-09-11,La Liga,away,29,0,0,3,0,0,0,1,0,222661
@@ -62018,7 +62050,7 @@ Maguette Gueye,Racing Santander,Alavés,2026-09-12,La Liga,home,7,0,0,0,0,0,0,0,
 Matteo Prati,Racing Santander,Alavés,2026-09-12,La Liga,home,83,0,0,1,2,0,0,0,0,107960
 Pablo García,Racing Santander,Alavés,2026-09-12,La Liga,home,64,0,0,0,0,3,1,0,0,399278
 Pablo Ramon,Racing Santander,Alavés,2026-09-12,La Liga,home,90,0,0,0,4,0,0,0,0,282672
-Pedro Felipe ,Racing Santander,Alavés,2026-09-12,La Liga,home,1,0,0,0,0,0,0,0,0,361455
+Pedro Felipe,Racing Santander,Alavés,2026-09-12,La Liga,home,1,0,0,0,0,0,0,0,0,361455
 Sergio Canales,Racing Santander,Alavés,2026-09-12,La Liga,home,73,0,0,2,2,1,0,0,0,125383
 Yassir Zabiri,Racing Santander,Alavés,2026-09-12,La Liga,home,73,2,0,2,1,5,3,1,0,390389
 Adrià Pedrosa,Rayo Vallecano,Real Madrid,2026-09-12,La Liga,away,85,0,0,4,0,0,0,0,0,277292
@@ -62296,7 +62328,7 @@ Filip Ugrinic,Valencia,Alavés,2026-09-15,La Liga,away,90,0,0,1,0,0,0,0,0,248681
 Guido Rodríguez,Valencia,Alavés,2026-09-15,La Liga,away,69,0,0,2,3,1,0,1,0,212185
 Hugo Duro,Valencia,Alavés,2026-09-15,La Liga,away,62,0,0,0,2,2,0,0,0,267477
 Iker Córdoba,Valencia,Alavés,2026-09-15,La Liga,away,9,0,0,0,0,0,0,0,0,388076
-Javier Guerra,Valencia,Alavés,2026-09-15,La Liga,away,90,0,1,1,0,2,0,1,0,16340
+Javi Guerra,Valencia,Alavés,2026-09-15,La Liga,away,90,0,1,1,0,2,0,1,0,16340
 Jesús Vázquez,Valencia,Alavés,2026-09-15,La Liga,away,9,0,0,0,0,0,0,0,0,189804
 José Gayà,Valencia,Alavés,2026-09-15,La Liga,away,90,0,0,2,0,0,0,0,0,178747
 Justin de Haas,Valencia,Alavés,2026-09-15,La Liga,away,81,0,0,1,0,0,0,0,0,282086
@@ -62380,7 +62412,7 @@ Julen Agirrezabala,Racing Santander,Barcelona,2026-09-16,La Liga,away,90,0,0,0,0
 Maguette Gueye,Racing Santander,Barcelona,2026-09-16,La Liga,away,90,1,0,0,0,2,1,0,0,342654
 Manu,Racing Santander,Barcelona,2026-09-16,La Liga,away,90,0,0,1,1,0,0,0,0,259839
 Matteo Prati,Racing Santander,Barcelona,2026-09-16,La Liga,away,90,0,0,0,0,0,0,0,0,107960
-Pedro Felipe ,Racing Santander,Barcelona,2026-09-16,La Liga,away,58,0,0,3,0,0,0,1,0,361455
+Pedro Felipe,Racing Santander,Barcelona,2026-09-16,La Liga,away,58,0,0,3,0,0,0,1,0,361455
 Sergio Canales,Racing Santander,Barcelona,2026-09-16,La Liga,away,90,0,0,1,2,0,0,0,0,125383
 Yassir Zabiri,Racing Santander,Barcelona,2026-09-16,La Liga,away,32,1,0,1,0,2,2,1,0,390389
 Íñigo Sainz,Racing Santander,Barcelona,2026-09-16,La Liga,away,77,0,0,0,1,0,0,0,0,279699
@@ -62756,7 +62788,7 @@ Filip Ugrinic,Valencia,Real Sociedad,2026-09-20,La Liga,home,45,0,0,0,0,0,0,0,0,
 Guido Rodríguez,Valencia,Real Sociedad,2026-09-20,La Liga,home,68,0,0,0,1,0,0,0,0,212185
 Harvey Elliott,Valencia,Real Sociedad,2026-09-20,La Liga,home,22,0,0,0,0,1,1,0,0,280806
 Hugo Duro,Valencia,Real Sociedad,2026-09-20,La Liga,home,81,0,1,1,1,3,0,0,0,267477
-Javier Guerra,Valencia,Real Sociedad,2026-09-20,La Liga,home,90,0,0,2,2,6,1,0,0,16340
+Javi Guerra,Valencia,Real Sociedad,2026-09-20,La Liga,home,90,0,0,2,2,6,1,0,0,16340
 Jesús Vázquez,Valencia,Real Sociedad,2026-09-20,La Liga,home,9,0,0,0,1,0,0,0,0,189804
 José Gayà,Valencia,Real Sociedad,2026-09-20,La Liga,home,81,0,0,2,0,1,0,1,0,178747
 Justin de Haas,Valencia,Real Sociedad,2026-09-20,La Liga,home,90,0,0,1,1,1,0,1,0,282086
@@ -62900,7 +62932,7 @@ Gerard Moreno,Villarreal,Real Madrid,2026-10-10,La Liga,away,24,0,0,1,1,1,0,0,0,
 Ilias Akhomach,Villarreal,Real Madrid,2026-10-10,La Liga,away,66,0,0,1,0,1,0,0,0,331047
 Juan Foyth,Villarreal,Real Madrid,2026-10-10,La Liga,away,55,0,0,1,0,0,0,0,0,242710
 Nathan Saliba,Villarreal,Real Madrid,2026-10-10,La Liga,away,35,0,0,4,1,1,0,0,0,311163
-Nizar El Jmili Ben Hamou,Villarreal,Real Madrid,2026-10-10,La Liga,away,5,0,0,1,0,0,0,0,0,3101324
+Nizar El Jmili,Villarreal,Real Madrid,2026-10-10,La Liga,away,5,0,0,1,0,0,0,0,0,3101324
 Pape Gueye,Villarreal,Real Madrid,2026-10-10,La Liga,away,90,0,0,1,2,4,2,0,0,255889
 Pau Navarro,Villarreal,Real Madrid,2026-10-10,La Liga,away,90,0,0,1,1,0,0,1,0,368878
 Péter Gulácsi,Villarreal,Real Madrid,2026-10-10,La Liga,away,90,0,0,0,0,0,0,0,0,119620
@@ -63026,7 +63058,7 @@ Filip Ugrinic,Valencia,Racing Santander,2026-10-11,La Liga,away,57,0,0,1,2,0,0,0
 Guido Rodríguez,Valencia,Racing Santander,2026-10-11,La Liga,away,90,0,0,2,4,0,0,1,0,212185
 Harvey Elliott,Valencia,Racing Santander,2026-10-11,La Liga,away,33,0,0,0,0,1,0,0,0,280806
 Hugo Duro,Valencia,Racing Santander,2026-10-11,La Liga,away,90,0,0,2,3,1,0,0,0,267477
-Javier Guerra,Valencia,Racing Santander,2026-10-11,La Liga,away,84,0,1,0,1,3,0,0,0,16340
+Javi Guerra,Valencia,Racing Santander,2026-10-11,La Liga,away,84,0,1,0,1,3,0,0,0,16340
 José Gayà,Valencia,Racing Santander,2026-10-11,La Liga,away,90,0,0,0,0,1,0,0,0,178747
 Justin de Haas,Valencia,Racing Santander,2026-10-11,La Liga,away,90,0,1,0,0,0,0,0,0,282086
 Mouctar Diakhaby,Valencia,Racing Santander,2026-10-11,La Liga,away,45,0,0,1,0,0,0,0,0,241117
@@ -63199,7 +63231,7 @@ Filip Ugrinic,Valencia,Athletic Club,2026-10-17,La Liga,home,5,0,0,0,0,0,0,0,0,2
 Guido Rodríguez,Valencia,Athletic Club,2026-10-17,La Liga,home,85,0,0,1,0,0,0,0,0,212185
 Harvey Elliott,Valencia,Athletic Club,2026-10-17,La Liga,home,17,0,0,0,0,1,0,0,0,280806
 Hugo Duro,Valencia,Athletic Club,2026-10-17,La Liga,home,53,0,0,1,2,3,0,0,0,267477
-Javier Guerra,Valencia,Athletic Club,2026-10-17,La Liga,home,90,0,0,2,2,3,2,0,0,16340
+Javi Guerra,Valencia,Athletic Club,2026-10-17,La Liga,home,90,0,0,2,2,3,2,0,0,16340
 Jesús Vázquez,Valencia,Athletic Club,2026-10-17,La Liga,home,6,0,0,0,0,0,0,0,0,189804
 José Gayà,Valencia,Athletic Club,2026-10-17,La Liga,home,84,0,0,0,0,2,1,0,0,178747
 Justin de Haas,Valencia,Athletic Club,2026-10-17,La Liga,home,73,0,0,0,0,0,0,0,0,282086
@@ -63217,7 +63249,7 @@ Ilias Akhomach,Villarreal,Elche,2026-10-17,La Liga,home,74,0,0,0,1,4,1,0,0,33104
 Juan Foyth,Villarreal,Elche,2026-10-17,La Liga,home,90,0,0,1,0,0,0,1,0,242710
 Logan Costa,Villarreal,Elche,2026-10-17,La Liga,home,90,0,0,1,0,3,0,0,0,271129
 Nathan Saliba,Villarreal,Elche,2026-10-17,La Liga,home,25,0,0,0,1,1,1,0,0,311163
-Nizar El Jmili Ben Hamou,Villarreal,Elche,2026-10-17,La Liga,home,7,0,0,1,0,0,0,0,0,3101324
+Nizar El Jmili,Villarreal,Elche,2026-10-17,La Liga,home,7,0,0,1,0,0,0,0,0,3101324
 Pape Gueye,Villarreal,Elche,2026-10-17,La Liga,home,25,0,0,1,0,0,0,0,0,255889
 Péter Gulácsi,Villarreal,Elche,2026-10-17,La Liga,home,90,0,0,0,0,0,0,0,0,119620
 Santi Comesaña,Villarreal,Elche,2026-10-17,La Liga,home,65,0,0,1,0,1,0,0,0,240623
@@ -63523,7 +63555,7 @@ Maguette Gueye,Racing Santander,Espanyol,2026-10-24,La Liga,home,3,0,0,0,1,0,0,0
 Matteo Prati,Racing Santander,Espanyol,2026-10-24,La Liga,home,66,0,0,2,1,0,0,0,0,107960
 Pablo García,Racing Santander,Espanyol,2026-10-24,La Liga,home,24,0,0,0,1,2,0,0,0,399278
 Pablo Ramon,Racing Santander,Espanyol,2026-10-24,La Liga,home,81,0,0,1,1,1,0,1,0,282672
-Pedro Felipe ,Racing Santander,Espanyol,2026-10-24,La Liga,home,9,0,0,0,0,1,0,0,0,361455
+Pedro Felipe,Racing Santander,Espanyol,2026-10-24,La Liga,home,9,0,0,0,0,1,0,0,0,361455
 Sergio Canales,Racing Santander,Espanyol,2026-10-24,La Liga,home,81,0,1,1,3,2,1,0,0,125383
 Yassir Zabiri,Racing Santander,Espanyol,2026-10-24,La Liga,home,90,1,0,0,0,4,2,0,0,390389
 Adrià Pedrosa,Rayo Vallecano,Elche,2026-10-24,La Liga,home,59,0,0,2,1,1,0,1,0,277292
@@ -63551,7 +63583,7 @@ Filip Ugrinic,Valencia,Villarreal,2026-10-24,La Liga,home,14,0,0,1,0,1,1,0,0,248
 Guido Rodríguez,Valencia,Villarreal,2026-10-24,La Liga,home,90,0,0,4,0,0,0,1,0,212185
 Harvey Elliott,Valencia,Villarreal,2026-10-24,La Liga,home,19,0,0,0,0,0,0,0,1,280806
 Hugo Duro,Valencia,Villarreal,2026-10-24,La Liga,home,14,0,0,0,0,1,0,0,0,267477
-Javier Guerra,Valencia,Villarreal,2026-10-24,La Liga,home,69,0,0,3,1,0,0,0,0,16340
+Javi Guerra,Valencia,Villarreal,2026-10-24,La Liga,home,69,0,0,3,1,0,0,0,0,16340
 José Gayà,Valencia,Villarreal,2026-10-24,La Liga,home,90,0,0,1,2,1,1,0,0,178747
 Justin de Haas,Valencia,Villarreal,2026-10-24,La Liga,home,76,0,0,0,0,0,0,0,0,282086
 Luis Rioja,Valencia,Villarreal,2026-10-24,La Liga,home,90,0,0,0,0,0,0,0,0,264177
@@ -63949,7 +63981,7 @@ Julen Agirrezabala,Racing Santander,Real Madrid,2026-11-01,La Liga,home,90,0,0,0
 Matteo Prati,Racing Santander,Real Madrid,2026-11-01,La Liga,home,90,0,0,1,0,1,0,0,0,107960
 Pablo García,Racing Santander,Real Madrid,2026-11-01,La Liga,home,30,0,0,0,1,0,0,0,0,399278
 Pablo Ramon,Racing Santander,Real Madrid,2026-11-01,La Liga,home,59,0,0,1,1,0,0,0,0,282672
-Pedro Felipe ,Racing Santander,Real Madrid,2026-11-01,La Liga,home,62,0,0,0,0,1,0,0,0,361455
+Pedro Felipe,Racing Santander,Real Madrid,2026-11-01,La Liga,home,62,0,0,0,0,1,0,0,0,361455
 Sergio Canales,Racing Santander,Real Madrid,2026-11-01,La Liga,home,90,0,0,1,2,1,0,0,0,125383
 Yassir Zabiri,Racing Santander,Real Madrid,2026-11-01,La Liga,home,60,0,0,0,0,3,0,0,0,390389
 Íñigo Sainz,Racing Santander,Real Madrid,2026-11-01,La Liga,home,31,0,0,1,1,1,0,0,0,279699
@@ -64006,7 +64038,7 @@ César Tárrega,Valencia,Elche,2026-11-01,La Liga,away,90,0,0,1,0,1,0,0,0,330552
 Dani Raba,Valencia,Elche,2026-11-01,La Liga,away,13,0,0,0,1,0,0,0,0,253763
 Filip Ugrinic,Valencia,Elche,2026-11-01,La Liga,away,13,0,0,0,0,0,0,0,0,248681
 Guido Rodríguez,Valencia,Elche,2026-11-01,La Liga,away,90,0,0,1,3,0,0,0,0,212185
-Javier Guerra,Valencia,Elche,2026-11-01,La Liga,away,87,0,0,4,1,0,0,1,0,16340
+Javi Guerra,Valencia,Elche,2026-11-01,La Liga,away,87,0,0,4,1,0,0,1,0,16340
 Jesús Vázquez,Valencia,Elche,2026-11-01,La Liga,away,3,0,0,2,0,0,0,0,0,189804
 José Gayà,Valencia,Elche,2026-11-01,La Liga,away,90,0,0,0,0,0,0,0,0,178747
 Luis Rioja,Valencia,Elche,2026-11-01,La Liga,away,77,0,0,0,0,0,0,0,0,264177
@@ -64169,7 +64201,7 @@ Julen Agirrezabala,Racing Santander,Málaga,2026-11-07,La Liga,away,90,0,0,0,0,0
 Matteo Prati,Racing Santander,Málaga,2026-11-07,La Liga,away,90,0,0,0,1,0,0,0,0,107960
 Pablo García,Racing Santander,Málaga,2026-11-07,La Liga,away,45,0,0,0,0,5,2,0,0,399278
 Pablo Ramon,Racing Santander,Málaga,2026-11-07,La Liga,away,81,0,1,1,1,1,1,0,0,282672
-Pedro Felipe ,Racing Santander,Málaga,2026-11-07,La Liga,away,90,0,0,0,0,0,0,0,0,361455
+Pedro Felipe,Racing Santander,Málaga,2026-11-07,La Liga,away,90,0,0,0,0,0,0,0,0,361455
 Sergio Canales,Racing Santander,Málaga,2026-11-07,La Liga,away,72,0,0,0,0,3,0,0,0,125383
 Yassir Zabiri,Racing Santander,Málaga,2026-11-07,La Liga,away,90,1,0,0,2,4,2,0,0,390389
 Íñigo Sainz,Racing Santander,Málaga,2026-11-07,La Liga,away,9,0,0,0,1,0,0,0,0,279699
@@ -64196,7 +64228,7 @@ Arnaut Danjuma,Valencia,Real Madrid,2026-11-07,La Liga,home,90,0,0,0,0,1,1,0,0,2
 César Tárrega,Valencia,Real Madrid,2026-11-07,La Liga,home,90,0,0,1,0,0,0,0,0,330552
 Filip Ugrinic,Valencia,Real Madrid,2026-11-07,La Liga,home,28,0,0,1,0,0,0,0,0,248681
 Guido Rodríguez,Valencia,Real Madrid,2026-11-07,La Liga,home,62,0,0,1,0,0,0,1,0,212185
-Javier Guerra,Valencia,Real Madrid,2026-11-07,La Liga,home,81,0,0,2,0,0,0,0,0,16340
+Javi Guerra,Valencia,Real Madrid,2026-11-07,La Liga,home,81,0,0,2,0,0,0,0,0,16340
 Jesús Vázquez,Valencia,Real Madrid,2026-11-07,La Liga,home,9,0,0,0,0,0,0,0,0,189804
 José Gayà,Valencia,Real Madrid,2026-11-07,La Liga,home,78,0,0,2,0,1,0,0,1,178747
 Justin de Haas,Valencia,Real Madrid,2026-11-07,La Liga,home,45,0,0,3,1,0,0,0,0,282086
@@ -64514,7 +64546,7 @@ Dani Raba,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,68,0,0,3,3,1,0,0,0,253
 Filip Ugrinic,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,22,0,0,1,0,0,0,0,0,248681
 Guido Rodríguez,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,82,0,0,3,2,1,0,0,0,212185
 Hugo Duro,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,8,0,0,0,0,0,0,0,0,267477
-Javier Guerra,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,82,0,1,3,2,1,0,1,0,16340
+Javi Guerra,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,82,0,1,3,2,1,0,1,0,16340
 Luis Rioja,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,90,0,0,0,1,0,0,0,0,264177
 Mouctar Diakhaby,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,18,0,0,0,0,0,0,0,0,241117
 Pablo Maffeo,Valencia,Rayo Vallecano,2026-11-21,La Liga,away,90,0,0,1,3,0,0,0,0,222661
@@ -64609,7 +64641,7 @@ Julen Agirrezabala,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,90,0,0
 Matteo Prati,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,90,0,0,2,0,0,0,0,0,107960
 Pablo García,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,15,0,0,0,0,0,0,0,0,399278
 Pablo Ramon,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,90,0,0,0,0,1,0,0,0,282672
-Pedro Felipe ,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,90,0,0,1,0,0,0,0,0,361455
+Pedro Felipe,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,90,0,0,1,0,0,0,0,0,361455
 Sergio Canales,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,75,1,0,2,1,4,2,0,0,125383
 Yassir Zabiri,Racing Santander,Real Sociedad,2026-11-22,La Liga,home,85,2,0,0,2,4,3,0,0,390389
 Aihen Muñoz,Real Sociedad,Racing Santander,2026-11-22,La Liga,away,5,0,0,0,0,0,0,0,0,283891
@@ -64703,7 +64735,7 @@ Julen Agirrezabala,Racing Santander,Levante,2026-11-27,La Liga,away,90,0,0,0,2,0
 Matteo Prati,Racing Santander,Levante,2026-11-27,La Liga,away,60,0,0,2,1,0,0,0,0,107960
 Pablo García,Racing Santander,Levante,2026-11-27,La Liga,away,30,2,0,1,0,2,2,0,0,399278
 Pablo Ramon,Racing Santander,Levante,2026-11-27,La Liga,away,90,0,0,1,2,1,0,0,0,282672
-Pedro Felipe ,Racing Santander,Levante,2026-11-27,La Liga,away,60,0,0,0,0,0,0,1,0,361455
+Pedro Felipe,Racing Santander,Levante,2026-11-27,La Liga,away,60,0,0,0,0,0,0,1,0,361455
 Sergio Canales,Racing Santander,Levante,2026-11-27,La Liga,away,60,0,0,1,3,0,0,0,0,125383
 Yassir Zabiri,Racing Santander,Levante,2026-11-27,La Liga,away,89,1,0,0,1,6,3,0,0,390389
 Abde Rebbach,Alavés,Real Madrid,2026-11-28,La Liga,away,63,0,0,2,0,0,0,0,0,345991
@@ -64936,7 +64968,7 @@ Dani Raba,Valencia,Osasuna,2026-11-29,La Liga,home,67,0,0,1,1,2,0,0,0,253763
 David Otorbi,Valencia,Osasuna,2026-11-29,La Liga,home,23,0,1,1,0,1,0,0,0,377768
 Guido Rodríguez,Valencia,Osasuna,2026-11-29,La Liga,home,67,0,0,1,3,0,0,1,0,212185
 Hugo Duro,Valencia,Osasuna,2026-11-29,La Liga,home,23,1,0,0,1,1,1,0,0,267477
-Javier Guerra,Valencia,Osasuna,2026-11-29,La Liga,home,90,0,0,0,2,1,0,0,0,16340
+Javi Guerra,Valencia,Osasuna,2026-11-29,La Liga,home,90,0,0,0,2,1,0,0,0,16340
 José Gayà,Valencia,Osasuna,2026-11-29,La Liga,home,90,0,0,0,4,0,0,0,0,178747
 Luis Rioja,Valencia,Osasuna,2026-11-29,La Liga,home,57,0,0,0,0,0,0,1,0,264177
 Pepelu,Valencia,Osasuna,2026-11-29,La Liga,home,90,0,0,1,1,3,0,0,0,231603
@@ -65158,7 +65190,7 @@ Juan Carlos Arana,Racing Santander,Deportivo,2026-12-05,La Liga,home,1,0,0,0,0,0
 Julen Agirrezabala,Racing Santander,Deportivo,2026-12-05,La Liga,home,90,0,0,0,0,0,0,0,0,323970
 Matteo Prati,Racing Santander,Deportivo,2026-12-05,La Liga,home,58,0,0,1,0,1,0,0,0,107960
 Pablo Ramon,Racing Santander,Deportivo,2026-12-05,La Liga,home,58,0,0,0,1,2,1,0,0,282672
-Pedro Felipe ,Racing Santander,Deportivo,2026-12-05,La Liga,home,90,0,0,1,0,0,0,0,0,361455
+Pedro Felipe,Racing Santander,Deportivo,2026-12-05,La Liga,home,90,0,0,1,0,0,0,0,0,361455
 Sergio Canales,Racing Santander,Deportivo,2026-12-05,La Liga,home,90,1,0,2,1,5,1,0,0,125383
 Yassir Zabiri,Racing Santander,Deportivo,2026-12-05,La Liga,home,90,0,0,1,0,5,1,0,0,390389
 Adrià Pedrosa,Rayo Vallecano,Levante,2026-12-05,La Liga,home,90,0,0,0,1,0,0,0,0,277292
@@ -65323,7 +65355,7 @@ César Tárrega,Valencia,Getafe,2026-12-06,La Liga,away,90,0,0,3,1,0,0,0,0,33055
 Dimitri Foulquier,Valencia,Getafe,2026-12-06,La Liga,away,7,0,0,0,0,0,0,0,0,157739
 Filip Ugrinic,Valencia,Getafe,2026-12-06,La Liga,away,75,0,0,0,2,0,0,0,0,248681
 Hugo Duro,Valencia,Getafe,2026-12-06,La Liga,away,7,0,0,0,0,1,0,0,0,267477
-Javier Guerra,Valencia,Getafe,2026-12-06,La Liga,away,90,0,2,0,1,0,0,0,0,16340
+Javi Guerra,Valencia,Getafe,2026-12-06,La Liga,away,90,0,2,0,1,0,0,0,0,16340
 José Gayà,Valencia,Getafe,2026-12-06,La Liga,away,90,0,0,0,1,0,0,0,0,178747
 Luis Rioja,Valencia,Getafe,2026-12-06,La Liga,away,9,0,0,0,0,0,0,0,0,264177
 Pablo Maffeo,Valencia,Getafe,2026-12-06,La Liga,away,83,0,0,3,1,0,0,0,0,222661
@@ -65505,7 +65537,7 @@ Jeanuël Belocian,Racing Santander,Real Betis,2026-12-12,La Liga,away,4,0,0,0,0,
 Jorge Salinas,Racing Santander,Real Betis,2026-12-12,La Liga,away,90,0,0,0,0,0,0,0,0,178237
 Julen Agirrezabala,Racing Santander,Real Betis,2026-12-12,La Liga,away,90,0,0,0,0,0,0,0,0,323970
 Matteo Prati,Racing Santander,Real Betis,2026-12-12,La Liga,away,90,0,0,0,0,0,0,0,0,107960
-Pedro Felipe ,Racing Santander,Real Betis,2026-12-12,La Liga,away,90,0,0,1,0,0,0,0,0,361455
+Pedro Felipe,Racing Santander,Real Betis,2026-12-12,La Liga,away,90,0,0,1,0,0,0,0,0,361455
 Sergio Canales,Racing Santander,Real Betis,2026-12-12,La Liga,away,77,0,0,0,1,1,0,0,0,125383
 Yassir Zabiri,Racing Santander,Real Betis,2026-12-12,La Liga,away,90,1,0,1,1,5,4,0,0,390389
 Íñigo Sainz,Racing Santander,Real Betis,2026-12-12,La Liga,away,1,0,0,0,1,0,0,0,0,279699
@@ -65675,7 +65707,7 @@ Dani Raba,Valencia,Atlético Madrid,2026-12-13,La Liga,away,7,0,0,1,0,0,0,0,0,25
 Filip Ugrinic,Valencia,Atlético Madrid,2026-12-13,La Liga,away,74,0,0,1,0,0,0,0,0,248681
 Guido Rodríguez,Valencia,Atlético Madrid,2026-12-13,La Liga,away,90,0,0,1,3,0,0,1,0,212185
 Hugo Duro,Valencia,Atlético Madrid,2026-12-13,La Liga,away,22,0,0,1,0,0,0,0,1,267477
-Javier Guerra,Valencia,Atlético Madrid,2026-12-13,La Liga,away,64,0,0,2,5,1,0,0,0,16340
+Javi Guerra,Valencia,Atlético Madrid,2026-12-13,La Liga,away,64,0,0,2,5,1,0,0,0,16340
 José Gayà,Valencia,Atlético Madrid,2026-12-13,La Liga,away,90,0,0,1,1,0,0,0,0,178747
 Luis Rioja,Valencia,Atlético Madrid,2026-12-13,La Liga,away,74,0,1,2,0,0,0,0,0,264177
 Pablo Maffeo,Valencia,Atlético Madrid,2026-12-13,La Liga,away,16,0,0,0,0,0,0,0,0,222661
@@ -78591,6 +78623,99 @@ Josh Scowen,Wycombe Wanderers,Mansfield Town,2026-12-12,League One,away,90,0,0,2
 Malik Mothersille,Wycombe Wanderers,Mansfield Town,2026-12-12,League One,away,78,1,0,0,0,1,1,0,0,332021
 Silko Thomas,Wycombe Wanderers,Mansfield Town,2026-12-12,League One,away,28,0,0,2,2,0,0,0,0,325539
 Steve Cook,Wycombe Wanderers,Mansfield Town,2026-12-12,League One,away,90,0,0,1,0,0,0,0,0,43187
+Ben Touré,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,78,1,0,0,1,2,1,0,0,362491
+Cameron McGeehan,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,2,0,2,1,0,0,199824
+Cieran Slicker,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,0,1,0,0,0,0,298520
+Clayton Taylor,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,12,0,0,0,0,2,0,0,0,336928
+Connor O'Riordan,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,1,0,0,0,0,0,324687
+Isaac Smith,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,2,0,0,0,1,0,328491
+Jubril Adesope Okedina,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,1,1,0,0,1,0,284030
+Luca Connell,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,12,0,0,0,0,0,0,0,0,284355
+Luke Alker,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,73,0,0,1,1,2,0,0,0,389683
+Mackenzie Kirk,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,12,0,0,0,0,1,0,0,0,325134
+Patrick Kelly,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,0,0,2,0,0,0,20016
+Reyes Cleary,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,17,0,0,0,0,0,0,0,0,332529
+Rylan Brownlie,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,78,0,0,2,1,3,0,0,0,374095
+Sam Gale,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,90,0,0,0,1,0,0,0,0,331062
+Vimal Yoganathan,Barnsley,Milton Keynes Dons,2026-12-15,League One,home,78,0,1,0,1,5,0,0,0,367458
+Alfie May,Doncaster Rovers,Oxford United,2026-12-15,League One,home,78,0,0,0,0,1,0,0,0,251432
+Brandon Hanlan,Doncaster Rovers,Oxford United,2026-12-15,League One,home,79,0,0,2,3,1,1,0,0,241085
+Jack Senior,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,1,0,0,1,2,1,0,0,221992
+James Collins,Doncaster Rovers,Oxford United,2026-12-15,League One,home,11,0,0,0,0,0,0,0,0,5527
+James Husband,Doncaster Rovers,Oxford United,2026-12-15,League One,home,88,0,0,3,2,5,1,1,0,153078
+Jamie Sterry,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,0,0,1,0,1,0,1,0,218567
+Jordan Thomas,Doncaster Rovers,Oxford United,2026-12-15,League One,home,25,0,1,1,1,1,0,0,0,167865
+Leon Ayinde,Doncaster Rovers,Oxford United,2026-12-15,League One,home,12,0,0,0,0,0,0,0,0,367504
+Matty Pearson,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,0,0,1,1,0,0,1,0,169615
+Neill Byrne,Doncaster Rovers,Oxford United,2026-12-15,League One,home,2,0,0,0,0,0,0,0,0,164088
+Owen Bailey,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,0,0,0,1,4,1,0,0,263123
+Robbie Gotts,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,0,0,1,2,0,0,0,0,284070
+Sean Grehan,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,0,0,2,0,0,0,0,0,321899
+Tommi O'Reilly,Doncaster Rovers,Oxford United,2026-12-15,League One,home,65,0,0,1,2,1,0,1,0,326244
+Tommy Simkin,Doncaster Rovers,Oxford United,2026-12-15,League One,home,90,0,0,0,0,0,0,0,0,366485
+Aaron Collins,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,90,0,0,0,2,2,0,0,0,212351
+Alex Gilbey,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,83,0,0,0,1,0,0,0,0,175003
+Ben Wiles,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,90,0,0,0,1,0,0,0,0,260289
+Callum Paterson,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,90,0,0,1,1,0,0,0,0,176834
+Charlie Goode,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,90,0,0,2,0,2,0,0,0,223588
+Cohen Bramall,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,45,0,0,0,0,0,0,0,0,259479
+Curtis Nelson,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,45,0,0,0,0,0,0,0,0,147130
+Daniel Barlaser,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,7,0,0,0,0,0,0,0,0,194129
+Elijah Campbell,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,45,0,0,1,0,0,0,0,0,328017
+Gethin Jones,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,30,0,0,0,1,0,0,0,0,214546
+Ibrahim Fullah,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,21,0,0,0,0,2,0,0,0,403300
+Jack Sanders,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,69,1,0,1,1,1,1,1,0,306823
+Marvin Ekpiteta,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,45,0,0,2,1,0,0,1,0,270591
+Ryan Barnett,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,60,0,0,1,0,1,1,0,0,251076
+Ryan Wintle,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,90,0,1,0,0,1,0,0,0,223831
+William Dennis,Milton Keynes Dons,Barnsley,2026-12-15,League One,away,90,0,0,0,1,0,0,0,0,291269
+Conor Grant,Notts County,Peterborough United,2026-12-15,League One,away,90,2,1,1,4,2,2,0,0,116200
+Dean Campbell,Notts County,Peterborough United,2026-12-15,League One,away,15,0,0,0,0,1,0,0,0,190529
+Hindolo Mustapha,Notts County,Peterborough United,2026-12-15,League One,away,23,0,0,0,0,1,1,0,0,371700
+Ishé Samuels-Smith,Notts County,Peterborough United,2026-12-15,League One,away,90,0,0,0,0,0,0,0,0,349102
+Jack Evans,Notts County,Peterborough United,2026-12-15,League One,away,14,0,0,0,0,0,0,0,0,158188
+Jacob Bedeau,Notts County,Peterborough United,2026-12-15,League One,away,90,0,0,0,1,1,0,0,0,241450
+James Belshaw,Notts County,Peterborough United,2026-12-15,League One,away,90,0,1,0,0,0,0,0,0,131819
+James Gibbons,Notts County,Peterborough United,2026-12-15,League One,away,90,0,0,1,0,1,0,0,0,241041
+Lee Ndlovu,Notts County,Peterborough United,2026-12-15,League One,away,14,0,0,0,0,0,0,0,0,233982
+Lucas Ness,Notts County,Peterborough United,2026-12-15,League One,away,90,1,0,2,0,1,1,0,0,330601
+Luka Smyth,Notts County,Peterborough United,2026-12-15,League One,away,76,0,1,2,0,3,0,0,0,346474
+Max Sanders,Notts County,Peterborough United,2026-12-15,League One,away,75,0,0,2,1,1,0,0,0,251626
+Maziar Kouhyar,Notts County,Peterborough United,2026-12-15,League One,away,23,1,0,1,0,1,1,1,0,234128
+Nicholas Tsaroulla,Notts County,Peterborough United,2026-12-15,League One,away,67,0,0,0,0,3,2,0,0,264269
+Rory Finneran,Notts County,Peterborough United,2026-12-15,League One,away,67,0,1,1,2,0,0,1,0,377956
+Scott Robertson,Notts County,Peterborough United,2026-12-15,League One,away,76,0,0,0,1,1,0,0,0,271178
+Aidomo Emakhu,Oxford United,Doncaster Rovers,2026-12-15,League One,away,70,0,0,3,1,2,1,1,0,320328
+Brodie Spencer,Oxford United,Doncaster Rovers,2026-12-15,League One,away,74,0,0,1,2,0,0,1,0,341407
+Cameron Brannagan,Oxford United,Doncaster Rovers,2026-12-15,League One,away,90,0,0,0,1,2,0,0,0,196686
+Ciaron Brown,Oxford United,Doncaster Rovers,2026-12-15,League One,away,90,0,0,0,0,0,0,0,0,269461
+Gatlin O'Donkor,Oxford United,Doncaster Rovers,2026-12-15,League One,away,65,0,0,3,1,1,0,1,0,311183
+Greg Leigh,Oxford United,Doncaster Rovers,2026-12-15,League One,away,16,0,0,0,0,1,0,0,0,179466
+Jamie Cumming,Oxford United,Doncaster Rovers,2026-12-15,League One,away,90,0,0,0,0,0,0,0,0,246933
+Kai Andrews,Oxford United,Doncaster Rovers,2026-12-15,League One,away,65,0,0,0,1,1,1,0,0,367694
+Louie Sibley,Oxford United,Doncaster Rovers,2026-12-15,League One,away,90,0,0,1,1,1,0,0,0,276899
+Luka Lynch,Oxford United,Doncaster Rovers,2026-12-15,League One,away,70,0,0,2,2,3,1,0,0,380307
+Mark Harris,Oxford United,Doncaster Rovers,2026-12-15,League One,away,25,0,0,0,0,0,0,0,0,68601
+Mo Missanga,Oxford United,Doncaster Rovers,2026-12-15,League One,away,20,0,0,0,1,2,1,0,0,418444
+Peter Kioso,Oxford United,Doncaster Rovers,2026-12-15,League One,away,90,0,0,1,0,1,0,0,0,277039
+Sam Long,Oxford United,Doncaster Rovers,2026-12-15,League One,away,90,0,0,2,1,1,1,1,0,18973
+Se-Jin Jeon,Oxford United,Doncaster Rovers,2026-12-15,League One,away,20,0,0,0,1,1,0,0,0,270477
+Tyler Goodrham,Oxford United,Doncaster Rovers,2026-12-15,League One,away,25,0,0,1,0,0,0,1,0,293339
+Alex Bass,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,0,0,0,0,0,0,207804
+Ben Woods,Peterborough United,Notts County,2026-12-15,League One,home,45,1,0,1,0,1,1,0,0,357243
+Bolu Shofowoke,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,0,1,0,0,0,0,403191
+Brandon Khela,Peterborough United,Notts County,2026-12-15,League One,home,33,0,0,0,0,0,0,0,0,336358
+Chris Conn-Clarke,Peterborough United,Notts County,2026-12-15,League One,home,45,0,0,0,2,0,0,0,0,309689
+Declan Frith,Peterborough United,Notts County,2026-12-15,League One,home,45,0,0,1,1,0,0,0,0,325538
+Evan Weir,Peterborough United,Notts County,2026-12-15,League One,home,57,0,0,1,0,0,0,0,0,378639
+Harrison Jones,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,2,1,1,1,0,0,381475
+Harry Ashfield,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,2,1,2,0,1,0,374147
+Harry Leonard,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,1,1,1,1,0,0,345631
+James Dornelly,Peterborough United,Notts County,2026-12-15,League One,home,45,0,0,0,0,0,0,0,0,369491
+Josh Feeney,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,0,0,0,0,0,0,318358
+Lucca Mendonça,Peterborough United,Notts County,2026-12-15,League One,home,90,0,0,2,2,0,0,0,0,395774
+Owura Edwards,Peterborough United,Notts County,2026-12-15,League One,home,45,0,0,0,1,0,0,0,0,306855
+Vernon Masara,Peterborough United,Notts County,2026-12-15,League One,home,45,0,1,0,0,0,0,0,0,390067
 Alex Henderson,Accrington Stanley,Colchester United,2026-08-15,League Two,home,4,0,0,1,0,0,0,0,0,300005
 Charlie Caton,Accrington Stanley,Colchester United,2026-08-15,League Two,home,90,2,0,1,0,7,5,0,0,299994
 Cole Stockton,Accrington Stanley,Colchester United,2026-08-15,League Two,home,16,0,0,0,1,1,0,0,0,169896
@@ -79047,7 +79172,7 @@ Jonathan Russell,Crawley Town,Rochdale,2026-08-22,League Two,away,62,0,0,3,2,0,0
 Jude Arthurs,Crawley Town,Rochdale,2026-08-22,League Two,away,90,0,0,1,0,3,0,1,0,308409
 Kai Jennings,Crawley Town,Rochdale,2026-08-22,League Two,away,88,0,0,0,1,1,0,0,0,369507
 Klaudio Krasniqi,Crawley Town,Rochdale,2026-08-22,League Two,away,2,0,0,1,0,0,0,0,0,407009
-Lewis Richardson,Crawley Town,Rochdale,2026-08-22,League Two,away,28,0,0,0,1,0,0,0,0,127003
+Lewis Richards,Crawley Town,Rochdale,2026-08-22,League Two,away,28,0,0,0,1,0,0,0,0,127003
 Louie Watson,Crawley Town,Rochdale,2026-08-22,League Two,away,90,1,0,2,1,3,1,1,0,243547
 Nicholas Michalski,Crawley Town,Rochdale,2026-08-22,League Two,away,90,0,0,0,0,0,0,0,0,372021
 Oluwalopemiwa Aderoju,Crawley Town,Rochdale,2026-08-22,League Two,away,90,1,0,3,3,1,1,0,0,380315
@@ -79407,7 +79532,7 @@ Gianmarco Di Biase,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,11,0,0
 Jonathan Russell,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,79,0,0,1,3,2,0,0,0,291432
 Jude Arthurs,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,90,0,0,0,2,1,1,0,0,308409
 Klaudio Krasniqi,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,56,0,0,1,1,2,0,1,0,407009
-Lewis Richardson,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,11,0,0,0,0,0,0,0,0,127003
+Lewis Richards,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,11,0,0,0,0,0,0,0,0,127003
 Louie Watson,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,90,0,0,1,2,0,0,1,0,243547
 Nicholas Michalski,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,90,0,0,0,0,0,0,0,0,372021
 Oluwalopemiwa Aderoju,Crawley Town,Bristol Rovers,2026-08-29,League Two,home,90,0,0,0,3,0,0,0,0,380315
@@ -81772,7 +81897,7 @@ Jonathan Russell,Crawley Town,Chesterfield,2026-10-10,League Two,home,15,0,0,1,0
 Jude Arthurs,Crawley Town,Chesterfield,2026-10-10,League Two,home,90,0,0,0,1,1,0,0,0,308409
 Kai Jennings,Crawley Town,Chesterfield,2026-10-10,League Two,home,90,0,0,2,2,1,0,1,0,369507
 Kellan Gordon,Crawley Town,Chesterfield,2026-10-10,League Two,home,15,0,0,0,1,0,0,0,0,243413
-Lewis Richardson,Crawley Town,Chesterfield,2026-10-10,League Two,home,75,0,0,0,2,1,0,0,0,127003
+Lewis Richards,Crawley Town,Chesterfield,2026-10-10,League Two,home,75,0,0,0,2,1,0,0,0,127003
 Nathan Tinsdale,Crawley Town,Chesterfield,2026-10-10,League Two,home,50,0,0,2,0,1,0,0,0,379270
 Osman Kamara,Crawley Town,Chesterfield,2026-10-10,League Two,home,31,0,0,0,1,0,0,0,0,248020
 Priestley Farquharson,Crawley Town,Chesterfield,2026-10-10,League Two,home,90,0,0,0,1,0,0,0,0,285930
@@ -82123,7 +82248,7 @@ Jonathan Russell,Crawley Town,Salford City,2026-10-17,League Two,away,15,0,0,0,1
 Jude Arthurs,Crawley Town,Salford City,2026-10-17,League Two,away,90,0,0,1,1,2,1,0,0,308409
 Kai Jennings,Crawley Town,Salford City,2026-10-17,League Two,away,75,0,0,2,1,0,0,0,0,369507
 Kellan Gordon,Crawley Town,Salford City,2026-10-17,League Two,away,30,0,0,1,0,0,0,0,0,243413
-Lewis Richardson,Crawley Town,Salford City,2026-10-17,League Two,away,60,0,0,0,1,0,0,0,0,127003
+Lewis Richards,Crawley Town,Salford City,2026-10-17,League Two,away,60,0,0,0,1,0,0,0,0,127003
 Louie Watson,Crawley Town,Salford City,2026-10-17,League Two,away,15,0,0,0,0,0,0,0,0,243547
 Nathan Tinsdale,Crawley Town,Salford City,2026-10-17,League Two,away,90,0,0,6,0,0,0,0,0,379270
 Osman Kamara,Crawley Town,Salford City,2026-10-17,League Two,away,30,0,0,0,1,0,0,0,0,248020
@@ -82488,7 +82613,7 @@ Jonathan Russell,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,90,0,0,
 Jude Arthurs,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,90,0,0,3,1,0,0,0,0,308409
 Kai Jennings,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,78,0,0,1,0,0,0,0,0,369507
 Kellan Gordon,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,20,0,0,0,0,0,0,0,0,243413
-Lewis Richardson,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,70,0,0,0,1,0,0,0,0,127003
+Lewis Richards,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,70,0,0,0,1,0,0,0,0,127003
 Louie Watson,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,12,0,1,0,0,0,0,0,0,243547
 Nathan Tinsdale,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,70,0,0,0,1,1,1,0,0,379270
 Oluwalopemiwa Aderoju,Crawley Town,Shrewsbury Town,2026-10-20,League Two,home,20,0,0,0,0,0,0,0,0,380315
@@ -82844,7 +82969,7 @@ Jonathan Russell,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,
 Jude Arthurs,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,2,1,3,0,0,0,308409
 Kai Jennings,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,1,0,0,0,1,0,369507
 Kellan Gordon,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,0,0,0,0,0,0,243413
-Lewis Richardson,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,0,0,0,0,0,0,127003
+Lewis Richards,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,0,0,0,0,0,0,127003
 Nathan Tinsdale,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,2,0,0,1,0,1,1,0,0,379270
 Oluwalopemiwa Aderoju,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,22,0,0,1,1,0,0,0,0,380315
 Priestley Farquharson,Crawley Town,Tranmere Rovers,2026-10-24,League Two,home,90,0,0,0,1,1,0,0,0,285930
@@ -83251,7 +83376,7 @@ Josh Flint,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,13,0,0,0,0,0,
 Jude Arthurs,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,90,0,0,0,2,2,1,0,0,308409
 Kai Jennings,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,38,0,0,2,1,1,0,1,0,369507
 Kellan Gordon,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,90,0,0,1,1,1,0,1,0,243413
-Lewis Richardson,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,90,0,0,0,0,0,0,0,0,127003
+Lewis Richards,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,90,0,0,0,0,0,0,0,0,127003
 Oluwalopemiwa Aderoju,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,52,0,0,5,0,0,0,0,0,380315
 Priestley Farquharson,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,90,0,0,3,1,0,0,0,0,285930
 Stephen Duke-McKenna,Crawley Town,Oldham Athletic,2026-10-31,League Two,away,70,0,0,1,1,2,0,0,0,268783
@@ -83921,7 +84046,7 @@ Josh Flint,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,90,0,0,0,0,0,0
 Jude Arthurs,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,90,0,0,2,0,1,0,1,0,308409
 Kai Jennings,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,90,1,0,5,1,1,1,0,0,369507
 Kellan Gordon,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,90,0,0,1,2,0,0,0,0,243413
-Lewis Richardson,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,15,0,0,0,0,0,0,0,0,127003
+Lewis Richards,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,15,0,0,0,0,0,0,0,0,127003
 Oluwalopemiwa Aderoju,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,90,1,0,5,0,4,2,0,0,380315
 Stephen Duke-McKenna,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,18,0,0,0,0,1,1,0,0,268783
 Vito Mannone,Crawley Town,Fleetwood Town,2026-11-21,League Two,home,90,0,0,0,1,0,0,0,0,85400
@@ -84196,7 +84321,7 @@ Jonathan Russell,Crawley Town,Barnet,2026-11-24,League Two,home,90,0,0,1,2,0,0,0
 Josh Flint,Crawley Town,Barnet,2026-11-24,League Two,home,90,0,0,1,0,0,0,0,0,283795
 Kai Jennings,Crawley Town,Barnet,2026-11-24,League Two,home,90,0,0,2,2,0,0,1,0,369507
 Kellan Gordon,Crawley Town,Barnet,2026-11-24,League Two,home,74,0,0,3,2,2,1,1,0,243413
-Lewis Richardson,Crawley Town,Barnet,2026-11-24,League Two,home,90,0,0,1,1,1,1,0,0,127003
+Lewis Richards,Crawley Town,Barnet,2026-11-24,League Two,home,90,0,0,1,1,1,1,0,0,127003
 Oluwalopemiwa Aderoju,Crawley Town,Barnet,2026-11-24,League Two,home,90,0,0,0,3,2,1,0,0,380315
 Osman Kamara,Crawley Town,Barnet,2026-11-24,League Two,home,16,0,0,1,1,0,0,0,0,248020
 Stephen Duke-McKenna,Crawley Town,Barnet,2026-11-24,League Two,home,31,0,0,1,1,0,0,0,0,268783
@@ -84330,7 +84455,7 @@ Josh Flint,Crawley Town,Exeter City,2026-11-28,League Two,away,90,0,0,0,0,1,0,0,
 Jude Arthurs,Crawley Town,Exeter City,2026-11-28,League Two,away,90,0,0,0,1,0,0,0,0,308409
 Kai Jennings,Crawley Town,Exeter City,2026-11-28,League Two,away,90,0,0,3,1,0,0,0,0,369507
 Kellan Gordon,Crawley Town,Exeter City,2026-11-28,League Two,away,43,0,0,0,0,0,0,0,0,243413
-Lewis Richardson,Crawley Town,Exeter City,2026-11-28,League Two,away,15,0,0,0,0,0,0,0,0,127003
+Lewis Richards,Crawley Town,Exeter City,2026-11-28,League Two,away,15,0,0,0,0,0,0,0,0,127003
 Nathan Tinsdale,Crawley Town,Exeter City,2026-11-28,League Two,away,15,0,0,0,0,0,0,0,0,379270
 Oluwalopemiwa Aderoju,Crawley Town,Exeter City,2026-11-28,League Two,away,75,0,0,3,1,0,0,0,0,380315
 Stephen Duke-McKenna,Crawley Town,Exeter City,2026-11-28,League Two,away,35,0,0,0,2,1,1,0,0,268783
@@ -84694,7 +84819,7 @@ Dylan Morgan,Crawley Town,Port Vale,2026-12-01,League Two,home,31,0,0,1,0,0,0,0,
 Josh Flint,Crawley Town,Port Vale,2026-12-01,League Two,home,90,0,0,0,2,1,0,0,0,283795
 Jude Arthurs,Crawley Town,Port Vale,2026-12-01,League Two,home,90,0,0,2,1,1,0,0,0,308409
 Kai Jennings,Crawley Town,Port Vale,2026-12-01,League Two,home,90,0,0,1,0,0,0,0,0,369507
-Lewis Richardson,Crawley Town,Port Vale,2026-12-01,League Two,home,3,0,0,0,0,0,0,0,0,127003
+Lewis Richards,Crawley Town,Port Vale,2026-12-01,League Two,home,3,0,0,0,0,0,0,0,0,127003
 Louie Watson,Crawley Town,Port Vale,2026-12-01,League Two,home,31,0,0,0,1,1,0,0,0,243547
 Nathan Tinsdale,Crawley Town,Port Vale,2026-12-01,League Two,home,59,0,0,0,0,0,0,0,0,379270
 Oluwalopemiwa Aderoju,Crawley Town,Port Vale,2026-12-01,League Two,home,59,0,0,0,0,0,0,0,0,380315
@@ -85349,6 +85474,36 @@ Oliver Banks,York City,Tranmere Rovers,2026-12-12,League Two,away,16,1,0,0,0,2,1
 Ollie Pearce,York City,Tranmere Rovers,2026-12-12,League Two,away,90,0,1,0,1,0,0,1,0,374666
 Ryan Fallowfield,York City,Tranmere Rovers,2026-12-12,League Two,away,74,0,0,0,0,0,0,0,0,240948
 Zak Johnson,York City,Tranmere Rovers,2026-12-12,League Two,away,90,0,0,2,0,0,0,0,0,329644
+Adrian Akande,Colchester United,Port Vale,2026-12-15,League Two,home,8,0,0,0,0,0,0,0,0,294341
+Ben Perry,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,1,4,0,0,0,0,366241
+Frankie Terry,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,0,1,0,0,0,0,323211
+Harry Anderson,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,2,3,0,0,0,0,208651
+Jack Payne,Colchester United,Port Vale,2026-12-15,League Two,home,90,1,0,1,1,2,1,0,0,128524
+Jack Tucker,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,0,0,1,0,0,0,266425
+Jaden Williams,Colchester United,Port Vale,2026-12-15,League Two,home,1,0,0,0,0,0,0,0,0,348267
+Kane Vincent-Young,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,1,0,1,1,1,0,0,214771
+Kien Connolly,Colchester United,Port Vale,2026-12-15,League Two,home,82,1,0,1,0,1,1,0,0,402711
+Milton Oni,Colchester United,Port Vale,2026-12-15,League Two,home,83,0,0,1,1,0,0,0,0,388538
+Moses Sesay,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,1,1,1,1,0,0,408883
+Rob Hunt,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,0,0,0,0,0,0,191342
+Teddy Bishop,Colchester United,Port Vale,2026-12-15,League Two,home,7,0,0,0,0,0,0,0,0,201358
+Thimothee Lo-Tutala,Colchester United,Port Vale,2026-12-15,League Two,home,90,0,0,0,0,0,0,0,0,328465
+Ben Garrity,Port Vale,Colchester United,2026-12-15,League Two,away,16,0,0,2,0,0,0,0,0,302490
+Cameron Humphreys,Port Vale,Colchester United,2026-12-15,League Two,away,90,0,0,1,1,0,0,0,0,183326
+Connor Hall,Port Vale,Colchester United,2026-12-15,League Two,away,90,0,0,0,1,0,0,0,0,291105
+George Byers,Port Vale,Colchester United,2026-12-15,League Two,away,74,0,0,0,0,4,1,0,0,207593
+George Hall,Port Vale,Colchester United,2026-12-15,League Two,away,90,0,1,1,1,2,0,0,0,213542
+Jaheim Headley,Port Vale,Colchester United,2026-12-15,League Two,away,90,0,0,4,1,2,0,0,0,306288
+Jasper Moon,Port Vale,Colchester United,2026-12-15,League Two,away,70,0,0,0,1,1,0,0,0,279764
+Jordan Lawrence-Gabriel,Port Vale,Colchester United,2026-12-15,League Two,away,75,0,0,1,1,1,0,0,0,296396
+Keyrol Figueroa,Port Vale,Colchester United,2026-12-15,League Two,away,15,0,0,0,0,1,0,0,0,371434
+Kyle Dempsey,Port Vale,Colchester United,2026-12-15,League Two,away,90,0,0,1,0,1,1,0,0,198823
+Liam Gordon,Port Vale,Colchester United,2026-12-15,League Two,away,20,0,0,0,0,0,0,0,0,191340
+Maleace Asamoah,Port Vale,Colchester United,2026-12-15,League Two,away,15,1,0,1,0,1,1,1,0,366322
+Marko Marosi,Port Vale,Colchester United,2026-12-15,League Two,away,90,0,0,0,0,0,0,0,0,191579
+Oliver Lynch,Port Vale,Colchester United,2026-12-15,League Two,away,75,0,0,1,0,0,0,0,0,408330
+Onel Hernández,Port Vale,Colchester United,2026-12-15,League Two,away,82,0,0,0,1,2,0,0,0,152754
+Rhys Walters,Port Vale,Colchester United,2026-12-15,League Two,away,8,0,0,0,0,0,0,0,0,352823
 Armando Escobar,Atlante,Necaxa,2026-07-17,Liga MX,away,63,0,0,2,0,0,0,0,0,240148
 Axl Padilla,Atlante,Necaxa,2026-07-17,Liga MX,away,8,0,0,0,0,0,0,0,0,422076
 Eduardo Tercero,Atlante,Necaxa,2026-07-17,Liga MX,away,82,0,0,1,0,0,0,0,0,259939
@@ -85357,9 +85512,9 @@ Jairon Charcopa,Atlante,Necaxa,2026-07-17,Liga MX,away,8,0,0,0,0,1,0,0,0,318091
 Jhojan Julio,Atlante,Necaxa,2026-07-17,Liga MX,away,90,0,0,1,2,1,0,0,0,252405
 José González,Atlante,Necaxa,2026-07-17,Liga MX,away,19,0,0,1,1,0,0,0,0,325152
 Leonardo Mejía,Atlante,Necaxa,2026-07-17,Liga MX,away,19,0,0,1,0,1,0,0,0,422086
+Lucho Sánchez,Atlante,Necaxa,2026-07-17,Liga MX,away,90,0,0,0,1,1,0,0,0,229362
 Luis Calzadilla,Atlante,Necaxa,2026-07-17,Liga MX,away,71,0,1,1,2,2,1,0,0,292066
 Luis Puente,Atlante,Necaxa,2026-07-17,Liga MX,away,82,0,0,1,0,3,1,0,0,297285
-Luis Sánchez,Atlante,Necaxa,2026-07-17,Liga MX,away,90,0,0,0,1,1,0,0,0,229362
 Martín Fernández,Atlante,Necaxa,2026-07-17,Liga MX,away,90,0,0,4,0,0,0,0,0,288736
 Nicolás Carrera,Atlante,Necaxa,2026-07-17,Liga MX,away,90,0,0,3,0,0,0,1,0,297375
 Walter Clar,Atlante,Necaxa,2026-07-17,Liga MX,away,27,0,0,0,0,0,0,0,0,188034
@@ -85711,9 +85866,9 @@ Javier Ibarra,Atlante,América,2026-07-25,Liga MX,home,15,0,0,0,3,0,0,0,0,228360
 Jhojan Julio,Atlante,América,2026-07-25,Liga MX,home,90,0,1,3,0,0,0,0,0,252405
 José González,Atlante,América,2026-07-25,Liga MX,home,4,0,0,0,0,1,0,0,0,325152
 Leonardo Mejía,Atlante,América,2026-07-25,Liga MX,home,15,0,0,0,0,0,0,0,0,422086
+Lucho Sánchez,Atlante,América,2026-07-25,Liga MX,home,90,0,0,1,2,0,0,0,0,229362
 Luis Calzadilla,Atlante,América,2026-07-25,Liga MX,home,86,0,0,1,2,1,1,0,0,292066
 Luis Puente,Atlante,América,2026-07-25,Liga MX,home,90,0,0,4,2,3,2,0,0,297285
-Luis Sánchez,Atlante,América,2026-07-25,Liga MX,home,90,0,0,1,2,0,0,0,0,229362
 Martín Fernández,Atlante,América,2026-07-25,Liga MX,home,75,0,0,1,1,0,0,0,0,288736
 Nicolás Carrera,Atlante,América,2026-07-25,Liga MX,home,75,0,0,2,0,0,0,0,0,297375
 Santiago Naelson Garcia Altamirano,Atlante,América,2026-07-25,Liga MX,home,15,0,0,1,0,0,0,0,0,3109382
@@ -86054,9 +86209,9 @@ Eugenio Pizzuto,Atlante,Cruz Azul,2026-08-02,Liga MX,away,68,0,0,0,1,0,0,0,0,297
 Jhojan Julio,Atlante,Cruz Azul,2026-08-02,Liga MX,away,90,1,1,2,1,3,2,0,0,252405
 José González,Atlante,Cruz Azul,2026-08-02,Liga MX,away,32,0,0,2,1,0,0,0,0,325152
 Leonardo Mejía,Atlante,Cruz Azul,2026-08-02,Liga MX,away,22,0,0,0,0,0,0,0,0,422086
+Lucho Sánchez,Atlante,Cruz Azul,2026-08-02,Liga MX,away,90,0,0,0,1,0,0,0,0,229362
 Luis Calzadilla,Atlante,Cruz Azul,2026-08-02,Liga MX,away,80,1,0,1,1,5,3,1,0,292066
 Luis Puente,Atlante,Cruz Azul,2026-08-02,Liga MX,away,58,1,0,0,2,1,1,0,0,297285
-Luis Sánchez,Atlante,Cruz Azul,2026-08-02,Liga MX,away,90,0,0,0,1,0,0,0,0,229362
 Martín Fernández,Atlante,Cruz Azul,2026-08-02,Liga MX,away,90,0,0,2,2,0,0,0,0,288736
 Nicolás Carrera,Atlante,Cruz Azul,2026-08-02,Liga MX,away,90,0,0,2,0,0,0,0,0,297375
 Walter Clar,Atlante,Cruz Azul,2026-08-02,Liga MX,away,10,0,0,0,0,1,1,0,0,188034
@@ -89564,9 +89719,9 @@ Eugenio Pizzuto,Atlante,Santos,2026-11-07,Liga MX,home,84,0,0,0,1,2,0,0,0,297283
 Jhojan Julio,Atlante,Santos,2026-11-07,Liga MX,home,90,0,0,1,3,1,0,0,0,252405
 Joaquín Moxica,Atlante,Santos,2026-11-07,Liga MX,home,33,0,0,0,0,1,0,0,0,371491
 José González,Atlante,Santos,2026-11-07,Liga MX,home,14,0,0,0,1,0,0,0,0,325152
+Lucho Sánchez,Atlante,Santos,2026-11-07,Liga MX,home,84,0,0,3,2,1,0,0,0,229362
 Luis Calzadilla,Atlante,Santos,2026-11-07,Liga MX,home,90,0,0,0,3,4,1,0,0,292066
 Luis Puente,Atlante,Santos,2026-11-07,Liga MX,home,6,0,0,2,0,1,0,0,0,297285
-Luis Sánchez,Atlante,Santos,2026-11-07,Liga MX,home,84,0,0,3,2,1,0,0,0,229362
 Martín Sarrafiore,Atlante,Santos,2026-11-07,Liga MX,home,90,0,0,3,0,5,2,0,0,250732
 Maximiliano García,Atlante,Santos,2026-11-07,Liga MX,home,6,0,0,0,0,0,0,0,0,126213
 Nicolás Carrera,Atlante,Santos,2026-11-07,Liga MX,home,90,0,0,1,0,2,1,0,0,297375
@@ -89881,9 +90036,9 @@ Jairon Charcopa,Atlante,Tijuana,2026-11-21,Liga MX,away,5,0,0,0,0,1,0,0,0,318091
 Jhojan Julio,Atlante,Tijuana,2026-11-21,Liga MX,away,85,0,0,3,2,0,0,0,0,252405
 Joaquín Moxica,Atlante,Tijuana,2026-11-21,Liga MX,away,34,0,0,0,0,0,0,0,0,371491
 José González,Atlante,Tijuana,2026-11-21,Liga MX,away,45,0,0,1,0,0,0,1,0,325152
+Lucho Sánchez,Atlante,Tijuana,2026-11-21,Liga MX,away,90,0,0,2,1,0,0,1,0,229362
 Luis Calzadilla,Atlante,Tijuana,2026-11-21,Liga MX,away,68,0,0,0,0,2,0,0,0,292066
 Luis Puente,Atlante,Tijuana,2026-11-21,Liga MX,away,56,0,0,1,3,3,2,0,0,297285
-Luis Sánchez,Atlante,Tijuana,2026-11-21,Liga MX,away,90,0,0,2,1,0,0,1,0,229362
 Martín Sarrafiore,Atlante,Tijuana,2026-11-21,Liga MX,away,90,0,0,6,2,3,1,1,0,250732
 Nicolás Carrera,Atlante,Tijuana,2026-11-21,Liga MX,away,90,0,0,2,0,0,0,0,0,297375
 Octavio Vásquez,Atlante,Tijuana,2026-11-21,Liga MX,away,22,0,0,0,0,0,0,0,0,3104377
@@ -122012,7 +122167,7 @@ Abdullah Al-Salem,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,18,0,0,0
 Ahmed Al-Kassar,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,171878
 Cameron Puertas,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,18,0,0,0,0,3,1,0,0,268987
 Christopher Bonsu Baah,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,79,0,0,2,2,1,0,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,90,0,0,2,0,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,90,0,0,2,0,0,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,90,0,0,1,1,2,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,90,0,0,2,0,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Shabab,2026-08-13,Saudi Pro League,away,90,1,1,0,2,2,1,0,0,233075
@@ -122340,7 +122495,7 @@ Abdullah Al-Salem,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,11,0,0,
 Ahmed Al-Kassar,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,171878
 Christopher Bonsu Baah,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,90,0,0,2,1,0,0,0,0,360279
 Eyad Houssa,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,12,0,0,0,0,2,1,0,0,411470
-Gastón Álvarez Suarez,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,90,0,0,0,0,2,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,90,0,0,0,0,2,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,70,0,0,1,0,0,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,90,0,0,2,2,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Ittihad,2026-08-21,Saudi Pro League,home,90,0,0,1,0,4,1,0,0,233075
@@ -122543,7 +122698,7 @@ Stephane Paul Keller,Al Ittihad,Al Hazem,2026-08-24,Saudi Pro League,home,45,0,0
 Steven Bergwijn,Al Ittihad,Al Hazem,2026-08-24,Saudi Pro League,home,84,3,0,0,1,3,3,0,0,207542
 Youssef En-Nesyri,Al Ittihad,Al Hazem,2026-08-24,Saudi Pro League,home,59,0,0,0,0,2,1,0,0,242736
 Christopher Bonsu Baah,Al Qadsiah,Neom SC,2026-08-24,Saudi Pro League,away,90,0,0,2,4,0,0,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Neom SC,2026-08-24,Saudi Pro League,away,90,0,1,1,0,0,0,1,0,195753
+Gastón Álvarez,Al Qadsiah,Neom SC,2026-08-24,Saudi Pro League,away,90,0,1,1,0,0,0,1,0,195753
 Ibrahim Mahnashi,Al Qadsiah,Neom SC,2026-08-24,Saudi Pro League,away,14,0,0,0,0,1,0,0,0,288573
 Jehad Thakri,Al Qadsiah,Neom SC,2026-08-24,Saudi Pro League,away,76,0,0,0,0,0,0,0,0,371796
 Julian Weigl,Al Qadsiah,Neom SC,2026-08-24,Saudi Pro League,away,90,0,0,0,3,0,0,0,0,200192
@@ -123005,7 +123160,7 @@ Sultan Tanker,Al Hazem,Al Shabab,2026-08-30,Saudi Pro League,home,90,0,0,0,0,0,0
 Waleed Al Shanqiti,Al Hazem,Al Shabab,2026-08-30,Saudi Pro League,home,10,0,0,1,0,0,0,0,0,357634
 Christopher Bonsu Baah,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,79,0,0,2,0,0,0,0,0,360279
 Eyad Houssa,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,1,0,0,0,0,0,0,0,0,411470
-Gastón Álvarez Suarez,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,90,0,0,1,0,1,1,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,90,0,0,1,0,1,1,0,0,195753
 Ibrahim Mahnashi,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,90,0,0,1,0,1,0,0,0,288573
 Julian Weigl,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,90,0,0,2,1,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Faisaly,2026-08-30,Saudi Pro League,home,90,0,0,1,1,4,2,0,0,233075
@@ -123126,7 +123281,7 @@ Yazan Madani,Al Kholood,Al Fayha,2026-09-03,Saudi Pro League,away,1,0,0,0,0,0,0,
 Abdullah Al-Salem,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,5,0,0,0,0,0,0,0,0,286249
 Cameron Puertas,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,31,0,0,0,0,0,0,0,0,268987
 Christopher Bonsu Baah,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,85,0,0,0,0,0,0,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,90,0,0,0,0,0,0,1,0,371796
 Julian Weigl,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,90,0,0,0,0,0,0,1,0,200192
 Julián Quiñones,Al Qadsiah,Al Diriyah,2026-09-03,Saudi Pro League,away,90,1,0,0,0,0,0,0,0,233075
@@ -123496,7 +123651,7 @@ Steven Bergwijn,Al Ittihad,Al Fayha,2026-09-08,Saudi Pro League,home,45,0,0,0,0,
 Youssef En-Nesyri,Al Ittihad,Al Fayha,2026-09-08,Saudi Pro League,home,29,1,0,0,0,1,1,0,0,242736
 Abdulaziz Al-Aliwa,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,4,0,0,2,0,0,0,0,0,341460
 Christopher Bonsu Baah,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,90,0,1,2,4,0,0,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,90,0,0,1,1,0,0,1,0,195753
+Gastón Álvarez,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,90,0,0,1,1,0,0,1,0,195753
 Jehad Thakri,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,86,0,0,2,0,0,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,90,0,0,0,2,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Ahli,2026-09-08,Saudi Pro League,home,90,0,0,2,3,2,2,0,0,233075
@@ -123697,7 +123852,7 @@ Youssef En-Nesyri,Al Ittihad,Al Faisaly,2026-09-11,Saudi Pro League,away,71,2,0,
 Abdulmalik Al Jaber,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,1,0,0,0,0,0,0,0,0,341471
 Christopher Bonsu Baah,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,90,0,1,2,0,1,0,0,0,360279
 Eyad Houssa,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,13,0,0,1,0,0,0,0,0,411470
-Gastón Álvarez Suarez,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,90,0,0,0,0,1,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,90,0,0,0,0,1,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,45,0,0,1,1,0,0,0,0,371796
 Julián Quiñones,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,90,1,0,1,0,2,1,0,0,233075
 Koen Casteels,Al Qadsiah,Al Ettifaq,2026-09-11,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,140079
@@ -123974,7 +124129,7 @@ Sami Al-Najei,Al Nassr,Al Diriyah,2026-10-09,Saudi Pro League,home,13,0,0,0,0,0,
 Samú Costa,Al Nassr,Al Diriyah,2026-10-09,Saudi Pro League,home,90,1,0,0,0,0,0,0,0,183466
 Ahmed Al Siyahi,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,15,0,0,1,0,0,0,0,0,418040
 Christopher Bonsu Baah,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,90,1,0,0,3,1,1,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
 Haitham Asiri,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,22,0,0,1,2,0,0,0,0,306690
 Jehad Thakri,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,75,0,0,0,0,1,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Kholood,2026-10-09,Saudi Pro League,away,90,0,0,1,1,0,0,0,0,200192
@@ -124259,7 +124414,7 @@ Abdullah Al-Salem,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,21,0,0,0,0,0,
 Ali Diabaté,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,27,0,0,0,0,0,0,0,0,417377
 Christopher Bonsu Baah,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,69,0,0,2,2,0,0,0,0,360279
 Eyad Houssa,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,6,0,0,1,0,0,0,0,0,411470
-Gastón Álvarez Suarez,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,90,0,0,0,1,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,90,0,0,0,1,0,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,90,0,0,2,0,0,0,0,0,371796
 Julian Weigl,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,90,0,0,2,0,0,0,1,0,200192
 Koen Casteels,Al Qadsiah,Abha,2026-10-16,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,140079
@@ -124522,7 +124677,7 @@ Samú Costa,Al Nassr,Neom SC,2026-10-20,Saudi Pro League,home,90,0,0,5,4,1,0,1,0
 Ângelo Gabriel,Al Nassr,Neom SC,2026-10-20,Saudi Pro League,home,71,0,1,0,1,2,0,0,0,309275
 Abdullah Al-Salem,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,57,0,0,0,0,1,0,0,0,286249
 Christopher Bonsu Baah,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,90,0,1,2,3,4,1,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,90,0,0,3,0,1,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,90,0,0,0,1,2,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Taawoun,2026-10-20,Saudi Pro League,away,90,0,0,1,0,4,2,0,0,233075
@@ -124755,7 +124910,7 @@ Sami Al-Najei,Al Nassr,Al Faisaly,2026-10-23,Saudi Pro League,away,10,0,0,0,0,0,
 Samú Costa,Al Nassr,Al Faisaly,2026-10-23,Saudi Pro League,away,66,0,0,2,1,1,1,1,0,183466
 Ângelo Gabriel,Al Nassr,Al Faisaly,2026-10-23,Saudi Pro League,away,24,1,0,0,0,1,1,0,0,309275
 Christopher Bonsu Baah,Al Qadsiah,Al Hilal,2026-10-23,Saudi Pro League,home,90,0,0,1,2,0,0,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Hilal,2026-10-23,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Hilal,2026-10-23,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Hilal,2026-10-23,Saudi Pro League,home,90,0,0,1,1,0,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Hilal,2026-10-23,Saudi Pro League,home,90,0,0,1,1,2,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Hilal,2026-10-23,Saudi Pro League,home,90,1,0,2,4,3,2,0,0,233075
@@ -124960,7 +125115,7 @@ Abdullah Al-Salem,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,63,1,0,0
 Abdulmalik Al Jaber,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,27,0,0,2,2,1,1,1,0,341471
 Ahmed Al Siyahi,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,8,0,0,0,0,0,0,0,0,418040
 Christopher Bonsu Baah,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,70,0,0,0,1,0,0,0,0,360279
-Gastón Álvarez Suarez,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,90,0,0,0,0,2,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,90,0,0,0,0,2,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,82,0,0,0,0,0,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,63,0,0,1,0,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Riyadh,2026-10-29,Saudi Pro League,away,90,1,2,0,1,7,3,0,0,233075
@@ -125350,7 +125505,7 @@ Sultan Al-Shehri,Al Kholood,Al Khaleej,2026-11-27,Saudi Pro League,home,2,0,0,0,
 Yaseen Al Zubaidi,Al Kholood,Al Khaleej,2026-11-27,Saudi Pro League,home,1,0,0,0,0,0,0,0,0,372852
 Abdullah Al-Salem,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,60,0,0,0,0,1,0,0,0,286249
 Ahmed Al Siyahi,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,1,0,0,0,0,0,0,0,0,418040
-Gastón Álvarez Suarez,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,90,0,0,2,2,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,90,0,0,2,2,0,0,0,0,195753
 Jehad Thakri,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,45,0,0,0,0,1,0,0,0,371796
 Julian Weigl,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,90,0,0,3,0,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Fayha,2026-11-27,Saudi Pro League,home,90,0,0,0,2,6,2,0,0,233075
@@ -125658,7 +125813,7 @@ Salem Al Najdi,Al Nassr,Al Qadsiah,2026-12-04,Saudi Pro League,home,3,0,0,0,0,0,
 Samú Costa,Al Nassr,Al Qadsiah,2026-12-04,Saudi Pro League,home,90,0,0,3,0,3,1,0,0,183466
 Ângelo Gabriel,Al Nassr,Al Qadsiah,2026-12-04,Saudi Pro League,home,76,0,0,1,1,2,0,0,0,309275
 Abdullah Al-Salem,Al Qadsiah,Al Nassr,2026-12-04,Saudi Pro League,away,25,0,0,0,0,1,0,0,0,286249
-Gastón Álvarez Suarez,Al Qadsiah,Al Nassr,2026-12-04,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Nassr,2026-12-04,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,195753
 Julian Weigl,Al Qadsiah,Al Nassr,2026-12-04,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,200192
 Julián Quiñones,Al Qadsiah,Al Nassr,2026-12-04,Saudi Pro League,away,90,0,0,1,3,2,0,1,0,233075
 Koen Casteels,Al Qadsiah,Al Nassr,2026-12-04,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,140079
@@ -125940,7 +126095,7 @@ Yaseen Al Zubaidi,Al Kholood,Al Hilal,2026-12-11,Saudi Pro League,home,2,0,0,1,0
 Abdulaziz Al-Aliwa,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,28,0,0,0,0,0,0,0,0,341460
 Abdullah Al-Salem,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,17,0,1,0,0,1,0,0,0,286249
 Eyad Houssa,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,1,0,0,0,0,0,0,0,0,411470
-Gastón Álvarez Suarez,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,90,0,0,0,2,0,0,0,0,195753
+Gastón Álvarez,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,90,0,0,0,2,0,0,0,0,195753
 Julian Weigl,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,90,0,0,2,1,1,1,1,0,200192
 Julián Quiñones,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,90,0,0,2,0,6,1,0,0,233075
 Koen Casteels,Al Qadsiah,Al Fateh,2026-12-11,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,140079
@@ -126040,6 +126195,68 @@ Mohannad Abu Taha,Neom SC,Al Taawoun,2026-12-12,Saudi Pro League,home,90,0,0,2,1
 Nathan Zeze,Neom SC,Al Taawoun,2026-12-12,Saudi Pro League,home,90,0,0,0,2,0,0,0,0,356293
 Saïd Benrahma,Neom SC,Al Taawoun,2026-12-12,Saudi Pro League,home,85,0,0,1,0,3,2,0,0,194543
 Valentin Vada,Neom SC,Al Taawoun,2026-12-12,Saudi Pro League,home,90,0,0,0,0,1,0,0,0,211667
+Eduard Spertsyan,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,0,0,2,1,3,0,1,0,307806
+Feras Al-Brikan,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,16,0,0,0,1,0,0,0,0,283331
+Francisco Trincão,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,74,0,0,1,0,3,3,0,0,274159
+Galeno,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,1,0,2,1,4,2,0,0,259732
+Ivan Toney,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,1,0,4,0,6,3,1,0,180639
+Matheus Gonçalves,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,1,0,1,0,6,3,0,0,334379
+Merih Demiral,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,0,0,2,0,0,0,1,0,267178
+Mohammed Sulaiman,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,22,0,0,0,0,0,0,0,0,341463
+Naif Masoud,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,68,0,0,1,2,0,0,1,0,357059
+Roger Ibañez,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,68,0,0,0,0,1,0,0,0,259835
+Saad Balobaid,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,11,0,0,0,0,0,0,0,0,307639
+Saeed Baattia,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,0,0,0,0,1,0,0,0,367948
+Waheb Saleh,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,22,0,0,0,0,2,1,0,0,371797
+Zakaria Al Hawsawi,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,79,0,1,1,0,1,0,0,0,349151
+Édouard Mendy,Al Ahli,Al Ettifaq,2026-12-15,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,238362
+Abdoulaye Kanté,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,0,0,1,2,1,0,0,0,232681
+Abdulelah Hawsawi,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,11,0,0,0,1,0,0,0,0,367728
+Abdullah Khateeb,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,278536
+Bersant Celina,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,215152
+Jack Hendry,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,1,0,0,0,1,1,1,0,207454
+Khalid Al-Ghannam,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,69,0,0,1,1,1,0,0,0,288570
+Marek Rodák,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,0,0,0,0,0,0,1,0,194970
+Ondrej Duda,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,79,0,0,0,2,2,1,0,0,206072
+Pedro Henrique,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,202485
+Radhi Al-Otaibi,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,64,0,0,0,0,0,0,0,0,367517
+Sultan Ali Harun,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,21,0,0,1,1,0,0,0,0,417994
+Turki Al Madani,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,26,0,0,0,0,0,0,0,0,391775
+Wafi Sheikh Sharif Mohamed,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,10,0,0,1,0,0,0,0,0,5334902
+Yasir Shammari,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,80,0,0,1,3,0,0,0,0,393554
+Álvaro Medrán,Al Ettifaq,Al Ahli,2026-12-15,Saudi Pro League,away,90,0,0,0,2,1,1,0,0,200986
+Abdulaziz Aldhuwayhi,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,69,0,1,1,0,2,1,0,0,286015
+Abdurahman Al-Dakheel,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,90,0,0,0,1,0,0,0,0,365531
+Aboubacar Bah,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,77,0,0,2,3,0,0,0,0,409773
+Aboubacar Diakite,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,90,1,0,2,1,1,1,0,0,396763
+Afimico Pululu,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,21,0,0,0,0,0,0,0,0,259154
+Ahmed Al-Nakhli,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,69,0,0,0,0,1,0,0,0,306689
+Amir Sayoud,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,77,0,0,0,0,0,0,0,0,189615
+Bonheur Mugisha,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,81,0,0,1,0,0,0,0,0,333441
+Jaser Muneer Shleaah Ateeq,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,13,0,0,2,0,0,0,0,0,3136132
+Jindrich Stanek,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,90,0,0,0,0,0,0,0,0,199988
+Khalid Faisal Hasan Abduljawad,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,9,0,0,1,0,0,0,0,0,3094905
+Mohamed Amine Ben Hamida,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,90,0,0,1,0,0,0,0,0,296982
+Mohammed Turki Al Hamdani,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,21,0,0,0,0,1,0,0,0,3098237
+Mory Konaté,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,13,0,0,0,0,0,0,0,0,261209
+Saud Al Rashed,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,90,0,0,0,1,0,0,0,0,373164
+Sultan Tanker,Al Hazem,Al Qadsiah,2026-12-15,Saudi Pro League,home,90,0,0,0,1,0,0,0,0,367515
+Abdulaziz Al-Aliwa,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,13,0,0,0,1,1,0,0,0,341460
+Abdullah Al-Salem,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,16,1,0,0,0,1,1,0,0,286249
+Abdulmalik Al Jaber,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,21,0,0,0,2,0,0,0,0,341471
+Eyad Houssa,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,69,0,0,1,1,1,1,0,0,411470
+Gastón Álvarez,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,90,0,0,0,0,1,1,0,0,195753
+Julian Weigl,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,77,0,0,1,1,0,0,0,0,200192
+Julián Quiñones,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,74,3,0,0,0,5,4,0,0,233075
+Koen Casteels,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,140079
+Mahamadou Sangaré,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,16,0,0,0,0,0,0,0,0,409584
+Mateo Retegui,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,74,1,0,1,0,3,3,0,0,268703
+Mohammed Abu Al-Shamat,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,90,0,0,0,0,0,0,0,0,361692
+Mohammed Al-Qahtani,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,90,0,1,3,3,1,0,1,0,324942
+Nacho,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,90,1,0,0,1,1,1,0,0,157710
+Sani Suleiman,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,69,0,0,1,0,1,0,0,0,387845
+Turki Al-Ammar,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,21,0,0,0,0,1,0,0,0,283330
+Yasser Al-Shahrani,Al Qadsiah,Al Hazem,2026-12-15,Saudi Pro League,away,90,0,1,0,0,0,0,0,0,171877
 Bert Esselink,Dundee United,Rangers,2026-07-31,Scottish Premiership,home,61,0,0,0,0,0,0,0,0,342893
 Daniel Bennie,Dundee United,Rangers,2026-07-31,Scottish Premiership,home,21,0,0,0,1,0,0,0,0,358656
 Dylan Tait,Dundee United,Rangers,2026-07-31,Scottish Premiership,home,90,0,0,1,2,0,0,0,0,285386
@@ -126475,7 +126692,7 @@ Ben Krauhaus,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,77,0,0,2,1,0,0,
 Ben Parkinson,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,59,0,0,0,1,1,0,0,0,350651
 Brad Spencer,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,90,0,0,1,1,1,0,0,0,261533
 CJ Fodrey,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,68,0,0,0,0,1,0,0,0,318486
-Connor McLeod,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,22,0,0,1,0,0,0,1,0,355418
+Connor Mcleod,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,22,0,0,1,0,0,0,1,0,355418
 Deniss Melniks,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,13,0,0,0,0,0,0,0,0,326507
 Ethan Ross,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,68,0,0,2,1,0,0,0,0,229761
 Finley Barbrook,Falkirk,Celtic,2026-08-29,Scottish Premiership,away,90,0,0,1,1,1,0,0,0,389686
@@ -127370,7 +127587,7 @@ Zidane Iqbal,Dundee United,Hibernian,2026-10-10,Scottish Premiership,home,90,0,0
 Ben Krauhaus,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,69,0,0,1,1,1,1,0,0,346908
 Ben Parkinson,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,21,0,0,0,0,0,0,0,0,350651
 Brad Spencer,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,90,0,0,2,1,1,0,0,0,261533
-Connor McLeod,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,1,0,0,0,0,0,0,0,0,355418
+Connor Mcleod,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,1,0,0,0,0,0,0,0,0,355418
 Craig Sibbald,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,6,0,0,0,0,0,0,0,0,162891
 Ethan Ross,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,90,0,0,0,2,0,0,0,0,229761
 Finley Barbrook,Falkirk,Dundee,2026-10-10,Scottish Premiership,home,84,0,0,4,2,0,0,0,0,389686
@@ -127748,7 +127965,7 @@ Zidane Iqbal,Dundee United,Aberdeen,2026-10-24,Scottish Premiership,home,90,1,0,
 Ben Parkinson,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,8,0,0,0,0,0,0,0,0,350651
 Brad Spencer,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,90,0,0,2,2,2,0,0,0,261533
 CJ Fodrey,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,7,0,0,0,0,0,0,0,0,318486
-Connor McLeod,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,8,0,0,1,0,0,0,0,0,355418
+Connor Mcleod,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,8,0,0,1,0,0,0,0,0,355418
 Craig Sibbald,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,1,0,0,0,0,0,0,0,0,162891
 Deniss Melniks,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,90,0,0,0,2,1,1,0,0,326507
 Ethan Ross,Falkirk,Kilmarnock,2026-10-24,Scottish Premiership,home,82,0,0,0,1,1,1,0,0,229761
@@ -127951,7 +128168,7 @@ Ben Krauhaus,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,26,1,0,1,2,3,
 Ben Parkinson,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,25,0,0,1,0,0,0,0,0,350651
 Brad Spencer,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,90,0,0,1,1,0,0,1,0,261533
 CJ Fodrey,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,12,0,0,0,0,0,0,0,0,318486
-Connor McLeod,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,12,0,0,1,1,0,0,1,0,355418
+Connor Mcleod,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,12,0,0,1,1,0,0,1,0,355418
 Deniss Melniks,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,64,0,0,0,3,2,1,0,0,326507
 Ethan Ross,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,78,0,0,0,1,3,1,0,0,229761
 Finley Barbrook,Falkirk,Aberdeen,2026-10-28,Scottish Premiership,away,90,0,0,1,1,1,1,0,0,389686
@@ -128149,7 +128366,7 @@ Sebastian Tounekti,Celtic,Falkirk,2026-11-01,Scottish Premiership,away,7,0,0,0,0
 Brad Spencer,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,90,0,0,2,2,1,0,0,0,261533
 CJ Fodrey,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,18,0,0,0,1,0,0,0,0,318486
 Connor Allan,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,25,0,0,1,0,0,0,0,0,322991
-Connor McLeod,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,18,0,0,1,0,0,0,0,0,355418
+Connor Mcleod,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,18,0,0,1,0,0,0,0,0,355418
 Deniss Melniks,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,90,0,0,0,1,0,0,0,0,326507
 Ethan Ross,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,72,1,0,1,2,2,1,0,0,229761
 Finley Barbrook,Falkirk,Celtic,2026-11-01,Scottish Premiership,home,72,0,0,3,2,0,0,0,0,389686
@@ -128305,7 +128522,7 @@ Ben Krauhaus,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,34
 Ben Parkinson,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,12,0,0,1,0,1,0,1,0,350651
 Brad Spencer,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,56,0,1,0,1,0,0,0,0,261533
 CJ Fodrey,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,21,0,0,1,0,0,0,1,0,318486
-Connor McLeod,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,12,0,0,1,1,0,0,0,0,355418
+Connor Mcleod,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,12,0,0,1,1,0,0,0,0,355418
 Deniss Melniks,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,90,0,1,0,0,2,0,1,0,326507
 Ethan Ross,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,78,0,1,2,2,2,0,0,0,229761
 Finley Barbrook,Falkirk,Heart of Midlothian,2026-11-08,Scottish Premiership,away,90,1,0,2,1,2,2,1,0,389686
@@ -128851,7 +129068,7 @@ Zachary Sapsford,Dundee United,Rangers,2026-12-02,Scottish Premiership,away,67,0
 Zidane Iqbal,Dundee United,Rangers,2026-12-02,Scottish Premiership,away,90,0,0,0,2,0,0,0,0,325549
 Ben Krauhaus,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,70,0,0,1,1,0,0,0,0,346908
 Ben Parkinson,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,70,0,0,1,0,2,1,0,0,350651
-Connor McLeod,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,12,0,0,0,1,0,0,0,0,355418
+Connor Mcleod,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,12,0,0,0,1,0,0,0,0,355418
 Deniss Melniks,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,90,0,0,0,2,1,0,0,0,326507
 Ethan Laidlaw,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,9,1,0,0,1,1,1,0,0,317785
 Ethan Ross,Falkirk,Motherwell,2026-12-02,Scottish Premiership,home,78,0,0,0,3,1,0,0,0,229761
@@ -129567,7 +129784,7 @@ Christ Inao Oulaï,Fiorentina,AS Roma,2026-08-24,Serie A,away,29,0,0,0,1,1,0,0,0
 David de Gea,Fiorentina,AS Roma,2026-08-24,Serie A,away,90,0,0,0,0,0,0,0,0,108482
 Dodô,Fiorentina,AS Roma,2026-08-24,Serie A,away,90,0,0,1,1,1,0,0,0,168453
 Franco Mastantuono,Fiorentina,AS Roma,2026-08-24,Serie A,away,62,0,0,0,4,1,0,0,0,376473
-João Mário,Fiorentina,AS Roma,2026-08-24,Serie A,away,79,0,0,1,3,0,0,0,0,139008
+Joao Victor,Fiorentina,AS Roma,2026-08-24,Serie A,away,79,0,0,1,3,0,0,0,0,139008
 Luca Ranieri,Fiorentina,AS Roma,2026-08-24,Serie A,away,90,0,0,1,0,0,0,0,0,262481
 Marco Brescianini,Fiorentina,AS Roma,2026-08-24,Serie A,away,61,0,0,0,0,1,1,0,0,276237
 Mateo Pellegrino,Fiorentina,AS Roma,2026-08-24,Serie A,away,90,0,0,0,3,0,0,1,0,312757
@@ -129631,7 +129848,7 @@ Cher Ndour,Fiorentina,Frosinone,2026-08-29,Serie A,home,60,0,0,0,1,2,0,0,0,36006
 Christ Inao Oulaï,Fiorentina,Frosinone,2026-08-29,Serie A,home,70,0,0,1,4,0,0,0,0,386989
 David de Gea,Fiorentina,Frosinone,2026-08-29,Serie A,home,90,0,0,0,1,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Frosinone,2026-08-29,Serie A,home,90,0,0,1,2,7,1,0,0,376473
-João Mário,Fiorentina,Frosinone,2026-08-29,Serie A,home,7,0,0,0,2,0,0,0,0,139008
+Joao Victor,Fiorentina,Frosinone,2026-08-29,Serie A,home,7,0,0,0,2,0,0,0,0,139008
 Marco Brescianini,Fiorentina,Frosinone,2026-08-29,Serie A,home,20,0,0,1,0,0,0,0,0,276237
 Marin Pongracic,Fiorentina,Frosinone,2026-08-29,Serie A,home,60,0,0,3,0,0,0,0,0,255650
 Mateo Pellegrino,Fiorentina,Frosinone,2026-08-29,Serie A,home,90,0,0,1,4,3,0,0,0,312757
@@ -129983,7 +130200,7 @@ Cher Ndour,Fiorentina,Torino,2026-09-05,Serie A,home,67,0,0,1,1,0,0,0,0,360061
 Christ Inao Oulaï,Fiorentina,Torino,2026-09-05,Serie A,home,23,0,0,1,0,0,0,0,0,386989
 David de Gea,Fiorentina,Torino,2026-09-05,Serie A,home,90,0,0,0,1,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Torino,2026-09-05,Serie A,home,45,0,0,0,0,2,1,0,0,376473
-João Mário,Fiorentina,Torino,2026-09-05,Serie A,home,90,0,0,2,2,0,0,0,0,139008
+Joao Victor,Fiorentina,Torino,2026-09-05,Serie A,home,90,0,0,2,2,0,0,0,0,139008
 Marco Brescianini,Fiorentina,Torino,2026-09-05,Serie A,home,45,0,0,0,0,0,0,0,0,276237
 Mateo Pellegrino,Fiorentina,Torino,2026-09-05,Serie A,home,75,1,0,1,1,1,1,0,0,312757
 Nicolò Fagioli,Fiorentina,Torino,2026-09-05,Serie A,home,90,0,0,2,0,1,0,0,0,276254
@@ -131696,7 +131913,7 @@ Cher Ndour,Fiorentina,Internazionale,2026-10-25,Serie A,away,90,0,0,1,0,1,0,0,0,
 David de Gea,Fiorentina,Internazionale,2026-10-25,Serie A,away,90,0,0,0,0,0,0,0,0,108482
 Dodô,Fiorentina,Internazionale,2026-10-25,Serie A,away,16,0,0,0,0,0,0,1,0,168453
 Franco Mastantuono,Fiorentina,Internazionale,2026-10-25,Serie A,away,74,0,0,2,3,2,0,0,0,376473
-João Mário,Fiorentina,Internazionale,2026-10-25,Serie A,away,8,0,0,0,0,0,0,0,0,139008
+Joao Victor,Fiorentina,Internazionale,2026-10-25,Serie A,away,8,0,0,0,0,0,0,0,0,139008
 Marco Brescianini,Fiorentina,Internazionale,2026-10-25,Serie A,away,90,0,0,2,1,0,0,0,0,276237
 Marin Pongracic,Fiorentina,Internazionale,2026-10-25,Serie A,away,50,0,0,1,1,0,0,0,0,255650
 Mateo Pellegrino,Fiorentina,Internazionale,2026-10-25,Serie A,away,82,0,0,0,2,1,0,0,0,312757
@@ -132092,7 +132309,7 @@ Cher Ndour,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,0,0,0,0,2,0,0,0,360061
 Christ Inao Oulaï,Fiorentina,Atalanta,2026-10-29,Serie A,home,45,0,0,0,1,1,0,0,0,386989
 David de Gea,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,0,0,0,0,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,0,0,3,4,4,0,0,0,376473
-João Mário,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,1,0,1,1,5,2,0,0,139008
+Joao Victor,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,1,0,1,1,5,2,0,0,139008
 Marco Brescianini,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,0,0,1,2,2,1,0,0,276237
 Mateo Pellegrino,Fiorentina,Atalanta,2026-10-29,Serie A,home,90,0,0,2,1,2,0,1,0,312757
 Nicolò Fagioli,Fiorentina,Atalanta,2026-10-29,Serie A,home,45,0,0,0,0,1,0,0,0,276254
@@ -132410,7 +132627,7 @@ Cher Ndour,Fiorentina,Sassuolo,2026-11-02,Serie A,away,90,0,1,3,0,0,0,0,0,360061
 Christ Inao Oulaï,Fiorentina,Sassuolo,2026-11-02,Serie A,away,28,0,0,0,1,0,0,0,0,386989
 David de Gea,Fiorentina,Sassuolo,2026-11-02,Serie A,away,90,0,0,0,0,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Sassuolo,2026-11-02,Serie A,away,88,1,0,1,0,5,2,0,0,376473
-João Mário,Fiorentina,Sassuolo,2026-11-02,Serie A,away,90,0,0,0,3,1,0,0,0,139008
+Joao Victor,Fiorentina,Sassuolo,2026-11-02,Serie A,away,90,0,0,0,3,1,0,0,0,139008
 Marco Brescianini,Fiorentina,Sassuolo,2026-11-02,Serie A,away,76,0,1,0,1,0,0,0,0,276237
 Mateo Pellegrino,Fiorentina,Sassuolo,2026-11-02,Serie A,away,76,1,0,4,2,2,2,0,0,312757
 Nicolò Fagioli,Fiorentina,Sassuolo,2026-11-02,Serie A,away,62,0,0,0,1,0,0,0,0,276254
@@ -132661,7 +132878,7 @@ Cher Ndour,Fiorentina,Juventus,2026-11-08,Serie A,home,90,0,0,0,0,2,0,0,0,360061
 Christ Inao Oulaï,Fiorentina,Juventus,2026-11-08,Serie A,home,64,0,0,4,3,0,0,1,0,386989
 David de Gea,Fiorentina,Juventus,2026-11-08,Serie A,home,90,0,0,0,0,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Juventus,2026-11-08,Serie A,home,90,0,0,0,1,6,2,0,0,376473
-João Mário,Fiorentina,Juventus,2026-11-08,Serie A,home,90,0,0,1,2,1,0,0,0,139008
+Joao Victor,Fiorentina,Juventus,2026-11-08,Serie A,home,90,0,0,1,2,1,0,0,0,139008
 Marco Brescianini,Fiorentina,Juventus,2026-11-08,Serie A,home,26,0,0,0,0,1,1,0,0,276237
 Mateo Pellegrino,Fiorentina,Juventus,2026-11-08,Serie A,home,85,1,0,1,3,4,2,0,0,312757
 Nicolò Fagioli,Fiorentina,Juventus,2026-11-08,Serie A,home,26,0,0,1,0,0,0,0,0,276254
@@ -133059,7 +133276,7 @@ Cher Ndour,Fiorentina,Monza,2026-11-23,Serie A,away,90,0,0,2,0,0,0,0,0,360061
 Christ Inao Oulaï,Fiorentina,Monza,2026-11-23,Serie A,away,90,0,0,1,1,2,1,0,0,386989
 David de Gea,Fiorentina,Monza,2026-11-23,Serie A,away,90,0,0,0,0,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Monza,2026-11-23,Serie A,away,66,0,0,1,0,2,1,0,0,376473
-João Mário,Fiorentina,Monza,2026-11-23,Serie A,away,90,0,0,1,0,1,1,0,0,139008
+Joao Victor,Fiorentina,Monza,2026-11-23,Serie A,away,90,0,0,1,0,1,1,0,0,139008
 Luca Ranieri,Fiorentina,Monza,2026-11-23,Serie A,away,63,0,0,0,0,0,0,0,0,262481
 Mateo Pellegrino,Fiorentina,Monza,2026-11-23,Serie A,away,90,0,0,2,2,2,1,0,0,312757
 Pedro Gonçalves,Fiorentina,Monza,2026-11-23,Serie A,away,45,0,0,0,1,1,0,0,0,262591
@@ -133249,7 +133466,7 @@ Beto,Fiorentina,Udinese,2026-11-29,Serie A,away,23,0,0,0,0,0,0,0,0,289511
 Cher Ndour,Fiorentina,Udinese,2026-11-29,Serie A,away,90,0,0,2,0,1,0,1,0,360061
 David de Gea,Fiorentina,Udinese,2026-11-29,Serie A,away,45,0,0,0,0,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Udinese,2026-11-29,Serie A,away,67,0,0,0,0,1,0,0,0,376473
-João Mário,Fiorentina,Udinese,2026-11-29,Serie A,away,45,0,0,0,2,0,0,0,0,139008
+Joao Victor,Fiorentina,Udinese,2026-11-29,Serie A,away,45,0,0,0,2,0,0,0,0,139008
 Luca Ranieri,Fiorentina,Udinese,2026-11-29,Serie A,away,90,0,0,2,1,0,0,1,0,262481
 Marco Brescianini,Fiorentina,Udinese,2026-11-29,Serie A,away,45,0,0,1,0,0,0,0,0,276237
 Mateo Pellegrino,Fiorentina,Udinese,2026-11-29,Serie A,away,79,0,0,0,0,2,1,0,0,312757
@@ -133674,7 +133891,7 @@ Cher Ndour,Fiorentina,Cagliari,2026-12-07,Serie A,home,90,0,0,2,0,3,2,0,0,360061
 Christ Inao Oulaï,Fiorentina,Cagliari,2026-12-07,Serie A,home,90,1,0,1,3,2,1,0,0,386989
 David de Gea,Fiorentina,Cagliari,2026-12-07,Serie A,home,90,0,0,0,0,0,0,0,0,108482
 Franco Mastantuono,Fiorentina,Cagliari,2026-12-07,Serie A,home,75,0,0,0,2,3,0,0,0,376473
-João Mário,Fiorentina,Cagliari,2026-12-07,Serie A,home,61,0,0,2,1,1,0,0,0,139008
+Joao Victor,Fiorentina,Cagliari,2026-12-07,Serie A,home,61,0,0,2,1,1,0,0,0,139008
 Luca Ranieri,Fiorentina,Cagliari,2026-12-07,Serie A,home,90,0,0,1,2,0,0,0,0,262481
 Marco Brescianini,Fiorentina,Cagliari,2026-12-07,Serie A,home,90,0,0,1,1,1,0,0,0,276237
 Mateo Pellegrino,Fiorentina,Cagliari,2026-12-07,Serie A,home,87,2,0,2,1,8,4,0,0,312757
@@ -133878,7 +134095,7 @@ Christ Inao Oulaï,Fiorentina,Parma,2026-12-13,Serie A,away,90,0,0,0,4,1,0,0,0,3
 David de Gea,Fiorentina,Parma,2026-12-13,Serie A,away,90,0,0,0,1,0,0,0,0,108482
 Dodô,Fiorentina,Parma,2026-12-13,Serie A,away,26,0,0,0,0,0,0,0,0,168453
 Franco Mastantuono,Fiorentina,Parma,2026-12-13,Serie A,away,83,0,0,3,2,4,1,0,0,376473
-João Mário,Fiorentina,Parma,2026-12-13,Serie A,away,64,0,0,1,1,1,0,1,0,139008
+Joao Victor,Fiorentina,Parma,2026-12-13,Serie A,away,64,0,0,1,1,1,0,1,0,139008
 Luca Ranieri,Fiorentina,Parma,2026-12-13,Serie A,away,90,0,0,2,2,0,0,0,0,262481
 Marco Brescianini,Fiorentina,Parma,2026-12-13,Serie A,away,90,0,0,2,2,0,0,0,0,276237
 Mateo Pellegrino,Fiorentina,Parma,2026-12-13,Serie A,away,90,0,0,1,2,7,1,0,0,312757
@@ -134214,7 +134431,7 @@ Mattia Alborghetti,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,90,0,0,4,2,1,
 Mattia Tirelli,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,14,0,0,0,0,0,0,0,0,418603
 Mattia Valori,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,3,0,0,0,0,0,0,0,0,3127970
 Niccolò Squizzato,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,60,0,0,4,1,1,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,90,0,0,0,0,1,1,0,0,265782
+Nicolás Previtali,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,90,0,0,0,0,1,1,0,0,265782
 Stefano Di Mario,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,90,0,0,2,2,1,0,0,0,366988
 Tommaso Annoni,Virtus Entella,Sudtirol,2026-08-22,Serie B,away,76,0,0,2,1,0,0,0,0,3127967
 Abdoul Guiebre,Ascoli,Hellas Verona,2026-08-23,Serie B,away,90,0,0,2,1,0,0,1,0,308060
@@ -135069,7 +135286,7 @@ Luigi Cuppone,Virtus Entella,Pisa,2026-09-11,Serie B,away,76,1,0,1,1,3,1,0,0,253
 Mattia Alborghetti,Virtus Entella,Pisa,2026-09-11,Serie B,away,90,0,0,0,0,0,0,0,0,417375
 Mattia Tirelli,Virtus Entella,Pisa,2026-09-11,Serie B,away,22,1,0,2,0,1,1,0,0,418603
 Niccolò Squizzato,Virtus Entella,Pisa,2026-09-11,Serie B,away,82,0,0,1,0,2,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Pisa,2026-09-11,Serie B,away,22,0,0,0,0,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Pisa,2026-09-11,Serie B,away,22,0,0,0,0,0,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Pisa,2026-09-11,Serie B,away,90,0,0,1,1,1,0,1,0,366988
 Tommaso Annoni,Virtus Entella,Pisa,2026-09-11,Serie B,away,14,0,0,0,0,0,0,0,0,3127967
 Abdoul Guiebre,Ascoli,Padova,2026-09-12,Serie B,away,90,0,0,0,1,2,1,0,0,308060
@@ -135481,7 +135698,7 @@ Marwane Kritta,Virtus Entella,Cremonese,2026-09-19,Serie B,away,23,0,0,0,0,0,0,0
 Mattia Alborghetti,Virtus Entella,Cremonese,2026-09-19,Serie B,away,90,0,0,1,1,0,0,0,0,417375
 Mattia Tirelli,Virtus Entella,Cremonese,2026-09-19,Serie B,away,1,0,0,0,0,0,0,0,0,418603
 Niccolò Squizzato,Virtus Entella,Cremonese,2026-09-19,Serie B,away,90,0,0,2,0,4,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Cremonese,2026-09-19,Serie B,away,11,0,0,0,0,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Cremonese,2026-09-19,Serie B,away,11,0,0,0,0,0,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Cremonese,2026-09-19,Serie B,away,67,0,0,0,0,0,0,0,0,366988
 Tommaso Annoni,Virtus Entella,Cremonese,2026-09-19,Serie B,away,23,0,0,0,1,0,0,0,0,3127967
 Alberto Cerri,Arezzo,Sudtirol,2026-09-20,Serie B,home,35,0,0,0,0,3,1,0,0,184881
@@ -136144,7 +136361,7 @@ Luigi Cuppone,Virtus Entella,Padova,2026-10-17,Serie B,away,75,0,0,1,0,5,1,0,0,2
 Mattia Alborghetti,Virtus Entella,Padova,2026-10-17,Serie B,away,90,0,0,0,0,0,0,0,0,417375
 Mattia Tirelli,Virtus Entella,Padova,2026-10-17,Serie B,away,67,0,0,0,1,3,2,0,0,418603
 Niccolò Squizzato,Virtus Entella,Padova,2026-10-17,Serie B,away,75,0,0,0,0,1,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Padova,2026-10-17,Serie B,away,1,0,0,0,0,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Padova,2026-10-17,Serie B,away,1,0,0,0,0,0,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Padova,2026-10-17,Serie B,away,90,0,0,0,3,0,0,0,0,366988
 Tommaso Annoni,Virtus Entella,Padova,2026-10-17,Serie B,away,67,1,0,0,0,1,1,0,0,3127967
 Alberto Cerri,Arezzo,Sampdoria,2026-10-18,Serie B,away,63,0,0,6,2,0,0,0,0,184881
@@ -136775,7 +136992,7 @@ Luigi Cuppone,Virtus Entella,US Avellino,2026-10-27,Serie B,home,58,0,0,2,1,1,0,
 Mattia Alborghetti,Virtus Entella,US Avellino,2026-10-27,Serie B,home,90,0,0,2,0,0,0,1,0,417375
 Mattia Tirelli,Virtus Entella,US Avellino,2026-10-27,Serie B,home,71,1,0,3,2,2,1,0,0,418603
 Niccolò Squizzato,Virtus Entella,US Avellino,2026-10-27,Serie B,home,88,0,0,2,1,0,0,0,0,297217
-Nicolas Previtali,Virtus Entella,US Avellino,2026-10-27,Serie B,home,90,0,0,1,1,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,US Avellino,2026-10-27,Serie B,home,90,0,0,1,1,0,0,0,0,265782
 Riccardo Turicchia,Virtus Entella,US Avellino,2026-10-27,Serie B,home,2,0,0,0,0,0,0,0,0,340703
 Stefano Di Mario,Virtus Entella,US Avellino,2026-10-27,Serie B,home,88,0,1,3,1,0,0,0,0,366988
 Tommaso Annoni,Virtus Entella,US Avellino,2026-10-27,Serie B,home,57,0,0,0,1,1,0,0,0,3127967
@@ -137498,7 +137715,7 @@ Lucas Felippe Martello Nascimento,Virtus Entella,Modena,2026-11-08,Serie B,home,
 Luigi Cuppone,Virtus Entella,Modena,2026-11-08,Serie B,home,82,0,0,1,1,4,0,1,0,253680
 Marwane Kritta,Virtus Entella,Modena,2026-11-08,Serie B,home,21,0,0,0,2,0,0,0,0,3114182
 Mattia Tirelli,Virtus Entella,Modena,2026-11-08,Serie B,home,59,0,0,1,2,1,1,0,0,418603
-Nicolas Previtali,Virtus Entella,Modena,2026-11-08,Serie B,home,69,0,0,0,0,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Modena,2026-11-08,Serie B,home,69,0,0,0,0,0,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Modena,2026-11-08,Serie B,home,69,0,0,1,1,0,0,1,0,366988
 Tommaso Annoni,Virtus Entella,Modena,2026-11-08,Serie B,home,31,0,0,1,0,0,0,0,0,3127967
 Alessandro Siano,Cesena,Hellas Verona,2026-11-20,Serie B,away,90,0,0,0,1,0,0,1,0,366975
@@ -137751,7 +137968,7 @@ Lucas Felippe Martello Nascimento,Virtus Entella,Carrarese,2026-11-21,Serie B,aw
 Luigi Cuppone,Virtus Entella,Carrarese,2026-11-21,Serie B,away,20,0,0,0,1,3,0,0,0,253680
 Mattia Tirelli,Virtus Entella,Carrarese,2026-11-21,Serie B,away,70,0,0,0,1,0,0,0,0,418603
 Niccolò Squizzato,Virtus Entella,Carrarese,2026-11-21,Serie B,away,78,0,0,1,0,0,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Carrarese,2026-11-21,Serie B,away,90,0,0,1,2,1,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Carrarese,2026-11-21,Serie B,away,90,0,0,1,2,1,0,0,0,265782
 Riccardo Turicchia,Virtus Entella,Carrarese,2026-11-21,Serie B,away,90,0,0,0,1,1,0,0,0,340703
 Stefano Di Mario,Virtus Entella,Carrarese,2026-11-21,Serie B,away,90,0,0,1,3,0,0,0,0,366988
 Alberto Cerri,Arezzo,Padova,2026-11-22,Serie B,home,9,0,0,0,0,1,0,0,0,184881
@@ -138005,7 +138222,7 @@ Lucas Felippe Martello Nascimento,Virtus Entella,Hellas Verona,2026-11-24,Serie 
 Luigi Cuppone,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,75,1,0,0,2,4,3,0,0,253680
 Mattia Tirelli,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,20,0,0,1,0,0,0,0,0,418603
 Niccolò Squizzato,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,20,0,0,1,0,0,0,1,0,297217
-Nicolas Previtali,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,90,0,0,0,1,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,90,0,0,0,1,0,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,90,0,0,0,0,1,1,0,0,366988
 Tommaso Annoni,Virtus Entella,Hellas Verona,2026-11-24,Serie B,home,75,0,0,1,3,1,1,1,0,3127967
 Alberto Cerri,Arezzo,Mantova,2026-11-25,Serie B,away,61,0,0,4,2,0,0,0,0,184881
@@ -138287,7 +138504,7 @@ Marwane Kritta,Virtus Entella,Ascoli,2026-11-28,Serie B,away,24,0,0,1,0,0,0,1,0,
 Mattia Tirelli,Virtus Entella,Ascoli,2026-11-28,Serie B,away,24,0,0,0,2,1,0,0,0,418603
 Mattia Valori,Virtus Entella,Ascoli,2026-11-28,Serie B,away,16,0,0,0,1,1,0,0,0,3127970
 Niccolò Squizzato,Virtus Entella,Ascoli,2026-11-28,Serie B,away,12,0,0,1,0,1,0,1,0,297217
-Nicolas Previtali,Virtus Entella,Ascoli,2026-11-28,Serie B,away,90,0,0,3,0,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Ascoli,2026-11-28,Serie B,away,90,0,0,3,0,0,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Ascoli,2026-11-28,Serie B,away,90,0,0,1,0,1,0,0,0,366988
 Alessandro Arena,Arezzo,Pisa,2026-11-29,Serie B,home,28,0,0,0,0,0,0,0,0,366228
 Alessandro Nunziante,Arezzo,Pisa,2026-11-29,Serie B,home,90,0,0,0,0,0,0,0,0,362555
@@ -138759,7 +138976,7 @@ Marwane Kritta,Virtus Entella,Empoli,2026-12-06,Serie B,home,25,0,0,0,1,0,0,0,0,
 Mattia Tirelli,Virtus Entella,Empoli,2026-12-06,Serie B,home,25,0,0,3,0,1,0,0,0,418603
 Mattia Valori,Virtus Entella,Empoli,2026-12-06,Serie B,home,5,0,0,1,0,0,0,0,0,3127970
 Niccolò Squizzato,Virtus Entella,Empoli,2026-12-06,Serie B,home,5,0,0,1,1,0,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Empoli,2026-12-06,Serie B,home,90,0,0,1,0,1,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Empoli,2026-12-06,Serie B,home,90,0,0,1,0,1,0,0,0,265782
 Stefano Di Mario,Virtus Entella,Empoli,2026-12-06,Serie B,home,90,0,0,1,3,0,0,0,0,366988
 Abdoul Guiebre,Ascoli,Juve Stabia,2026-12-08,Serie B,home,90,1,1,1,2,4,2,0,0,308060
 Andrea Oliveri,Ascoli,Juve Stabia,2026-12-08,Serie B,home,22,0,1,0,0,1,0,0,0,329737
@@ -139072,7 +139289,7 @@ Luigi Cuppone,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,27,0,0,0,0,0,0,0,
 Marwane Kritta,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,63,0,0,0,1,0,0,0,0,3114182
 Mattia Valori,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,1,0,0,0,0,0,0,0,0,3127970
 Niccolò Squizzato,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,90,0,0,3,1,0,0,0,0,297217
-Nicolas Previtali,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,90,0,0,2,0,0,0,0,0,265782
+Nicolás Previtali,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,90,0,0,2,0,0,0,0,0,265782
 Riccardo Brighenti,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,1,0,0,0,0,0,0,0,0,3114934
 Riccardo Turicchia,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,11,0,0,0,0,0,0,0,0,340703
 Stefano Di Mario,Virtus Entella,Catanzaro,2026-12-09,Serie B,away,90,0,0,2,1,0,0,0,0,366988
